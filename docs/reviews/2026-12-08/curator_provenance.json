@@ -1,0 +1,87 @@
+{
+  "note": "Do not provide this administrative file or analysis reports before reviewer completion. No owner/model labels recorded here.",
+  "cases": [
+    {
+      "review_id": "R01",
+      "source_id": "q-c1e73cf3d7bf",
+      "split": "train",
+      "source": "AI-generated",
+      "transformation": "verbatim question, context and reference answer"
+    },
+    {
+      "review_id": "R02",
+      "source_id": "q-c1e73cf3d7bf",
+      "split": "train",
+      "source": "AI-generated",
+      "transformation": "answer excerpt: first sentence only; question/context retained"
+    },
+    {
+      "review_id": "R03",
+      "source_id": "q-753fe3d2b467",
+      "split": "train",
+      "source": "AI-generated",
+      "transformation": "verbatim question, context and reference answer"
+    },
+    {
+      "review_id": "R04",
+      "source_id": "q-753fe3d2b467",
+      "split": "train",
+      "source": "AI-generated",
+      "transformation": "answer excerpt: first sentence only; question/context retained"
+    },
+    {
+      "review_id": "R05",
+      "source_id": "q-981c36b1f0f5",
+      "split": "train",
+      "source": "AI-generated",
+      "transformation": "verbatim question, context and reference answer"
+    },
+    {
+      "review_id": "R06",
+      "source_id": "q-981c36b1f0f5",
+      "split": "train",
+      "source": "AI-generated",
+      "transformation": "answer excerpt: first sentence only; question/context retained"
+    },
+    {
+      "review_id": "R07",
+      "source_id": "Q408-2021-DSA-041c",
+      "split": "train",
+      "source": "2021 408 question paper, Question 41, sub-question 3; original_language=zh; English translation/normalization",
+      "transformation": "Original question/answer/context retained; appended actual train implementation from sibling sub-question",
+      "context_source_id": "Q408-2021-DSA-041b",
+      "context_source_field": "Reference Answer",
+      "shared_group_id": "G408-2021-041",
+      "pair_id": "context-only-pair-R07-R08"
+    },
+    {
+      "review_id": "R08",
+      "source_id": "Q408-2021-DSA-041c",
+      "split": "train",
+      "source": "2021 408 question paper, Question 41, sub-question 3; original_language=zh; English translation/normalization",
+      "transformation": "shared context intentionally withheld; original reference answer retained",
+      "pair_id": "context-only-pair-R07-R08"
+    },
+    {
+      "review_id": "R09",
+      "source_id": "q-b011-197",
+      "split": "train",
+      "source": "AI-generated",
+      "transformation": "Original complete question/context; answer is exact choice-only excerpt of Reference Answer",
+      "answer_excerpt": "Choose the trie",
+      "question_edit": "Punctuation/capitalization only: Compare A: ...; with B: ... . Recommend ...; no semantic/answer change"
+    }
+  ],
+  "packet_version": "review-packet-v2-nine-items",
+  "display_order": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R08",
+    "R07",
+    "R09"
+  ]
+}

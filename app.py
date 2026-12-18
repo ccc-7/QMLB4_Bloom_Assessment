@@ -20,14 +20,21 @@ if page == "Dataset Statistics":
         st.error(f"Dataset unavailable or invalid: {exc}")
 elif page == "Question Classification":
     st.subheader("Question Classification")
-    st.caption("Method: Verb Rule. Confidence is unavailable because the rules are not calibrated.")
+    method = st.selectbox("Classification method", METHODS, key="question_method")
+    st.caption("Confidence is unavailable because these methods are not calibrated.")
     with st.form("question_classification"):
         question = st.text_area("Question", key="question")
         context = st.text_area("Context (optional)", key="context")
+        enabled = st.checkbox("Enable real Qwen call on this submission (at most one attempt)", key="question_http") if method.startswith("Qwen") else False
         submitted = st.form_submit_button("Classify question")
+    signature = (method, question, context, enabled)
     if submitted:
-        # Render the result of this submission in the same script run.
-        result = classify_question(question, context or None)
+        result = classify_question(question, context or None, method=method, allow_http=enabled)
+        st.session_state["question_result"] = (signature, result)
+    saved = st.session_state.get("question_result")
+    if saved and saved[0] == signature:
+        result = saved[1]
+        st.write("Submitted method: " + saved[0][0])
         if result.status == Status.OK:
             st.success(f"Bloom: {result.predicted_bloom.value}")
             st.markdown("**Evidence**")
@@ -40,8 +47,38 @@ elif page == "Question Classification":
             st.warning(result.rationale)
         else:
             st.error("Classification failed. Please try again.")
-elif page == "Model Comparison":
-    st.write("Planned methods", list(METHODS))
-    st.info("Verb Rule is available in Question Classification. Other methods and the comparison protocol are TODO. No performance results yet.")
-else:
-    st.info("TODO: this feature is not implemented in the initialization milestone.")
+elif page == "Answer Cognition Analysis":
+    from qmlb4.services import analyze_answer
+    st.subheader("Answer Cognition Analysis")
+    method = st.selectbox("Method", ["Label matching baseline", "Qwen contextual analysis"], key="answer_method")
+    st.caption("Prototype: label agreement is a weak proxy; contextual Qwen results require validation. Baseline may abstain on declarative answers.")
+    with st.form("answer_analysis"):
+        aq = st.text_area("Question", key="answer_question")
+        ac = st.text_area("Context (optional)", key="answer_context")
+        aa = st.text_area("Reference Answer", key="reference_answer")
+        enabled = st.checkbox("Enable real Qwen call on this submission (at most one attempt)", key="answer_http") if method == "Qwen contextual analysis" else False
+        submit = st.form_submit_button("Analyze answer")
+    signature = (method, aq, ac, aa, enabled)
+    if submit:
+        result, trace = analyze_answer(aq, aa, ac or None, method=method, allow_http=enabled)
+        st.session_state["answer_result"] = (signature, result, trace)
+    saved = st.session_state.get("answer_result")
+    if saved and saved[0] == signature:
+        result, trace = saved[1:]
+        st.write("Method: " + method)
+        st.write("Status: " + result.evidence_status.value)
+        st.caption("Status refers to evidence availability, not certainty of Answer Bloom. Alignment can remain available independently.")
+        st.write("Answer Bloom: " + (result.demonstrated_bloom.value if result.demonstrated_bloom else "Unavailable"))
+        st.markdown("**Evidence**")
+        if result.evidence: st.code(result.evidence, language=None)
+        else: st.write("No locatable answer evidence.")
+        st.write("Alignment: " + result.alignment_status.value)
+        st.markdown("**Rationale and feedback**")
+        st.write(result.rationale)
+        if trace:
+            with st.expander("Request diagnostics"):
+                st.json(trace)
+elif page in ("Model Comparison", "Experiment Results"):
+    from qmlb4.result_views import render_results
+    st.subheader(page)
+    render_results(comparison=page == "Model Comparison")

@@ -2,4 +2,5 @@
 # Reuse installed packages; installation is not required in that environment.
 streamlit>=1.66.1,<2
 pandas>=3.1.0,<4
-# numpy and scikit-learn are available; add direct requirements when models use them.
+scikit-learn==1.9.1
+# Existing bloom installation reused; no installation performed.

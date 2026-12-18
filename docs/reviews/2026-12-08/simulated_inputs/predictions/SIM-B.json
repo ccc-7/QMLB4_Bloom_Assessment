@@ -1,0 +1,22 @@
+{
+  "case_id": "SIM-B",
+  "input": {
+    "Question": "Synthetic comparison fixture question.",
+    "Context": null,
+    "Reference Answer": "Synthetic fixture answer."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "SIMULATED prediction; not model output."
+  },
+  "qwen": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "failed",
+    "alignment_status": "failed",
+    "rationale": "SIMULATED prediction; not model output."
+  }
+}
