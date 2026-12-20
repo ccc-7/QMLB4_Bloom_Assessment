@@ -1,0 +1,53 @@
+{
+  "case_id": "R03",
+  "input": {
+    "Question": "Define an operating-system capability in terms of authority and possession. State its usual two logical components.",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder. Its logical components identify the object and specify the rights allowed, such as read or invoke. Possession through an authorized transfer enables use of those rights; a bare guessable object name alone is not a capability."
+  },
+  "qwen": {
+    "demonstrated_bloom": "Remember",
+    "evidence": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder. Its logical components identify the object and specify the rights allowed, such as read or invoke.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is definition \u2014 requiring precise recall of a technical concept\u2019s core meaning and structural elements, consistent with Bloom\u2019s Remember level. The Reference Answer explicitly states the definition in terms of authority (\u2018grants authority over an object\u2019) and possession (\u2018to its holder\u2019, \u2018Possession through an authorized transfer enables use\u2019), and names the two logical components (\u2018identify the object\u2019 and \u2018specify the rights allowed\u2019). This fully satisfies the task: no reasoning beyond accurate recall and articulation is required, and the answer provides both required parts verbatim and contextually correctly. There is no missing link; the quotation directly supplies the definition and the two components as requested.\nFeedback: State the definition and two components from memory without paraphrasing or omitting either component.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "bfc8b8af-c32c-9129-a244-c815be206bdb",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 544,
+            "completion_tokens": 239,
+            "total_tokens": 783
+          },
+          "reservation": 3776,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Remember",
+      "model_alignment": "demonstrates"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Remember\",\n  \"evidence\": \"A capability is an unforgeable token or protected reference that grants authority over an object to its holder. Its logical components identify the object and specify the rights allowed, such as read or invoke.\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is definition \u2014 requiring precise recall of a technical concept\u2019s core meaning and structural elements, consistent with Bloom\u2019s Remember level. The Reference Answer explicitly states the definition in terms of authority (\u2018grants authority over an object\u2019) and possession (\u2018to its holder\u2019, \u2018Possession through an authorized transfer enables use\u2019), and names the two logical components (\u2018identify the object\u2019 and \u2018specify the rights allowed\u2019). This fully satisfies the task: no reasoning beyond accurate recall and articulation is required, and the answer provides both required parts verbatim and contextually correctly. There is no missing link; the quotation directly supplies the definition and the two components as requested.\",\n  \"feedback\": \"State the definition and two components from memory without paraphrasing or omitting either component.\"\n}"
+  }
+}

@@ -1,0 +1,131 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID
+Q408-2014-DSA-001,DSA,"2014 408 question paper, Question 001; original_language=zh; English translation/normalization","What is the time complexity of the following code? count=0; for(k=1;k<=n;k*=2) for(j=1;j<=n;j++) count++;
+A. O(log₂n)
+B. O(n)
+C. O(nlog₂n)
+D. O(n²)",,Analyse,What is the time complexity of the following code? count=0; for(k=1;k<=n;k*=2) for(j=1;j<=n;j++) count++;,Determine the combined iteration counts of the two loops.,C. O(nlog₂n),,,,,G408-2014-001
+Q408-2014-DSA-002,DSA,"2014 408 question paper, Question 002; original_language=zh; English translation/normalization","Assume an initially empty stack. While converting the infix expression a/b+(c*d-e*f)/g into its equivalent postfix expression, what are the elements of the stack in order when f is scanned?
+A. +(*-
+B. +(-*
+C. /+(*-*
+D. /+-*",,Apply,"Assume an initially empty stack. While converting the infix expression a/b+(c*d-e*f)/g into its equivalent postfix expression, what are the elements of the stack in order when f is scanned?",Trace the operator stack using the conversion algorithm.,B. +(-*,,,,,G408-2014-002
+Q408-2014-DSA-003,DSA,"2014 408 question paper, Question 003; original_language=zh; English translation/normalization","A circular queue is stored in array A[0…M−1]. end1 points to the front element and end2 to the position after the rear element. Insertion and deletion are possible at both ends. The queue holds at most M−1 elements and is initially empty. Which conditions for an empty and full queue are correct?
+A. Empty: end1==end2; full: end1==(end2+1) mod M
+B. Empty: end1==end2; full: end2==(end1+1) mod (M−1)
+C. Empty: end2==(end1+1) mod M; full: end1==(end2+1) mod M
+D. Empty: end1==(end2+1) mod M; full: end2==(end1+1) mod (M−1)",,Apply,A circular queue is stored in array A[0…M−1]. end1 points to the front element and end2 to the position after the rear element. Insertion and deletion are possible at both ends. The queue holds at most M−1 elements and is initially empty. Which conditions for an empty and full queue are correct?,Apply circular indexing and capacity conditions.,A. Empty: end1==end2; full: end1==(end2+1) mod M,,,,,G408-2014-003
+Q408-2014-DSA-005,DSA,"2014 408 question paper, Question 005; original_language=zh; English translation/normalization","A forest F is converted into its corresponding binary tree T. The number of leaf nodes in F equals what?
+A. Number of leaf nodes in T
+B. Number of nodes of degree 1 in T
+C. Number of nodes in T with null left-child pointers
+D. Number of nodes in T with null right-child pointers",,Understand,A forest F is converted into its corresponding binary tree T. The number of leaf nodes in F equals what?,Relate forest leaves to null left-child links.,C. Number of nodes in T with null left-child pointers,,,,,G408-2014-005
+Q408-2014-DSA-006,DSA,"2014 408 question paper, Question 006; original_language=zh; English translation/normalization","Four encoding schemes for five characters are given. Which is not a prefix code?
+A. 01, 0000, 0001, 001, 1
+B. 011, 000, 001, 010, 1
+C. 000, 001, 010, 011, 100
+D. 0, 100, 110, 1110, 1100",,Apply,Four encoding schemes for five characters are given. Which is not a prefix code?,Check each encoding set against the prefix-free condition.,"D. 0, 100, 110, 1110, 1100",,,,,G408-2014-006
+Q408-2014-COA-012,COA,"2014 408 question paper, Question 012; original_language=zh; English translation/normalization","Program P takes 20 seconds on machine M. After compiler optimization, its instruction count falls to 70% of the original and CPI increases to 1.2 times the original. What is its execution time on M?
+A. 8.4 s
+B. 11.7 s
+C. 14 s
+D. 16.8 s",,Apply,"Program P takes 20 seconds on machine M. After compiler optimization, its instruction count falls to 70% of the original and CPI increases to 1.2 times the original. What is its execution time on M?",Compute execution time from instruction count and CPI changes.,D. 16.8 s,,,,,G408-2014-012
+Q408-2014-COA-013,COA,"2014 408 question paper, Question 013; original_language=zh; English translation/normalization","If x=103 and y=−25, which expression overflows when implemented using 8-bit fixed-point two's-complement arithmetic?
+A. x+y
+B. −x+y
+C. x−y
+D. −x−y",,Apply,"If x=103 and y=−25, which expression overflows when implemented using 8-bit fixed-point two's-complement arithmetic?",Calculate which result exceeds the signed 8-bit range.,C. x−y,,,,,G408-2014-013
+Q408-2014-COA-015,COA,"2014 408 question paper, Question 015; original_language=zh; English translation/normalization","A 256 MB memory consists of several 4M×8-bit DRAM chips. What is the total number of address and data pins of each DRAM chip?
+A. 19
+B. 22
+C. 30
+D. 36",,Apply,A 256 MB memory consists of several 4M×8-bit DRAM chips. What is the total number of address and data pins of each DRAM chip?,Calculate the multiplexed address pins and data pins.,A. 19,,,,,G408-2014-015
+Q408-2014-COA-016,COA,"2014 408 question paper, Question 016; original_language=zh; English translation/normalization","What is the main purpose of separating the instruction cache from the data cache?
+A. Reduce cache miss penalty
+B. Increase cache hit rate
+C. Reduce average CPU memory access time
+D. Reduce resource conflicts in the instruction pipeline",,Understand,What is the main purpose of separating the instruction cache from the data cache?,Explain the purpose of separate instruction and data caches.,D. Reduce resource conflicts in the instruction pipeline,,,,,G408-2014-016
+Q408-2014-COA-019,COA,"2014 408 question paper, Question 019; original_language=zh; English translation/normalization","A synchronous bus multiplexes data and address lines, with 32 address/data lines and a clock frequency of 66 MHz. Data is transferred twice per clock cycle, once on each edge. What is the maximum data transfer rate (bus bandwidth)?
+A. 132MB/s
+B. 264MB/s
+C. 528MB/s
+D. 1056MB/s",,Apply,"A synchronous bus multiplexes data and address lines, with 32 address/data lines and a clock frequency of 66 MHz. Data is transferred twice per clock cycle, once on each edge. What is the maximum data transfer rate (bus bandwidth)?",Calculate bandwidth from bus width and two transfers per cycle.,C. 528MB/s,,,,,G408-2014-019
+Q408-2014-COA-020,COA,"2014 408 question paper, Question 020; original_language=zh; English translation/normalization","In one bus transaction, the master provides only an initial address, and the slave can read or write multiple data items in consecutive locations starting at that address. What is this bus transaction mode called?
+A. Parallel transfer
+B. Serial transfer
+C. Burst transfer
+D. Synchronous transfer",,Remember,"In one bus transaction, the master provides only an initial address, and the slave can read or write multiple data items in consecutive locations starting at that address. What is this bus transaction mode called?",Identify the named transfer mode from its definition.,C. Burst transfer,,,,,G408-2014-020
+Q408-2014-OS-023,OS,"2014 408 question paper, Question 023; original_language=zh; English translation/normalization","Which scheduling algorithm cannot cause starvation?
+A. Round robin
+B. Static priority scheduling
+C. Non-preemptive shortest job first
+D. Preemptive shortest job first",,Understand,Which scheduling algorithm cannot cause starvation?,Distinguish scheduling policies by starvation behaviour.,A. Round robin,,,,,G408-2014-023
+Q408-2014-OS-024,OS,"2014 408 question paper, Question 024; original_language=zh; English translation/normalization","A system has n identical mutually exclusive devices. Three concurrent processes require 3, 4 and 5 devices respectively. What is the minimum n that guarantees no deadlock?
+A. 9
+B. 10
+C. 11
+D. 12",,Apply,"A system has n identical mutually exclusive devices. Three concurrent processes require 3, 4 and 5 devices respectively. What is the minimum n that guarantees no deadlock?",Calculate the minimum resource count that prevents deadlock.,B. 10,,,,,G408-2014-024
+Q408-2014-OS-025,OS,"2014 408 question paper, Question 025; original_language=zh; English translation/normalization","Which instruction cannot be executed in user mode?
+A. Trap instruction
+B. Jump instruction
+C. Push instruction
+D. Disable-interrupts instruction",,Remember,Which instruction cannot be executed in user mode?,Recall which instruction is privileged.,D. Disable-interrupts instruction,,,,,G408-2014-025
+Q408-2014-OS-026,OS,"2014 408 question paper, Question 026; original_language=zh; English translation/normalization","After a process completes a disk read operation, what must the operating system do for this process?
+A. Change the process state to ready
+B. Lower its priority
+C. Allocate user memory space to it
+D. Increase its time slice",,Understand,"After a process completes a disk read operation, what must the operating system do for this process?",Recognize the process state transition after I/O completion.,A. Change the process state to ready,,,,,G408-2014-026
+Q408-2014-OS-027,OS,"2014 408 question paper, Question 027; original_language=zh; English translation/normalization","A 10 GB disk partition allocates space in 4 KB clusters. A bitmap manages free space, using one bit per cluster to indicate whether it is allocated. How many clusters are required to store the bitmap?
+A. 80
+B. 320
+C. 80K
+D. 320K",,Apply,"A 10 GB disk partition allocates space in 4 KB clusters. A bitmap manages free space, using one bit per cluster to indicate whether it is allocated. How many clusters are required to store the bitmap?",Calculate bitmap size and required allocation clusters.,A. 80,,,,,G408-2014-027
+Q408-2014-OS-028,OS,"2014 408 question paper, Question 028; original_language=zh; English translation/normalization","Which measures can accelerate virtual-to-physical address translation? I. Increase TLB capacity. II. Keep the page table resident in memory. III. Increase swap space.
+A. I only
+B. II only
+C. I and II only
+D. II and III only",,Understand,Which measures can accelerate virtual-to-physical address translation? I. Increase TLB capacity. II. Keep the page table resident in memory. III. Increase swap space.,Distinguish mechanisms that accelerate virtual-address translation.,C. I and II only,,,,,G408-2014-028
+Q408-2014-OS-031,OS,"2014 408 question paper, Question 031; original_language=zh; English translation/normalization","Which statement about pipe communication is correct?
+A. A single pipe can implement bidirectional data transfer
+B. Pipe capacity is limited only by disk capacity
+C. Both reads and writes to a pipe may block a process
+D. A pipe can be operated on by only one reading process or one writing process",,Understand,Which statement about pipe communication is correct?,Distinguish properties of pipe communication.,C. Both reads and writes to a pipe may block a process,,,,,G408-2014-031
+Q408-2014-CN-033,CN,"2014 408 question paper, Question 033; original_language=zh; English translation/normalization","In the OSI reference model, which layer provides services directly to the session layer?
+A. Application
+B. Presentation
+C. Transport
+D. Network",,Remember,"In the OSI reference model, which layer provides services directly to the session layer?",Recall the layer directly beneath the session layer.,C. Transport,,,,,G408-2014-033
+Q408-2014-CN-034,CN,"2014 408 question paper, Question 034; original_language=zh; English translation/normalization","An Ethernet topology and switch forwarding table are shown (diagram: switch ports 1, 2 and 3 directly connect hosts 00-e1-d5-00-23-a1, 00-e1-d5-00-23-b1 and 00-e1-d5-00-23-c1 respectively; the table has only destination 00-e1-d5-00-23-b1 → port 2). Host 00-e1-d5-00-23-a1 sends a data frame to host 00-e1-d5-00-23-c1, which acknowledges it with a frame. What are the forwarding ports for the two frames respectively?
+A. {3} and {1}
+B. {2,3} and {1}
+C. {2,3} and {1,2}
+D. {1,2,3} and {1}",,Apply,"An Ethernet topology and switch forwarding table are shown (diagram: switch ports 1, 2 and 3 directly connect hosts 00-e1-d5-00-23-a1, 00-e1-d5-00-23-b1 and 00-e1-d5-00-23-c1 respectively; the table has only destination 00-e1-d5-00-23-b1 → port 2). Host 00-e1-d5-00-23-a1 sends a data frame to host 00-e1-d5-00-23-c1, which acknowledges it with a frame. What are the forwarding ports for the two frames respectively?",Trace address learning and forwarding for two frames.,"B. {2,3} and {1}",,,,,G408-2014-034
+Q408-2014-CN-035,CN,"2014 408 question paper, Question 035; original_language=zh; English translation/normalization","Which factor does not affect the channel data transmission rate?
+A. Signal-to-noise ratio
+B. Frequency bandwidth
+C. Modulation rate
+D. Signal propagation speed",,Understand,Which factor does not affect the channel data transmission rate?,Distinguish data-rate determinants from propagation speed.,D. Signal propagation speed,,,,,G408-2014-035
+Q408-2014-CN-036,CN,"2014 408 question paper, Question 036; original_language=zh; English translation/normalization","Hosts A and B use Go-Back-N (GBN). A's sending window is 1000, each data frame is 1000 bytes long, and the channel bandwidth is 100 Mbps. B immediately acknowledges each received frame with a short frame whose transmission delay is negligible. If one-way propagation delay is 50 ms, what approximate maximum average data transmission rate can A achieve?
+A. 10Mbps
+B. 20Mbps
+C. 80Mbps
+D. 100Mbps",,Apply,"Hosts A and B use Go-Back-N (GBN). A's sending window is 1000, each data frame is 1000 bytes long, and the channel bandwidth is 100 Mbps. B immediately acknowledges each received frame with a short frame whose transmission delay is negligible. If one-way propagation delay is 50 ms, what approximate maximum average data transmission rate can A achieve?",Compute the window-limited average throughput.,C. 80Mbps,,,,,G408-2014-036
+Q408-2014-CN-037,CN,"2014 408 question paper, Question 037; original_language=zh; English translation/normalization","Stations A, B and C share a link using CDMA. Their chipping sequences are (1,1,1,1), (1,−1,1,−1) and (1,1,−1,−1), respectively. If C receives (2,0,2,0,0,−2,0,−2,0,2,0,2), what data from A does C receive?
+A. 000
+B. 101
+C. 110
+D. 111",,Apply,"Stations A, B and C share a link using CDMA. Their chipping sequences are (1,1,1,1), (1,−1,1,−1) and (1,1,−1,−1), respectively. If C receives (2,0,2,0,0,−2,0,−2,0,2,0,2), what data from A does C receive?",Decode the received CDMA sequence using A's chip sequence.,B. 101,,,,,G408-2014-037
+Q408-2014-CN-038,CN,"2014 408 question paper, Question 038; original_language=zh; English translation/normalization","Hosts A and B have established a TCP connection. A always sends segments of MSS=1 KB and always has data to send. B acknowledges each received segment with a receive window of 10 KB. At time t, A times out with a congestion window of 8 KB. If no further timeout occurs, what is A's sending window after 10 RTTs?
+A. 10KB
+B. 12KB
+C. 14KB
+D. 15KB",,Apply,"Hosts A and B have established a TCP connection. A always sends segments of MSS=1 KB and always has data to send. B acknowledges each received segment with a receive window of 10 KB. At time t, A times out with a congestion window of 8 KB. If no further timeout occurs, what is A's sending window after 10 RTTs?",Trace TCP window growth subject to the receiver window.,A. 10KB,,,,,G408-2014-038
+Q408-2014-CN-039,CN,"2014 408 question paper, Question 039; original_language=zh; English translation/normalization","Which statements about UDP are correct? I. Provides connectionless service. II. Provides multiplexing/demultiplexing. III. Ensures reliable data transfer through error checking.
+A. I only
+B. I and II only
+C. II and III only
+D. I, II and III",,Understand,Which statements about UDP are correct? I. Provides connectionless service. II. Provides multiplexing/demultiplexing. III. Ensures reliable data transfer through error checking.,Distinguish UDP services from reliable transfer.,B. I and II only,,,,,G408-2014-039
+Q408-2014-CN-040,CN,"2014 408 question paper, Question 040; original_language=zh; English translation/normalization","When using a browser to access the homepage of a university website, which protocol cannot be used?
+A. PPP
+B. ARP
+C. UDP
+D. SMTP",,Understand,"When using a browser to access the homepage of a university website, which protocol cannot be used?",Recognize protocols that may be involved in web access.,D. SMTP,,,,,G408-2014-040

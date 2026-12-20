@@ -1,0 +1,38 @@
+{
+  "kind": "smoke_test",
+  "method": "qwen-few",
+  "input": {
+    "Question": "Define a Stack.",
+    "Context": "A data structures course."
+  },
+  "status": "failed",
+  "bloom": "unknown",
+  "evidence": "",
+  "rationale": "No request sent: explicitly enable --allow-qwen-http for a smoke request.",
+  "confidence": null,
+  "diagnostic": "http_not_authorized",
+  "prompt_version": "qmlb4-question-v1",
+  "requested_model": "unknown",
+  "returned_model": "unknown",
+  "request_id": "unknown",
+  "usage": {
+    "prompt_tokens": "unknown",
+    "completion_tokens": "unknown",
+    "total_tokens": "unknown"
+  },
+  "config": {},
+  "trace": {},
+  "local_budget": {
+    "requests": 0,
+    "reserved_units": 0
+  },
+  "non_thinking": {
+    "explicit_request_fields": {},
+    "server_confirmed": "unknown",
+    "compatibility": "pending model/endpoint selection and real API validation"
+  },
+  "transport_mode": "http",
+  "source_sha256": "not_loaded",
+  "smoke_id": "20261206T122922Z_66c8e1d4",
+  "output_path": "C:\\Users\\cty\\Desktop\\QMLB4_Bloom_Assessment\\outputs\\smoke\\20261206T122922Z_66c8e1d4\\result.json"
+}

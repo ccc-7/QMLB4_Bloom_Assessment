@@ -1,0 +1,47 @@
+{
+  "case_id": "N1",
+  "input": {
+    "Question": "An application stores completed orders in a table. Its only query is\n`SELECT * FROM orders WHERE customer_id = ? ORDER BY created_at DESC LIMIT 20`.\nThere are millions of rows and the query must avoid scanning all orders for a customer.\nChoose a B-tree index and justify its column order for this query. Assume the database supports\nmixed sort directions in composite indexes and can scan this index in query order.",
+    "Context": null,
+    "Reference Answer": "A composite index on `(customer_id, created_at DESC)`."
+  },
+  "human_expectation": {
+    "case_id": "N1",
+    "answer_bloom": "unknown",
+    "alignment": "does_not_demonstrate",
+    "evidence": "A composite index on `(customer_id, created_at DESC)`.",
+    "reason": "The answer supplies a plausible index and column order. The result alone leaves the cognitive process uncertain. The required justification for the column order is absent."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "evidence_locatable": false,
+    "development_check": {
+      "bloom_matches": true,
+      "alignment_matches": false,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    }
+  },
+  "qwen": {
+    "execution": "not_requested",
+    "reason": "Explicit --allow-qwen-http authorization required"
+  }
+}

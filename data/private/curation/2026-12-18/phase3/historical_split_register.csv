@@ -1,0 +1,401 @@
+﻿Question ID,Original Split,Original Answer Bloom,Original Answer Evidence,Original Alignment,Exposure rule,Exposure reason
+Q408-2021-DSA-001,train,Apply,"Supplied explanation follows q, rewires h->next, and resets p for the one-data-node case.",demonstrates,train_only,historical dataset membership
+Q408-2021-DSA-002,train,,,,train_only,historical dataset membership
+Q408-2021-DSA-003,dev,,,,train_only,historical dataset membership
+Q408-2021-DSA-004,train,,,,train_only,historical dataset membership
+Q408-2021-DSA-006,train,,,,train_only,historical dataset membership
+Q408-2021-DSA-007,test,,,,train_only,historical dataset membership
+Q408-2021-DSA-008,train,,,,train_only,historical dataset membership
+Q408-2021-DSA-009,dev,,,,train_only,historical dataset membership
+Q408-2021-COA-013,train,,,,train_only,historical dataset membership
+Q408-2021-COA-016,train,,,,train_only,historical dataset membership
+Q408-2021-COA-018,train,,,,train_only,historical dataset membership
+Q408-2021-COA-019,train,,,,train_only,historical dataset membership
+Q408-2021-COA-020,train,,,,train_only,historical dataset membership
+Q408-2021-COA-021,train,,,,train_only,historical dataset membership
+Q408-2021-COA-022,test,,,,train_only,historical dataset membership
+Q408-2021-OS-024,train,,,,train_only,historical dataset membership
+Q408-2021-OS-026,train,,,,train_only,historical dataset membership
+Q408-2021-OS-027,test,,,,train_only,historical dataset membership
+Q408-2021-OS-028,test,,,,train_only,historical dataset membership
+Q408-2021-OS-029,test,,,,train_only,historical dataset membership
+Q408-2021-OS-030,train,,,,train_only,historical dataset membership
+Q408-2021-OS-031,test,,,,train_only,historical dataset membership
+Q408-2021-OS-032,train,,,,train_only,historical dataset membership
+Q408-2021-CN-035,train,,,,train_only,historical dataset membership
+Q408-2021-CN-036,train,,,,train_only,historical dataset membership
+Q408-2021-CN-037,train,,,,train_only,historical dataset membership
+Q408-2021-CN-038,train,,,,train_only,historical dataset membership
+Q408-2021-CN-039,dev,,,,train_only,historical dataset membership
+Q408-2022-DSA-001,train,,,,train_only,historical dataset membership
+Q408-2022-DSA-002,train,,,,train_only,historical dataset membership
+Q408-2022-DSA-003,train,,,,train_only,historical dataset membership
+Q408-2022-DSA-005,dev,,,,train_only,historical dataset membership
+Q408-2022-DSA-006,train,,,,train_only,historical dataset membership
+Q408-2022-DSA-007,train,,,,train_only,historical dataset membership
+Q408-2022-DSA-008,train,,,,train_only,historical dataset membership
+Q408-2022-DSA-009,train,,,,train_only,historical dataset membership
+Q408-2022-DSA-010,train,,,,train_only,historical dataset membership
+Q408-2022-DSA-011,dev,,,,train_only,historical dataset membership
+Q408-2022-COA-014,train,,,,train_only,historical dataset membership
+Q408-2022-COA-015,train,,,,train_only,historical dataset membership
+Q408-2022-COA-016,dev,,,,train_only,historical dataset membership
+Q408-2022-COA-017,train,,,,train_only,historical dataset membership
+Q408-2022-COA-018,train,,,,train_only,historical dataset membership
+Q408-2022-COA-019,train,,,,train_only,historical dataset membership
+Q408-2022-OS-024,dev,,,,train_only,historical dataset membership
+Q408-2022-OS-025,train,,,,train_only,historical dataset membership
+Q408-2022-OS-026,train,,,,train_only,historical dataset membership
+Q408-2022-OS-027,train,,,,train_only,historical dataset membership
+Q408-2022-OS-028,train,,,,train_only,historical dataset membership
+Q408-2022-OS-029,train,,,,train_only,historical dataset membership
+Q408-2022-OS-030,train,,,,train_only,historical dataset membership
+Q408-2022-OS-031,train,,,,train_only,historical dataset membership
+Q408-2022-OS-032,train,,,,train_only,historical dataset membership
+Q408-2022-CN-033,dev,,,,train_only,historical dataset membership
+Q408-2022-CN-035,test,,,,train_only,historical dataset membership
+Q408-2022-CN-036,train,,,,train_only,historical dataset membership
+Q408-2022-CN-037,train,,,,train_only,historical dataset membership
+Q408-2022-CN-039,train,,,,train_only,historical dataset membership
+Q408-2022-CN-040,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-001,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-002,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-003,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-005,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-006,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-007,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-008,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-009,test,,,,train_only,historical dataset membership
+Q408-2023-DSA-010,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-011,train,,,,train_only,historical dataset membership
+Q408-2023-COA-014,train,,,,train_only,historical dataset membership
+Q408-2023-COA-015,train,,,,train_only,historical dataset membership
+Q408-2023-COA-016,train,,,,train_only,historical dataset membership
+Q408-2023-COA-017,train,,,,train_only,historical dataset membership
+Q408-2023-COA-018,train,,,,train_only,historical dataset membership
+Q408-2023-COA-019,test,,,,train_only,historical dataset membership
+Q408-2023-COA-020,train,,,,train_only,historical dataset membership
+Q408-2023-OS-023,train,,,,train_only,historical dataset membership
+Q408-2023-OS-024,train,,,,train_only,historical dataset membership
+Q408-2023-OS-026,train,,,,train_only,historical dataset membership
+Q408-2023-OS-027,train,,,,train_only,historical dataset membership
+Q408-2023-OS-028,dev,,,,train_only,historical dataset membership
+Q408-2023-OS-029,train,,,,train_only,historical dataset membership
+Q408-2023-OS-030,train,,,,train_only,historical dataset membership
+Q408-2023-OS-031,train,,,,train_only,historical dataset membership
+Q408-2023-OS-032,train,,,,train_only,historical dataset membership
+Q408-2023-CN-033,test,,,,train_only,historical dataset membership
+Q408-2023-CN-034,train,,,,train_only,historical dataset membership
+Q408-2023-CN-035,train,,,,train_only,historical dataset membership
+Q408-2023-CN-036,test,,,,train_only,historical dataset membership
+Q408-2023-CN-037,train,,,,train_only,historical dataset membership
+Q408-2023-CN-038,train,,,,train_only,historical dataset membership
+Q408-2023-CN-039,dev,,,,train_only,historical dataset membership
+Q408-2023-CN-040,dev,,,,train_only,historical dataset membership
+Q408-2021-DSA-041a,train,Create,"Supplied summary assembles degree counting, odd-degree counting and a return condition into an algorithm.",demonstrates,train_only,historical dataset membership
+Q408-2021-DSA-041b,train,Apply,"Supplied code executes nested matrix loops, parity tests and the 0-or-2 decision.",demonstrates,train_only,historical dataset membership
+Q408-2021-DSA-041c,train,Analyse,Supplied summary relates the full matrix scan to O(n^2) and fixed scalar storage to O(1).,demonstrates,train_only,historical dataset membership
+Q408-2021-DSA-042a,test,,,,train_only,historical dataset membership
+Q408-2021-DSA-042b,test,Analyse,Supplied solution counts inner comparisons by summing (n-1)+...+1.,demonstrates,train_only,historical dataset membership
+Q408-2021-DSA-042c,test,Evaluate,Supplied solution judges instability using equal-element order and justifies changing < to <=.,demonstrates,train_only,historical dataset membership
+Q408-2021-COA-043a,dev,Apply,"Supplied summary maps widths to ALU=16, IR=16, MAR=20, MDR=8 and memory=2^20 bytes.",demonstrates,train_only,historical dataset membership
+Q408-2021-COA-043b,dev,Apply,"Supplied summary computes 2^4, 2^6-1 and four registers from opcode and register fields.",demonstrates,train_only,historical dataset membership
+Q408-2021-COA-043d,dev,Understand,Supplied summary explains sign extension by the signed displacement interpretation.,demonstrates,train_only,historical dataset membership
+Q408-2021-COA-043e,dev,Understand,Supplied summary identifies J and relates it to writing the target into PC low bits.,demonstrates,train_only,historical dataset membership
+Q408-2021-COA-044a,train,Apply,Supplied summary obtains a 12-bit offset and partitions A29-A12 versus A11-A0.,demonstrates,train_only,historical dataset membership
+Q408-2021-COA-044b,train,Apply,"Supplied summary partitions the address into 15 tag, 3 set and 12 offset bits.",demonstrates,train_only,historical dataset membership
+Q408-2021-COA-044c,train,Apply,"Supplied summary maps VPN mod 8 and traces set 4 through 12,4,12,20.",demonstrates,train_only,historical dataset membership
+Q408-2021-COA-044d,train,Analyse,Supplied summary distinguishes growing VPN/tag bits from unchanged offset and index bits.,demonstrates,train_only,historical dataset membership
+Q408-2021-OS-045a,train,Understand,Supplied summary explains that concurrent shared-variable updates could corrupt semaphore semantics.,demonstrates,train_only,historical dataset membership
+Q408-2021-OS-045c,train,Understand,Supplied summary rejects user-mode interrupt control because the instructions are privileged.,demonstrates,train_only,historical dataset membership
+Q408-2021-CN-047a,train,Understand,Supplied summary explains DNS resolution and lists DNS over UDP over IP over Ethernet.,demonstrates,train_only,historical dataset membership
+Q408-2021-CN-047b,train,Apply,"Supplied answer gives learned cc/4, bb/1, aa/2 entries and excludes silent H2.",demonstrates,train_only,historical dataset membership
+Q408-2021-CN-047c,train,Apply,Supplied answer identifies two ARP-query broadcasts and the all-ones destination.,demonstrates,train_only,historical dataset membership
+Q408-2022-DSA-041a,test,Create,Supplied summary constructs an inorder check with retained previous value and early rejection.,demonstrates,train_only,historical dataset membership
+Q408-2022-DSA-041b,test,Apply,Supplied transcription initializes subtree bounds and propagates them bottom-up while checking child-parent inequalities.,demonstrates,train_only,historical dataset membership
+Q408-2022-DSA-042a,train,Create,Supplied summary proposes a retained sorted set or max-heap of ten with conditional replacement.,demonstrates,train_only,historical dataset membership
+Q408-2022-DSA-042b,train,Analyse,Supplied summary ties fixed heap size ten to O(n) time and O(1) auxiliary space.,demonstrates,train_only,historical dataset membership
+Q408-2022-COA-043a,train,Understand,Supplied summary expresses SF=Fs and explains addition/subtraction overflow through sign relations.,demonstrates,train_only,historical dataset membership
+Q408-2022-COA-043b,train,Understand,Supplied summary explains Y as retained input and Z as retained output when the bus is occupied.,demonstrates,train_only,historical dataset membership
+Q408-2022-COA-043c,train,Apply,"Supplied summary computes sixteen registers, identifies IR, and routes rd to the write decoder.",demonstrates,train_only,historical dataset membership
+Q408-2022-COA-043d,train,Apply,"Supplied summary orders PCout/MARin, Read, MDRout/IRin and adds 1+5+1 cycles.",demonstrates,train_only,historical dataset membership
+Q408-2022-COA-043e,train,Remember,Supplied summary names CU as generator and IR/FR as inputs.,demonstrates,train_only,historical dataset membership
+Q408-2022-COA-044a,dev,Apply,"Supplied summary maps 20000 cylinders, eight surfaces and 500 sectors to 15,3,9 bits.",demonstrates,train_only,historical dataset membership
+Q408-2022-COA-044c,dev,Apply,Supplied summary divides 4096 by 64 and explains DMA bus priority through timely transfer needs.,demonstrates,train_only,historical dataset membership
+Q408-2022-OS-045a,train,,,,train_only,historical dataset membership
+Q408-2022-OS-045b,train,Apply,Supplied answer maps shared inode 10 to the same data block 30.,demonstrates,train_only,historical dataset membership
+Q408-2022-OS-045c,train,Apply,Supplied summary counts an inode-block read and data-block-30 read with the directory cached.,demonstrates,train_only,historical dataset membership
+Q408-2022-OS-045d,train,Apply,Supplied summary converts 6 MB to 1536 blocks and compares direct plus single-indirect capacity.,demonstrates,train_only,historical dataset membership
+Q408-2022-OS-046a,train,Create,Supplied summary assembles two zero-initialized semaphores and ordered wait/signal operations in both threads.,demonstrates,train_only,historical dataset membership
+Q408-2022-CN-047a,train,Apply,Supplied summary maps broadcast/collision-domain requirements to a switch then hub.,demonstrates,train_only,historical dataset membership
+Q408-2022-CN-047c,train,Apply,"Supplied summary identifies DHCPDISCOVER, broadcast reception at E0, and FF-FF-FF-FF-FF-FF forwarding destination.",demonstrates,train_only,historical dataset membership
+Q408-2022-CN-047d,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-042a,train,,,,train_only,historical dataset membership
+Q408-2023-DSA-042b,train,Remember,Original-answer portion gives maximum n and minimum m; the explanatory ascending/freezing examples are explicitly independent audit additions.,partly_demonstrates,train_only,historical dataset membership
+Q408-2023-COA-044a,train,Apply,Supplied summary adds instruction 19's eleven bytes to 004010AEH to obtain 004010B9H.,demonstrates,train_only,historical dataset membership
+Q408-2023-COA-044b,train,Apply,Supplied summary identifies relative addressing and adds signed 09H to next PC 0040107BH.,demonstrates,train_only,historical dataset membership
+Q408-2023-COA-044d,train,Analyse,Supplied summary relates instruction 19's page 00401H to earlier execution and absence of replacement.,demonstrates,train_only,historical dataset membership
+Q408-2023-OS-045a,dev,Analyse,Supplied summary identifies the one-shot if and incorrect release value and explains repeated swapping/release.,demonstrates,train_only,historical dataset membership
+Q408-2023-OS-045b,dev,Understand,Supplied summary rejects newSwap because its multiple statements are not atomic and permit interleaving.,demonstrates,train_only,historical dataset membership
+Q408-2023-OS-046a,train,,,,train_only,historical dataset membership
+Q408-2023-OS-046b,train,Understand,Supplied summary relates blocked insertion to mandatory descheduling and ready insertion to eligibility.,demonstrates,train_only,historical dataset membership
+Q408-2023-OS-046c,train,Remember,Supplied summary identifies operation 3 as the driver/interrupt-handling copy.,demonstrates,train_only,historical dataset membership
+Q408-2023-OS-046d,train,Understand,Supplied summary links P being blocked to waiting for input and identifies kernel-mode interrupt execution.,partly_demonstrates,train_only,historical dataset membership
+Q408-2023-CN-047a,test,Remember,"Supplied summary identifies persistent control, nonpersistent data, and login control connection.",demonstrates,train_only,historical dataset membership
+Q408-2023-CN-047b,test,Apply,"Supplied summary accounts for SYN, eighteen thousand data bytes and FIN to obtain 101 and 18102.",demonstrates,train_only,historical dataset membership
+Q408-2023-CN-047c,test,,,,train_only,historical dataset membership
+Q408-2023-CN-047d,test,Apply,"Supplied summary uses one setup round plus 1,2,4,5,6 segment rounds and computes 18000 B/60 ms=2.4 Mbps.",demonstrates,train_only,historical dataset membership
+Q408-2018-DSA-001,train,,,,train_only,historical dataset membership
+Q408-2018-DSA-003,dev,,,,train_only,historical dataset membership
+Q408-2018-DSA-009,train,,,,train_only,historical dataset membership
+Q408-2018-DSA-010,train,,,,train_only,historical dataset membership
+Q408-2018-COA-014,test,,,,train_only,historical dataset membership
+Q408-2018-COA-015,train,,,,train_only,historical dataset membership
+Q408-2018-OS-026,dev,,,,train_only,historical dataset membership
+Q408-2019-DSA-002,train,,,,train_only,historical dataset membership
+Q408-2019-DSA-005,train,,,,train_only,historical dataset membership
+Q408-2019-DSA-009,train,,,,train_only,historical dataset membership
+Q408-2019-DSA-011,train,,,,train_only,historical dataset membership
+Q408-2019-OS-027,train,,,,train_only,historical dataset membership
+Q408-2019-CN-035,train,,,,train_only,historical dataset membership
+Q408-2020-DSA-004,train,,,,train_only,historical dataset membership
+Q408-2020-DSA-007,test,,,,train_only,historical dataset membership
+Q408-2020-DSA-008,test,,,,train_only,historical dataset membership
+Q408-2020-COA-015,train,,,,train_only,historical dataset membership
+Q408-2020-COA-022,test,,,,train_only,historical dataset membership
+Q408-2020-OS-027,train,,,,train_only,historical dataset membership
+Q408-2020-CN-033,test,,,,train_only,historical dataset membership
+Q408-2024-DSA-006,dev,,,,train_only,historical dataset membership
+Q408-2024-COA-020,train,,,,train_only,historical dataset membership
+Q408-2024-CN-033,train,,,,train_only,historical dataset membership
+Q408-2024-CN-038,train,,,,train_only,historical dataset membership
+Q408-2024-DSA-041,dev,Create,"Supplied summary combines indegree construction, iterative removal and exactly-one-candidate checks with complete processing.",partly_demonstrates,train_only,historical dataset membership
+Q408-2025-DSA-001,test,,,,train_only,historical dataset membership
+Q408-2025-COA-014,train,,,,train_only,historical dataset membership
+Q408-2025-DSA-042,train,Apply,"Supplied summary gives duration 12, a/e/m/n, concurrent b/c/d, j slack 6, and b=4 or k=1.",demonstrates,train_only,historical dataset membership
+Q408-2009-DSA-003,,,,,train_only,phase1 pilot
+Q408-2017-DSA-001,,,,,train_only,phase1 pilot
+Q408-2009-DSA-041,,,,,train_only,phase1 pilot
+Q408-2009-COA-043a,,,,,train_only,phase1 pilot
+Q408-2009-COA-043b,,,,,train_only,phase1 pilot
+Q408-2017-COA-014,,,,,train_only,phase1 pilot
+Q408-2009-OS-024,,,,,train_only,phase1 pilot
+Q408-2017-OS-023,,,,,train_only,phase1 pilot
+Q408-2017-OS-025,,,,,train_only,phase1 pilot
+Q408-2009-CN-033,,,,,train_only,phase1 pilot
+Q408-2009-CN-034,,,,,train_only,phase1 pilot
+Q408-2017-CN-035,,,,,train_only,phase1 pilot
+Q408-2009-DSA-008,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-DSA-009,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-DSA-010,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-DSA-004,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-DSA-007,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-DSA-009,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-COA-011,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-COA-014,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-COA-015,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-COA-016,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-COA-015,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-OS-025,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-OS-027,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-OS-028,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-OS-027,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-OS-030,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-OS-031,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-CN-035,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-CN-036,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-CN-038,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2009-CN-040,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-CN-033,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-CN-036,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-CN-038,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-DSA-001,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-DSA-006,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-DSA-007,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-DSA-011,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-COA-013,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-COA-017,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-COA-018,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-COA-019,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-COA-022,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-OS-023,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-OS-024,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-OS-025,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-OS-028,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-OS-030,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-OS-032,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-CN-033,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-CN-035,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-CN-039,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-DSA-004,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-DSA-005,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-DSA-007,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-DSA-009,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-COA-013,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-COA-016,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-COA-018,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-COA-022,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-OS-023,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-OS-024,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-OS-025,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-OS-028,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-OS-029,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-OS-031,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-CN-033,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-CN-034,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-CN-035,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-CN-036,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-CN-038,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-CN-039,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-CN-040,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-DSA-003,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-DSA-005,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-DSA-011,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-COA-013,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-COA-016,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-COA-017,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-COA-019,,,,,train_only,group family with exposed member
+Q408-2012-OS-024,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-OS-028,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-OS-029,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-OS-031,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-CN-033,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-CN-034,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-CN-035,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-CN-036,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-CN-038,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-CN-039,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2012-CN-040,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-DSA-001,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-DSA-003,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-DSA-004,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-DSA-006,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-DSA-011,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-COA-015,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-COA-017,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-COA-018,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-COA-020,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-COA-021,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-OS-023,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-OS-024,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-OS-025,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-OS-028,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-OS-032,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-CN-033,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-CN-036,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-CN-038,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2013-CN-039,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-DSA-001,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-DSA-002,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-DSA-003,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-DSA-005,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-DSA-006,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-COA-013,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-COA-015,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-COA-016,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-COA-019,,,,,train_only,group family with exposed member
+Q408-2014-COA-020,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-OS-023,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-OS-024,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-OS-025,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-OS-027,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-OS-028,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-OS-031,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-033,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-034,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-035,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-036,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-038,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-039,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-DSA-002,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-DSA-003,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-DSA-005,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-DSA-010,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-COA-013,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-COA-014,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-COA-017,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-COA-018,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-OS-025,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-OS-027,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-OS-028,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-033,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-034,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-035,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-036,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-039,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-DSA-001,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-DSA-002,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-DSA-005,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-DSA-007,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-COA-012,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-COA-014,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-COA-015,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-COA-016,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-COA-019,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-COA-022,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-OS-023,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-OS-024,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-OS-025,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-OS-026,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-OS-028,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-OS-031,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-CN-033,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-CN-034,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-CN-035,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-CN-036,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-CN-038,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-CN-039,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-CN-034,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-CN-040,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2011-CN-037,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2010-CN-034,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-DSA-041,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-043a,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-CN-043b,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-COA-044c,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-COA-044d,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2014-OS-047,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-DSA-041,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-OS-045,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-047a,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-047b,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2015-CN-047c,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-DSA-042a,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-DSA-042b,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-DSA-043,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-OS-046a,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-OS-046b,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-COA-045c,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2016-COA-045d,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-DSA-041,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-DSA-042b,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-COA-044a,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-COA-043c,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-OS-046,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-CN-047b,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-CN-047c,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant
+Q408-2017-COA-044d,,,,,not_formally_assigned,no documented pilot or previous model use; curation seen by assistant

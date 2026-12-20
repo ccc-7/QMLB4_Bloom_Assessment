@@ -1,0 +1,83 @@
+{
+  "kind": "smoke_test",
+  "method": "qwen-zero",
+  "input": {
+    "Question": "Define a Stack.",
+    "Context": "A data structures course."
+  },
+  "status": "ok",
+  "bloom": "Remember",
+  "evidence": "Define a Stack.",
+  "rationale": "The verb 'define' asks for a factual, verbatim recall of the meaning or standard description of a Stack, which aligns with the 'Remember' level of Bloom's taxonomy—requiring retrieval of basic terminology or concepts from memory.",
+  "confidence": null,
+  "diagnostic": "ok",
+  "prompt_version": "qmlb4-question-v1",
+  "requested_model": "qwen-plus",
+  "returned_model": "qwen-plus",
+  "request_id": "eaa13c0e-aa0b-92cd-9882-a94d7b041966",
+  "usage": {
+    "prompt_tokens": 252,
+    "completion_tokens": 77,
+    "total_tokens": 329
+  },
+  "config": {
+    "model": "qwen-plus",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "timeout": 30,
+    "retries": 0,
+    "max_output_tokens": 512,
+    "max_requests": 1,
+    "max_reserved_tokens": 200000,
+    "retry_delay": 1,
+    "enable_thinking": false
+  },
+  "trace": {
+    "prompt_version": "qmlb4-question-v1",
+    "example_ids": [],
+    "selection_strategy": "zero-shot-no-examples",
+    "attempts": [
+      {
+        "attempt": 1,
+        "requested_model": "qwen-plus",
+        "actual_model": "qwen-plus",
+        "request_id": "eaa13c0e-aa0b-92cd-9882-a94d7b041966",
+        "http_status": 200,
+        "request_settings": {
+          "temperature": 0,
+          "max_tokens": 512,
+          "response_format": {
+            "type": "json_object"
+          },
+          "non_thinking_fields": {
+            "enable_thinking": false
+          },
+          "redirect_policy": "reject"
+        },
+        "server_non_thinking_confirmed": null,
+        "usage": {
+          "prompt_tokens": 252,
+          "completion_tokens": 77,
+          "total_tokens": 329
+        },
+        "reservation": 2192,
+        "status": "received"
+      }
+    ],
+    "status": "ok"
+  },
+  "local_budget": {
+    "requests": 1,
+    "reserved_units": 2192
+  },
+  "non_thinking": {
+    "explicit_request_fields": {
+      "enable_thinking": false
+    },
+    "server_confirmed": "unknown",
+    "compatibility": "Model and endpoint configured; explicit request setting recorded; server effect unconfirmed"
+  },
+  "transport_mode": "http",
+  "source_sha256": "not_loaded",
+  "smoke_id": "20261207T070314Z_fdf9b628",
+  "output_path": "C:\\Users\\cty\\Desktop\\QMLB4_Bloom_Assessment\\outputs\\smoke\\20261207T070314Z_fdf9b628\\result.json"
+}

@@ -1,0 +1,184 @@
+{
+  "target": 230,
+  "candidates": 230,
+  "new_after_pilot": 218,
+  "course_counts": {
+    "DSA": 45,
+    "COA": 55,
+    "OS": 60,
+    "CN": 70
+  },
+  "batch_stats": [
+    {
+      "batch": "batch01",
+      "count": 30,
+      "by_course": {
+        "DSA": 6,
+        "COA": 7,
+        "OS": 8,
+        "CN": 9
+      },
+      "input_sha256": "785941edf72a29409dd139be337cfc4453d6f597c17ca026af535634a6b46cf6",
+      "key_consistency": "pass",
+      "structure": "pass"
+    },
+    {
+      "batch": "batch02",
+      "count": 29,
+      "by_course": {
+        "DSA": 7,
+        "COA": 8,
+        "OS": 8,
+        "CN": 6
+      },
+      "input_sha256": "b60618791cf04b5e34e28a2efdd36a312f2b25b84de46822309a9392af955d3b",
+      "key_consistency": "pass",
+      "structure": "pass"
+    },
+    {
+      "batch": "batch03",
+      "count": 28,
+      "by_course": {
+        "DSA": 6,
+        "COA": 7,
+        "OS": 8,
+        "CN": 7
+      },
+      "input_sha256": "b7340c9ac69ddcc2729b77861a28183a1c6729b1ac55f3e336437af144db18ce",
+      "key_consistency": "pass",
+      "structure": "pass"
+    },
+    {
+      "batch": "batch04",
+      "count": 26,
+      "by_course": {
+        "DSA": 5,
+        "COA": 6,
+        "OS": 7,
+        "CN": 8
+      },
+      "input_sha256": "13619ace0fe083c2142e2acb8ba01355cf705192007c5042a7686c526c226ca4",
+      "key_consistency": "pass",
+      "structure": "pass"
+    },
+    {
+      "batch": "batch05",
+      "count": 24,
+      "by_course": {
+        "DSA": 5,
+        "COA": 6,
+        "OS": 7,
+        "CN": 6
+      },
+      "input_sha256": "c715f599ec7bb403c5e9886b5d38f7434e369aed911f60f3d966d485e767f6b6",
+      "key_consistency": "pass",
+      "structure": "pass"
+    },
+    {
+      "batch": "batch06",
+      "count": 26,
+      "by_course": {
+        "DSA": 5,
+        "COA": 6,
+        "OS": 7,
+        "CN": 8
+      },
+      "input_sha256": "cf862b153c6207e54adcde8f874440f7a66937153e6daf055cd5459d6fccf812",
+      "key_consistency": "pass",
+      "structure": "pass"
+    },
+    {
+      "batch": "batch07",
+      "count": 23,
+      "by_course": {
+        "DSA": 4,
+        "COA": 6,
+        "OS": 6,
+        "CN": 7
+      },
+      "input_sha256": "565dda69154c25b894a06b3ccaed7eebeb6678c4e46ea49724a55b5cb26338d0",
+      "key_consistency": "pass",
+      "structure": "pass"
+    },
+    {
+      "batch": "batch08",
+      "count": 24,
+      "by_course": {
+        "DSA": 4,
+        "COA": 6,
+        "OS": 6,
+        "CN": 8
+      },
+      "input_sha256": "512ea38d7827a606b65b167f0f721007c8cda9c3bdf2ff7c3a80cb15a3371052",
+      "key_consistency": "pass",
+      "structure": "pass"
+    },
+    {
+      "batch": "batch09",
+      "count": 8,
+      "by_course": {
+        "CN": 8
+      },
+      "input_sha256": "994979d00d8c163aa097ba9a46896d061ddab924c06f19edff2bb367da6f27a8",
+      "key_consistency": "pass",
+      "structure": "pass"
+    }
+  ],
+  "exact_text_duplicate_candidates": 0,
+  "human_gold": 0,
+  "split_frozen": false,
+  "source_pdf_sha256_verified": 18,
+  "source_phase1_file_hashes_verified": 19,
+  "updated_at": "2026-12-18T13:46:16.978716",
+  "status": "candidate_extraction_complete_pending_content_review_high_order_supplement_and_split",
+  "groups": 222,
+  "old_real": 212,
+  "old_real_by_course": {
+    "DSA": 66,
+    "COA": 56,
+    "OS": 50,
+    "CN": 40
+  },
+  "old_csv_sha256": "53a31bff8c2ff29458294d87974a39a2ee23fe52309e72a112cb7ef3fe7350f2",
+  "near_duplicate_threshold": 0.55,
+  "near_duplicate_pairs": 29,
+  "near_duplicates_by_pool": {
+    "new_candidate": 15,
+    "existing_real": 14
+  },
+  "bloom_counts": {
+    "Analyse": 12,
+    "Apply": 112,
+    "Evaluate": 1,
+    "Remember": 41,
+    "Understand": 64
+  },
+  "year_counts": {
+    "2009": 25,
+    "2017": 21,
+    "2010": 31,
+    "2011": 29,
+    "2012": 26,
+    "2013": 25,
+    "2014": 26,
+    "2015": 23,
+    "2016": 24
+  },
+  "question_type_counts": {
+    "MCQ": 227,
+    "composite": 1,
+    "composite_subquestion": 2
+  },
+  "same_group_2016_CN": "Q33–41 (8 rows; Q41 not extracted)",
+  "old_candidate_id_overlap": 0,
+  "old_candidate_group_overlap": 0,
+  "phase1_development_groups": 11,
+  "hold_excluded": 2,
+  "rights": "private_only_pending_verification",
+  "formal_test_run": false,
+  "paid_api_used": false,
+  "original_windows_repository_access": false,
+  "source_question_extraction_method": "AI visual transcription; no Chinese OCR",
+  "answer_extraction_scope": "218 new MCQs: source answer key and matched option translation; no full source solution",
+  "generated_at": "2026-12-18T13:48:32.180188"
+}

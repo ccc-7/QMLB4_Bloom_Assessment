@@ -1,0 +1,63 @@
+Question ID,Course,Old Bloom Label,Independent Bloom Label,Evidence,Rationale,Owner Decision,Owner Notes
+Q408-2009-DSA-003,DSA,Analyse,Apply,"Given the binary tree shown in the diagram, let N denote its root, L the root's left subtree and R the root's right subtree. If the traversal yields the node sequence 3, 1, 7, 5, 6, 2, 4, which traversal order is used?",Trace right-root-left traversal against the supplied tree. Answer D matches.,,
+Q408-2017-DSA-004,DSA,Understand,Analyse,"For the preorder and inorder sequences of a non-empty binary tree to be identical, what condition must all non-leaf nodes satisfy?",Derive that no node may have a left child if preorder equals inorder.,,
+Q408-2017-DSA-009,DSA,Remember,Understand,Which application is suitable for using a B+ tree?,Relate B+ tree range/index properties to relational indexing.,,
+Q408-2020-DSA-004,DSA,Apply,Analyse,"A forest F corresponds to a binary tree T. The preorder traversal of F is a, b, c, d, e, f and its inorder traversal is b, a, d, f, e, c. What is the postorder traversal of T?",Reconstruct binary tree from corresponding traversals then derive postorder.,,
+Q408-2020-DSA-008,DSA,Understand,Remember,"When an AOE network is used to estimate a project's schedule, which statement is correct?",Recall critical path is longest weighted source-sink path.,,
+Q408-2021-DSA-004,DSA,Apply,Analyse,"Forest F corresponds to binary tree T. T has preorder a,b,d,c,e,g,f and inorder b,d,a,e,g,c,f. How many trees are in F?",Reconstruct tree and count right-sibling chain roots; three.,,
+Q408-2021-DSA-009,DSA,Analyse,Apply,"An order-3 B-tree has height 3, with the root at level 1. If level 2 contains four keys in total, what is the maximum possible number of nodes?",Maximize second-level nodes with four keys and count children; 1+3+7=11.,,
+Q408-2021-DSA-042b,DSA,Analyse,Apply,"If a contains n elements, how many element-to-element comparisons are performed during this algorithm?",Count pairwise comparisons using arithmetic series.,,
+Q408-2022-DSA-001,DSA,Analyse,Apply,What is the time complexity of this code?,Sum geometric inner loop counts; linear.,,
+Q408-2022-DSA-006,DSA,Analyse,Understand,"For an undirected graph G=(V,E), which statement is correct?",Relate connected graph edge lower bound to impossibility; D.,,
+Q408-2023-DSA-003,DSA,Remember,Understand,"When sparse matrix M is stored as a table of triples, what data must be stored in addition to that table?
+I. Number of rows of M
+II. Number of rows containing nonzero elements
+III. Number of columns of M
+IV. Number of columns containing nonzero elements","Identify matrix dimensions needed to represent trailing empty rows/columns; I,III.",,
+Q408-2023-DSA-011,DSA,Apply,Analyse,"Quicksort is used for ascending order. After one partition, the sequence is 68,11,70,23,80,77,48,81,93,88. What was that partition's pivot?",Infer pivot from partition invariant; only 81.,,
+Q408-2025-DSA-001,DSA,Analyse,Apply,What is the time complexity of the following nested-loop fragment?,Sum 1 through floor(sqrt(n)); linear.,,
+Q408-2025-DSA-042,DSA,Analyse,Apply,"A project contains twelve activities represented by the AOE network below; edge labels specify activity and duration. Use activity names in your answers.
+(1) What is the minimum project duration, and which activities are critical?
+(2) To complete the project in minimum time, which activities could run concurrently with e?
+(3) Which activity has the greatest time slack, and what is it?
+(4) The project starts at time 0, but b starts at time 6. With all other durations unchanged, what is the largest duration b may have without delaying the project? If b's duration is unchanged, which activity can instead be shortened to avoid delay?","Compute project schedule, critical path, slack and changed duration using AOE forward/backward timing.",,
+Q408-2009-COA-011,COA,Remember,Understand,"In a von Neumann computer, instructions and data are stored in binary form in memory. On what basis does the CPU distinguish between them?",Explain distinction by fetch/execute stage rather than storage format.,,
+Q408-2010-COA-019,COA,Understand,Remember,Which of the following does not cause an instruction pipeline stall?,Recall forwarding mitigates data hazards rather than causing stalls.,,
+Q408-2011-COA-016,COA,Understand,Remember,Displacement addressing generates an effective address by adding a register's content to a formal address. Which addressing mode is not displacement addressing?,Identify indirect mode outside displacement modes.,,
+Q408-2013-COA-020,COA,Understand,Remember,Which measures improve RAID reliability? I. Disk mirroring. II. Striping. III. Parity. IV. Adding a cache mechanism.,Recall mirroring and parity provide redundancy.,,
+Q408-2016-COA-019,COA,Analyse,Apply,"In a five-stage basic pipeline without forwarding (instruction fetch, decode/register read, execution, memory access, register write-back), which pair of instructions has a data hazard? I1: add R1,R2,R3; (R2)+(R3)→R1; I2: add R5,R2,R4; (R2)+(R4)→R5; I3: add R4,R5,R3; (R5)+(R3)→R4; I4: add R5,R2,R6; (R2)+(R6)→R5.",Trace RAW register dependency I2 writes R5 I3 reads it.,,
+Q408-2017-COA-043c,COA,Analyse,Understand,"The return values of f1(24) and f2(24) are respectively 33,554,431 and 33,554,432.0. Why are they different?",Explain representational precision differences between integer and floating-point formats.,,
+Q408-2017-COA-044d,COA,Evaluate,Understand,Instruction 23 shl implements power*2 by shifting left. Can the shl instruction also implement power*2 in f2? Why?,Explain why integer shift does not perform floating-point doubling in general.,,
+Q408-2020-COA-015,COA,Remember,Understand,Which statement about the TLB and cache is incorrect?,Distinguish SRAM-based TLB/cache from DRAM; exam model assumes memory miss lookup.,,
+Q408-2021-COA-020,COA,Understand,Remember,Which item is not an I/O interface?,Identify device rather than interface.,,
+Q408-2022-COA-017,COA,Apply,Understand,"A memory module contains eight 8192 x 8192 x 8-bit DRAM chips, uses byte addressing, supports burst transfers and has a 64-bit memory bus. Each chip has a row buffer. Which statement is incorrect?","Source PDF p3 and solution p3 confirm C, but booklet misderives 29 chip-address pins from total module capacity and asserts interleaving from bus width alone. B is also questionable for a parallel rank. Replace.",,
+Q408-2022-COA-018,COA,Understand,Remember,"Which items are specified by an instruction set architecture (ISA)?
+I. Instruction word formats and instruction types
+II. CPU clock period
+III. Number and width of general-purpose registers
+IV. Adder carry implementation",Recall ISA-level rather than implementation-level attributes.,,
+Q408-2022-COA-043d,COA,Analyse,Apply,"What is the instruction-fetch control-signal sequence, ignoring PC increment? If memory read from issuing Read until data arrives in MDR takes five clock cycles, what is the minimum total fetch time?",Trace instruction fetch micro-operations and sum 1+5+1.,,
+Q408-2022-COA-043e,COA,Understand,Remember,Which component generates the control signals? Which registers shown in the figure send output signals to that component's inputs?,Recall CU and IR/FR signals in supplied datapath.,,
+Q408-2023-COA-019,COA,Analyse,Apply,"A RISC processor has five stages: fetch, decode/operand-read, execute, memory-access, write-back. Forwarding handles data hazards and hardware stalling handles control hazards. During I1-I4, which instructions incur pipeline stalls?",Trace load-use data hazard and taken/unknown branch stalls.,,
+Q408-2023-COA-044d,COA,Analyse,Apply,"When instruction 19 is executed for the first time, will its instruction fetch cause a page fault? Why?",Compare instruction virtual page with earlier fetched code; no replacement.,,
+Q408-2011-OS-026,OS,Understand,Remember,"After a user program issues a disk I/O request, which is the correct processing sequence?",Recall I/O call and completion handler sequence.,,
+Q408-2013-OS-025,OS,Understand,Remember,"After a user program issues a disk I/O request, processing is user program→system call handler→device driver→interrupt handler. Which program calculates the cylinder, head and sector numbers of the data on disk?",Recall controller/driver address conversion role in exam model.,,
+Q408-2015-OS-028,OS,Understand,Remember,What is the main purpose of maintaining a disk buffer in system memory?,Recall buffering reduces disk accesses.,,
+Q408-2016-OS-026,OS,Understand,Remember,"A system uses the enhanced CLOCK replacement algorithm. Page table field A is the reference bit and M the modified bit. A=0 means not referenced recently, A=1 referenced recently, M=0 not modified, M=1 modified. Pages are classified by (A,M) into (0,0),(1,0),(0,1),(1,1). In what order does the algorithm evict these classes?",Recall enhanced CLOCK class preference.,,
+Q408-2016-OS-046a,OS,Analyse,Understand,"If the scheduler uses only nice as the priority, i.e. priority=nice, starvation may occur. Why?",Explain how fixed nice-based priorities can lead to starvation.,,
+Q408-2021-OS-024,OS,Understand,Remember,"Which operations must the OS perform when creating a new process?
+I. Allocate a blank process control block.
+II. Initialize the process control block.
+III. Set the process state to running.",Recall PCB allocation and initialization; ready not necessarily running.,,
+Q408-2022-OS-045a,OS,Understand,Apply,What is the content of each directory entry in directory file stu?,Read name/inode pairs from tree; two entries.,,
+Q408-2022-OS-045b,OS,Understand,Apply,"What is the value of x, the disk block occupied by file doc?",Infer same inode implies same data block 30.,,
+Q408-2023-OS-045b,OS,Evaluate,Analyse,"Can function call newSwap(&key,&lock) replace instruction ""swap key,lock"" to implement critical-section mutual exclusion? Why?",Explain non-atomic interleaving defeats lock acquisition.,,
+Q408-2023-OS-046b,OS,Understand,Apply,After which operation must the CPU switch away from P? After which operation can the scheduler select P to run again?,Locate state transitions in specified operation sequence.,,
+Q408-2012-CN-040,CN,Understand,Remember,"The diagram shows email transmission and reception between user 1 and user 2: user 1→(1)→user 1's mail server→(2)→user 2's mail server→(3)→user 2. Which application-layer protocols can be used in stages 1, 2 and 3 respectively?",Recall SMTP transfers and POP3 retrieval.,,
+Q408-2013-CN-036,CN,Remember,Understand,Which medium access control method can experience collisions?,Distinguish contention-based CSMA from division schemes.,,
+Q408-2014-CN-039,CN,Understand,Remember,Which statements about UDP are correct? I. Provides connectionless service. II. Provides multiplexing/demultiplexing. III. Ensures reliable data transfer through error checking.,Recall UDP connectionless multiplexing but no reliability guarantee.,,
+Q408-2015-CN-034,CN,Understand,Analyse,"The results of encoding bit stream 01100111 using two schemes are shown (diagram: encoding 1 has levels low, high, high, low, low, high, high, high; encoding 2 uses the following first/second half-bit levels: LH, HL, HL, LH, LH, HL, HL, HL, where L is low and H is high). What are encoding 1 and encoding 2 respectively?",Infer NRZ and Manchester from level/transition patterns.,,
+Q408-2017-CN-040,CN,Understand,Remember,Which statement about FTP is incorrect?,"Recall FTP port20 at server, not client.",,
+Q408-2021-CN-047b,CN,Analyse,Apply,"If S's switching table entries have the form <MAC address, port>, what are its contents at t1?",Simulate switch source MAC learning through ARP/DNS/router traffic.,,
+Q408-2021-CN-047c,CN,Analyse,Apply,"From t0 to t1, what is the minimum number of frames related to this Web visit that H2 receives? What type are they and what is their destination MAC address?",Count flooded ARP requests for DNS and gateway.,,
+Q408-2024-CN-033,CN,Analyse,Apply,"Given the packet-switched network and link bandwidths below, approximately what is the maximum throughput from H1 to H2?",Find end-to-end bottleneck 10 Mbps despite faster core paths.,,

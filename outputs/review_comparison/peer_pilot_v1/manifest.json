@@ -1,0 +1,9 @@
+{
+  "kind": "single-reviewer developmental pilot; not blind gold",
+  "reviewer_id": "PEER-001",
+  "source_word": "docs\\reviews\\2026-12-08\\QMLB4_Independent_Answer_Review_Completed.docx",
+  "source_word_sha256": "3f5d5e97ef658358d6852bbed2bd3a4de9588ac4eb9b11f00982d1581407baae",
+  "cases_sha256": "793972ca783046f4221a1a205d3908745ad82a725adf99d1a3dda7231a5e3c35",
+  "qwen_execution": "not_requested",
+  "prompt_version": "qmlb4-answer-v2"
+}

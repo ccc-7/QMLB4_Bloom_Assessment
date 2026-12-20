@@ -1,0 +1,70 @@
+{
+  "case_id": "R04",
+  "input": {
+    "Question": "Define an operating-system capability in terms of authority and possession. State its usual two logical components.",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: ok. The explicit directive requests recalling a definition, mapped by the Verb Rule baseline to Remember. This lexical rule does not establish the full cognitive demand; confidence is uncalibrated. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "ok",
+      "answer_status": "abstained",
+      "question_bloom": "Remember",
+      "answer_bloom": null,
+      "question_rationale": "The explicit directive requests recalling a definition, mapped by the Verb Rule baseline to Remember. This lexical rule does not establish the full cognitive demand; confidence is uncalibrated.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "execution": "local_baseline"
+  },
+  "qwen": {
+    "demonstrated_bloom": "Remember",
+    "evidence": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder.",
+    "evidence_status": "ok",
+    "alignment_status": "does_not_demonstrate",
+    "rationale": "The primary cognitive demand is definition—specifically, defining 'capability' *in terms of authority and possession* and stating its *usual two logical components*. The Reference Answer correctly recalls the core idea (unforgeable token/reference granting authority to its holder), satisfying Remember-level recall. However, it omits both required elements: (1) explicit articulation of *possession* as a necessary condition (e.g., 'authority is bound to possession—the holder *has* the capability, and only possession confers authority'), and (2) naming the two logical components (typically: *a reference to an object* and *a set of access rights*). The quotation supports only partial recall; it does not demonstrate the task-specified definitional structure or component enumeration. No context is missing—the task is self-contained—but the answer is incomplete by explicit instruction.\nFeedback: State how possession enables authority (e.g., 'authority is inseparable from possession—the capability must be held to exercise it') and name the two components (e.g., 'an object identifier and a permission set').",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "cbd54eae-238d-9e1b-8369-3078659793b7",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 502,
+            "completion_tokens": 276,
+            "total_tokens": 778
+          },
+          "reservation": 3550,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Remember",
+      "model_alignment": "does_not_demonstrate"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\"status\": \"ok\", \"answer_bloom\": \"Remember\", \"evidence\": \"A capability is an unforgeable token or protected reference that grants authority over an object to its holder.\", \"alignment\": \"does_not_demonstrate\", \"rationale\": \"The primary cognitive demand is definition—specifically, defining 'capability' *in terms of authority and possession* and stating its *usual two logical components*. The Reference Answer correctly recalls the core idea (unforgeable token/reference granting authority to its holder), satisfying Remember-level recall. However, it omits both required elements: (1) explicit articulation of *possession* as a necessary condition (e.g., 'authority is bound to possession—the holder *has* the capability, and only possession confers authority'), and (2) naming the two logical components (typically: *a reference to an object* and *a set of access rights*). The quotation supports only partial recall; it does not demonstrate the task-specified definitional structure or component enumeration. No context is missing—the task is self-contained—but the answer is incomplete by explicit instruction.\", \"feedback\": \"State how possession enables authority (e.g., 'authority is inseparable from possession—the capability must be held to exercise it') and name the two components (e.g., 'an object identifier and a permission set').\"}"
+  }
+}

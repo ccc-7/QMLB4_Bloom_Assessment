@@ -1,0 +1,115 @@
+2015|DSA|002|1|B|Apply|Calculate the number of binary trees with a fixed preorder.
+先序序列为 a,b,c,d 的不同二叉树的个数是？
+How many different binary trees have the preorder sequence a,b,c,d?
+13|14|15|16
+=
+2015|DSA|003|1|D|Analyse|Check whether two weight paths can coexist in a Huffman tree.
+下列选项给出的是从根分别到达两个叶结点路径上的权值序列，能属于同一棵哈夫曼树的是？
+Which pair of weight sequences along paths from the root to two leaf nodes can belong to the same Huffman tree?
+24,10,5 和 24,10,7|24,10,5 和 24,12,7|24,10,10 和 24,14,11|24,10,5 和 24,14,6
+24,10,5 and 24,10,7|24,10,5 and 24,12,7|24,10,10 and 24,14,11|24,10,5 and 24,14,6
+2015|DSA|005|1|D|Apply|Enumerate possible depth-first traversals of a given graph.
+设有向图 G=(V,E)，顶点集 V={v₀,v₁,v₂,v₃}，边集 E={<v₀,v₁>,<v₀,v₂>,<v₀,v₃>,<v₁,v₃>}。若从顶点 v₀ 开始对图进行深度优先遍历，则可能得到的不同遍历序列的个数是？
+Let a directed graph G=(V,E) have vertices V={v₀,v₁,v₂,v₃} and edges E={<v₀,v₁>,<v₀,v₂>,<v₀,v₃>,<v₁,v₃>}. How many different depth-first traversal sequences are possible starting from v₀?
+2|3|4|5
+=
+2015|DSA|010|2|C|Apply|Trace comparisons during heap reconstruction.
+已知小根堆为 8,15,10,21,34,16,12，删除关键字 8 之后需重建堆，在此过程中，关键字之间的比较次数是？
+Given a min-heap 8,15,10,21,34,16,12, the heap must be rebuilt after deleting key 8. How many comparisons between keys are made during this process?
+1|2|3|4
+=
+2015|COA|012|2|A|Remember|Recall which program representation hardware directly executes.
+计算机硬件能够直接执行的是？I. 机器语言程序 II. 汇编语言程序 III. 硬件描述语言程序
+Which can computer hardware execute directly? I. Machine-language program. II. Assembly-language program. III. Hardware description language program.
+仅 I|仅 I、II|仅 I、III|I、II、III
+I only|I and II only|I and III only|I, II and III
+2015|COA|013|2|B|Apply|Construct the minimum signed two's-complement value with three ones.
+由 3 个“1”和 5 个“0”组成的 8 位二进制补码，能表示的最小整数是？
+What is the smallest integer representable by an 8-bit binary two's-complement number consisting of three 1s and five 0s?
+−126|−125|−32|−3
+=
+2015|COA|014|2|D|Understand|Distinguish exponent and mantissa overflow conditions.
+下列有关浮点数加减运算的叙述中，正确的是？I. 对阶操作不会引起阶码上溢或下溢 II. 右规和尾数舍入都可能引起阶码上溢 III. 左规时可能引起阶码下溢 IV. 尾数溢出时，结果不一定溢出
+Which statements about floating-point addition and subtraction are correct? I. Exponent alignment does not cause exponent overflow or underflow. II. Right normalization and mantissa rounding can cause exponent overflow. III. Left normalization can cause exponent underflow. IV. Mantissa overflow does not necessarily mean result overflow.
+仅 II、III|仅 I、II、IV|仅 I、III、IV|I、II、III、IV
+II and III only|I, II and IV only|I, III and IV only|I, II, III and IV
+2015|COA|017|2|B|Remember|Recall which memory technology requires refresh.
+下列存储器中，在工作期间需要周期性刷新的是？
+Which memory requires periodic refresh during operation?
+SRAM|SDRAM|ROM|FLASH
+=
+2015|COA|018|2|D|Apply|Identify consecutive accesses mapped to the same memory bank.
+某计算机使用 4 体交叉编址存储器，假定在存储器总线上出现的主存地址（十进制）序列为 8005,8006,8007,8008,8001,8002,8003,8004,8000，则可能发生访存冲突的地址对是？
+A computer uses four-bank interleaved memory. The main-memory address sequence (decimal) on the memory bus is 8005,8006,8007,8008,8001,8002,8003,8004,8000. Which pair of addresses may cause a memory-access conflict?
+8004 和 8008|8002 和 8007|8001 和 8008|8000 和 8004
+8004 and 8008|8002 and 8007|8001 and 8008|8000 and 8004
+2015|COA|020|3|B|Apply|Calculate access time from seek, rotational latency and transfer time.
+若磁盘转速为 7200rpm，平均寻道时间为 8ms，每个磁道包含 1000 个扇区，则访问一个扇区的平均存取时间大约是？
+A disk rotates at 7200 rpm, has an average seek time of 8 ms, and contains 1000 sectors per track. What is the approximate average access time for one sector?
+8.1ms|12.2ms|16.3ms|20.5ms
+=
+2015|OS|023|3|B|Remember|Recall which register contents are saved by the OS during an interrupt.
+处理外部中断时，应该由操作系统保存的是？
+When handling an external interrupt, what should be saved by the operating system?
+程序计数器（PC）的内容|通用寄存器的内容|快表（TLB）中的内容|Cache 中的内容
+Contents of the program counter (PC)|Contents of general-purpose registers|Contents of the TLB|Contents of the cache
+2015|OS|024|3|C|Understand|Distinguish instructions that can cause a transition to kernel mode.
+假定下列指令已装入指令寄存器，则执行时不可能导致 CPU 从用户态变为内核态（系统态）的是？
+Assume the following instructions are already loaded into the instruction register. Which cannot cause the CPU to switch from user mode to kernel (system) mode during execution?
+DIV R0,R1；(R0)/(R1)→R0|INT n；产生软中断|NOT R0；寄存器 R0 的内容取非|MOV R0,addr；把地址 addr 处的内存数据放入寄存器 R0 中
+DIV R0,R1; (R0)/(R1)→R0|INT n; generate a software interrupt|NOT R0; negate the bits of R0|MOV R0,addr; load memory data at addr into R0
+2015|OS|025|3|D|Understand|Identify the event causing a running-to-ready transition.
+下列选项中，会导致进程从执行态变为就绪态的事件是？
+Which event causes a process to move from running to ready state?
+执行 P(wait) 操作|申请内存失败|启动 I/O 设备|被高优先级进程抢占
+Execute P(wait)|Memory allocation fails|Start an I/O device|Be preempted by a higher-priority process
+2015|OS|026|3|B|Analyse|Compare resource information and allocation behaviour of two deadlock strategies.
+若系统 S1 采用死锁避免方法，S2 采用死锁检测方法。下列叙述中，正确的是？I. S1 会限制用户申请资源的顺序，而 S2 不会 II. S1 需要进程运行所需资源总量信息，而 S2 不需要 III. S1 不会给可能导致死锁的进程分配资源，而 S2 会
+System S1 uses deadlock avoidance and S2 uses deadlock detection. Which statements are correct? I. S1 restricts the order in which users request resources, while S2 does not. II. S1 requires information on the total resources needed by a process, while S2 does not. III. S1 will not allocate resources to a process if doing so may cause deadlock, while S2 will.
+仅 I、II|仅 II、III|仅 I、III|I、II、III
+I and II only|II and III only|I and III only|I, II and III
+2015|OS|027|3|A|Apply|Trace recent page accesses to identify the LRU victim.
+系统为某进程分配了 4 个页框，该进程已访问的页号序列为 2,0,2,9,3,4,2,8,2,4,8,4,5。若进程要访问的下一页的页号为 7，依据 LRU 算法，应淘汰页的页号是？
+A process has four page frames and has referenced pages 2,0,2,9,3,4,2,8,2,4,8,4,5. If the next page is 7, which page should be evicted using LRU?
+2|3|4|8
+=
+2015|OS|028|3|A|Understand|Recognize why a disk buffer is maintained in memory.
+在系统内存中设置磁盘缓冲区的主要目的是？
+What is the main purpose of maintaining a disk buffer in system memory?
+减少磁盘 I/O 次数|减少平均寻道时间|提高磁盘数据可靠性|实现设备无关性
+Reduce the number of disk I/O operations|Reduce average seek time|Improve disk data reliability|Achieve device independence
+2015|CN|033|4|D|Remember|Recall the transport service used by POP3.
+通过 POP3 协议接收邮件时，使用的传输层服务类型是？
+Which type of transport-layer service is used when receiving mail via POP3?
+无连接不可靠的数据传输服务|无连接可靠的数据传输服务|有连接不可靠的数据传输服务|有连接可靠的数据传输服务
+Connectionless unreliable data transfer|Connectionless reliable data transfer|Connection-oriented unreliable data transfer|Connection-oriented reliable data transfer
+2015|CN|034|4|A|Understand|Identify the encoding schemes from the bit-level waveforms.
+使用两种编码方案对比特流 01100111 进行编码的结果如下图所示（图：按各比特期间的电平，编码1为低、高、高、低、低、高、高、高；编码2按前后半位分别为低高、高低、高低、低高、低高、高低、高低、高低），编码1和编码2分别是？
+The results of encoding bit stream 01100111 using two schemes are shown (diagram: encoding 1 has levels low, high, high, low, low, high, high, high; encoding 2 uses the following first/second half-bit levels: LH, HL, HL, LH, LH, HL, HL, HL, where L is low and H is high). What are encoding 1 and encoding 2 respectively?
+NRZ 和曼彻斯特编码|NRZ 和差分曼彻斯特编码|NRZI 和曼彻斯特编码|NRZI 和差分曼彻斯特编码
+NRZ and Manchester|NRZ and differential Manchester|NRZI and Manchester|NRZI and differential Manchester
+2015|CN|035|4|B|Apply|Calculate required window and sequence-number bits.
+主机甲通过 128kbps 卫星链路，采用滑动窗口协议向主机乙发送数据，链路单向传播延迟为 250ms，帧长为 1000 字节。不考虑确认帧的开销，为使链路利用率不小于 80%，帧序号的比特数至少是？
+Host A sends data to host B over a 128 kbps satellite link using a sliding-window protocol. One-way propagation delay is 250 ms and frame length is 1000 bytes. Ignoring acknowledgment frame overhead, what is the minimum number of frame sequence-number bits needed for at least 80% link utilization?
+3|4|7|8
+=
+2015|CN|036|4|B|Understand|Distinguish CSMA/CD properties from wireless access.
+下列关于 CSMA/CD 协议的叙述中，错误的是？
+Which statement about CSMA/CD is incorrect?
+边发送数据帧，边检测是否发生冲突|适用于无线网络，以实现无线链路共享|需要根据网络跨距和数据传输速率限定最小帧长|当信号传播延迟趋近 0 时，信道利用率趋近 100%
+Detect collisions while transmitting a data frame|Suitable for wireless networks to share wireless links|Minimum frame length must be constrained by network span and data rate|As signal propagation delay approaches zero, channel utilization approaches 100%
+2015|CN|037|4|A|Understand|Distinguish switch properties from collision and broadcast domains.
+下列关于交换机的叙述中，正确的是？
+Which statement about switches is correct?
+以太网交换机本质上是一种多端口网桥|通过交换机互连的一组工作站构成一个冲突域|交换机每个端口所连网络构成一个独立的广播域|以太网交换机可实现采用不同网络层协议的网络互联
+An Ethernet switch is essentially a multiport bridge|Workstations interconnected via a switch form one collision domain|The network connected to each switch port forms an independent broadcast domain|An Ethernet switch can interconnect networks using different network-layer protocols
+2015|CN|039|5|A|Apply|Trace the send window as the receive buffer fills.
+主机甲和主机乙新建一个 TCP 连接，甲的拥塞控制初始阈值为 32KB，甲向乙始终以 MSS=1KB 大小的段发送数据，并一直有数据发送；乙为该连接分配 16KB 接收缓存，并对每个数据段进行确认，忽略段传输延迟。若乙收到的数据全部存入缓存，不被取走，则甲从连接建立成功时刻起，未发生超时的情况下，经过 4 个 RTT 后，甲的发送窗口是？
+Hosts A and B establish a new TCP connection. A's initial congestion-control threshold is 32 KB. A always sends segments of MSS=1 KB to B and always has data available. B allocates a 16 KB receive buffer and acknowledges each segment; ignore segment transmission delay. If all received data remains in B's buffer and is not removed, and no timeout occurs, what is A's sending window four RTTs after connection establishment?
+1KB|8KB|16KB|32KB
+=
+2015|CN|040|5|C|Understand|Interpret the HTTP request fields and connection directive.
+某浏览器发出的 HTTP 请求报文如下：GET /index.html HTTP/1.1；Host: www.test.edu.cn；Connection: Close；Cookie: 123456。下列叙述中，错误的是？
+A browser sends this HTTP request: GET /index.html HTTP/1.1; Host: www.test.edu.cn; Connection: Close; Cookie: 123456. Which statement is incorrect?
+该浏览器请求浏览 index.html|Index.html 存放在 www.test.edu.cn 上|该浏览器请求使用持续连接|该浏览器曾经浏览过 www.test.edu.cn
+The browser requests index.html|Index.html is stored on www.test.edu.cn|The browser requests a persistent connection|The browser has previously visited www.test.edu.cn

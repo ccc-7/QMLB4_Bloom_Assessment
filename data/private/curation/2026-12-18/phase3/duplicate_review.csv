@@ -1,0 +1,62 @@
+﻿id_a,id_b,similarity,origin,decision,reason
+Q408-2009-CN-038,Q408-2011-CN-040,0.8055,phase3 selected stems,merge_family,TCP sequence / acknowledgement template
+Q408-2014-OS-047,Q408-2015-OS-045,0.7318,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2011-OS-023,Q408-2014-OS-023,0.6974,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2020-DSA-004,Q408-2011-DSA-005,0.6944,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2021-COA-019,Q408-2020-COA-015,0.6842,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2021-COA-018,Q408-2021-COA-019,0.6648,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2023-DSA-009,Q408-2018-DSA-009,0.6642,phase3 selected stems,merge_family,linear probing hash table construction / search
+Q408-2014-CN-038,Q408-2015-CN-039,0.653,phase3 selected stems,merge_family,TCP send window / congestion window
+Q408-2021-COA-019,Q408-2012-COA-016,0.641,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2015-CN-036,Q408-2017-CN-040,0.6297,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2019-DSA-002,Q408-2020-DSA-004,0.6277,phase3 selected stems,merge_family,tree/forest binary-tree conversion and traversal
+Q408-2021-COA-018,Q408-2020-COA-015,0.6238,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2009-CN-035,Q408-2011-CN-035,0.6081,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2012-DSA-005,Q408-2016-DSA-007,0.5976,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2019-DSA-002,Q408-2011-DSA-005,0.5964,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2011-DSA-005,Q408-2012-DSA-003,0.5957,phase3 selected stems,merge_family,reconstruction constraints given preorder and postorder
+Q408-2022-OS-046a,Q408-2014-OS-047,0.5907,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2020-COA-015,Q408-2012-COA-016,0.5904,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2015-CN-037,Q408-2017-CN-040,0.5899,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2012-COA-019,Q408-2014-COA-019,0.5884,phase3 selected stems,merge_family,multiplexed synchronous bus burst transfer
+Q408-2009-CN-038,Q408-2013-CN-039,0.5826,phase3 selected stems,merge_family,TCP sequence / acknowledgement template
+Q408-2023-DSA-005,Q408-2011-DSA-005,0.5813,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2022-OS-027,Q408-2012-OS-031,0.5776,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2020-DSA-004,Q408-2012-DSA-003,0.5744,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2021-COA-018,Q408-2012-COA-016,0.5736,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2019-DSA-005,Q408-2025-DSA-042,0.5642,phase3 selected stems,merge_family,AOE network critical-path timing
+Q408-2022-DSA-007,Q408-2019-DSA-005,0.5608,phase3 selected stems,merge_family,AOE network critical-path timing
+Q408-2021-DSA-001,Q408-2016-DSA-002,0.5592,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2024-COA-020,Q408-2012-COA-019,0.5574,phase3 selected stems,merge_family,multiplexed synchronous bus burst transfer
+Q408-2021-CN-047a,Q408-2017-CN-033,0.5535,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2011-CN-040,Q408-2013-CN-039,0.5517,phase3 selected stems,merge_family,TCP sequence / acknowledgement template
+Q408-2013-CN-033,Q408-2016-CN-033,0.5501,phase3 selected stems,retain_distinct,"Different source task, operative concept/constraints or generic wording; not same template."
+Q408-2009-CN-038,Q408-2011-CN-040,0.8012,phase2 flagged pairs,same_group,Shared source parent or reviewed semantic family.
+Q408-2012-OS-025,Q408-2023-OS-028,0.7327,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2011-OS-023,Q408-2014-OS-023,0.7144,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2013-COA-021,Q408-2015-COA-020,0.7101,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2014-CN-038,Q408-2015-CN-039,0.6702,phase2 flagged pairs,same_group,Shared source parent or reviewed semantic family.
+Q408-2011-DSA-005,Q408-2020-DSA-004,0.6639,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2010-COA-018,Q408-2021-COA-017,0.6501,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2012-COA-016,Q408-2021-COA-019,0.6496,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2012-COA-016,Q408-2020-COA-015,0.6341,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2009-CN-035,Q408-2011-CN-035,0.6196,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2012-OS-031,Q408-2022-OS-027,0.6115,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2009-CN-034,Q408-2022-CN-034,0.6100,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2013-CN-033,Q408-2014-CN-033,0.6084,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2014-CN-038,Q408-2009-CN-039,0.6009,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2012-COA-016,Q408-2021-COA-018,0.5959,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2015-CN-036,Q408-2017-CN-040,0.5954,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2011-DSA-005,Q408-2019-DSA-002,0.5896,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2014-CN-038,Q408-2022-CN-038,0.5877,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2015-CN-037,Q408-2017-CN-040,0.5869,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2009-CN-038,Q408-2013-CN-039,0.5820,phase2 flagged pairs,same_group,Shared source parent or reviewed semantic family.
+Q408-2012-OS-025,Q408-2022-OS-027,0.5814,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2012-OS-023,Q408-2014-OS-025,0.5759,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2012-COA-019,Q408-2014-COA-019,0.5738,phase2 flagged pairs,same_group,Shared source parent or reviewed semantic family.
+Q408-2016-COA-012,Q408-2022-COA-020,0.5619,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2011-DSA-005,Q408-2012-DSA-003,0.5605,phase2 flagged pairs,same_group,Shared source parent or reviewed semantic family.
+Q408-2017-DSA-007,Q408-2010-DSA-005,0.5560,phase2 flagged pairs,one_or_both_excluded,See selection log.
+Q408-2011-DSA-005,Q408-2023-DSA-005,0.5547,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2016-DSA-002,Q408-2021-DSA-001,0.5546,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.
+Q408-2012-DSA-005,Q408-2016-DSA-007,0.5504,phase2 flagged pairs,retain_distinct,Distinct task/constraints after candidate comparison.

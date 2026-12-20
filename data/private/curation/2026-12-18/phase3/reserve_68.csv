@@ -1,0 +1,453 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID,Exclusion reason
+Q408-2021-DSA-005,DSA,"2021 408 question paper, Question 05; original_language=zh; English translation/normalization","A binary tree has five leaves with weights 10,12,16,21,30. What is its minimum possible weighted path length (WPL)?
+A. 89
+B. 200
+C. 208
+D. 289",,Apply,"Execute Huffman merging to obtain minimum weighted path length. Text evidence: A binary tree has five leaves with weights 10,12,16,21,30. What is its minimum possible weighted path length (WPL)?
+A. 89
+B. 200
+C. 208
+D. 289","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute Huffman merging to obtain minimum weighted path length.",Answer key: B.,,,,train,G408-2021-005,"Prefer fully source-traceable recent extraction; same skill family retained, including higher-order alternatives."
+Q408-2021-DSA-010,DSA,"2021 408 question paper, Question 10; original_language=zh; English translation/normalization","Array S[]={93,946,372,9,146,151,301,485,236,327,43,892} is sorted ascending by LSD radix sort. After the first distribution and collection pass, which elements are immediately before and after 372?
+A. 43,892
+B. 236,301
+C. 301,892
+D. 485,301",,Apply,"Execute the first stable digit-distribution pass. Text evidence: Array S[]={93,946,372,9,146,151,301,485,236,327,43,892} is sorted ascending by LSD radix sort. After the first distribution and collection pass, which elements are immediately before and after 372?
+A. 43,892
+B. 236,301
+C. 301,892
+D. 485,301","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute the first stable digit-distribution pass.",Answer key: C.,,,,train,G408-2021-010,"Prefer fully source-traceable recent extraction; same skill family retained, including higher-order alternatives."
+Q408-2021-DSA-011,DSA,"2021 408 question paper, Question 11; original_language=zh; English translation/normalization","Insert keys 6,9,1,5,8,4,7, in that order, into an initially empty max-heap H. What is H?
+A. 9,8,7,6,5,4,1
+B. 9,8,7,5,6,1,4
+C. 9,8,7,5,6,4,1
+D. 9,6,7,5,8,4,1",,Apply,"Execute successive max-heap insertions. Text evidence: Insert keys 6,9,1,5,8,4,7, in that order, into an initially empty max-heap H. What is H?
+A. 9,8,7,6,5,4,1
+B. 9,8,7,5,6,1,4
+C. 9,8,7,5,6,4,1
+D. 9,6,7,5,8,4,1","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute successive max-heap insertions.",Answer key: B.,,,,dev,G408-2021-011,Heap adjustment coverage already retained elsewhere; reduce procedural redundancy.
+Q408-2021-COA-012,COA,"2021 408 question paper, Question 12; original_language=zh; English translation/normalization","In the global TOP500 ranking published in 2017, China's Sunway TaihuLight supercomputer retained first place with a floating-point computing speed of 93.0146 PFLOPs. Approximately how many floating-point operations can it perform per second?
+A. 9.3 x 10^13
+B. 9.3 x 10^15
+C. 9.3 x 10^15 (9.3 times ten million yi, yi=10^8)
+D. 9.3 x 10^16 (9.3 yi times yi, yi=10^8)",,Apply,"Convert the stated peta-scale rate into operations per second. Text evidence: In the global TOP500 ranking published in 2017, China's Sunway TaihuLight supercomputer retained first place with a floating-point computing speed of 93.0146 PFLOPs. Approximately how many floating-point operations can it perform per second?
+A. 9.3 x 10^13
+B. ","Assistant-proposed reannotation, pending independent human adjudication; not gold. Convert the stated peta-scale rate into operations per second.",Answer key: D.,,,,dev,G408-2021-012,"Historical numerical ranking conversion, less central than other architecture questions."
+Q408-2021-COA-014,COA,"2021 408 question paper, Question 14; original_language=zh; English translation/normalization","Which of 1.2, 1.25, 2.0 and 2.5 cannot be represented exactly in IEEE 754 floating-point format?",No additional shared context is required; the question is interpreted as a standalone assessment item.,Understand,"Which of 1.2, 1.25, 2.0 and 2.5 cannot be represented exactly in IEEE 754 floating-point format?","Codex provisional adjudication, not human gold. Adopt blind proposal: Classify the decimals by whether their reduced denominators permit a finite binary expansion. This operational interpretation is sufficient without raising the category for difficulty alone.","Official answer key from the 2021 408 answer/explanation PDF, Question 14: A.",,,,train,G408-2021-014,Prior source-based Hold: IEEE 754 format is not explicitly restricted to binary; no silent assumption.
+Q408-2021-COA-015,COA,"2021 408 question paper, Question 15; original_language=zh; English translation/normalization","A computer memory bus has 24 address lines and 32 data lines. Memory is word-addressable with 32-bit words. If addresses 00 0000H through 3F FFFFH form the RAM region, how many 512K x 8-bit RAM chips are needed?
+A. 8
+B. 16
+C. 32
+D. 64",,Apply,"Calculate address-region capacity and parallel chip organization. Text evidence: A computer memory bus has 24 address lines and 32 data lines. Memory is word-addressable with 32-bit words. If addresses 00 0000H through 3F FFFFH form the RAM region, how many 512K x 8-bit RAM chips are needed?
+A. 8
+B. 16
+C. 32
+D. 64","Assistant-proposed reannotation, pending independent human adjudication; not gold. Calculate address-region capacity and parallel chip organization.",Answer key: C.,,,,train,G408-2021-015,Prefer directly traceable source questions while retaining representative computational or conceptual coverage.
+Q408-2021-COA-017,COA,"2021 408 question paper, Question 17; original_language=zh; English translation/normalization","Which registers are visible to an assembly-language programmer?
+I. Instruction register
+II. Microinstruction register
+III. Base register
+IV. Flag/status register
+A. I and II only
+B. I and IV only
+C. II and IV only
+D. III and IV only",,Remember,"Which registers are visible to an assembly-language programmer?
+I. Instruction register
+II. Microinstruction register
+III. Base register
+IV. Flag/status register","Codex provisional adjudication, not human gold. Adopt blind proposal: Recognize which named registers belong to the programmer-visible architectural state. This operational interpretation is sufficient without raising the category for difficulty alone.",Answer key: D.,,,,train,G408-2021-017,Prefer directly traceable source questions while retaining representative computational or conceptual coverage.
+Q408-2021-OS-023,OS,"2021 408 question paper, Question 23; original_language=zh; English translation/normalization","Which instruction can only execute in kernel mode: trap, I/O, data-transfer or breakpoint-setting instruction?",No additional shared context is required; the question is interpreted as a standalone assessment item.,Remember,"Retrieve which instruction class is privileged. Text evidence: Which instruction can only execute in kernel mode: trap, I/O, data-transfer or breakpoint-setting instruction? [Context: No additional shared context is required; the question is interpreted as a standalone assessment item.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve which instruction class is privileged.","Official answer key from the 2021 408 answer/explanation PDF, Question 23: B.",,,,train,G408-2021-023,Prefer directly traceable alternatives and reduce historical model-exposure burden.
+Q408-2021-OS-025,OS,"2021 408 question paper, Question 25; original_language=zh; English translation/normalization","Which kernel data structures or routines are needed for round-robin scheduling in a time-sharing system?
+I. Process control blocks
+II. Clock-interrupt handler
+III. Process ready queue
+IV. Process blocked queue
+A. II and III only
+B. I and IV only
+C. I, II and III only
+D. I, II and IV only",,Understand,"Relate scheduler operation to PCB, ready queue and timer support. Text evidence: Which kernel data structures or routines are needed for round-robin scheduling in a time-sharing system?
+I. Process control blocks
+II. Clock-interrupt handler
+III. Process ready queue
+IV. Process blocked queue
+A. II and III only
+B. I and IV only
+C. I, II and I","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate scheduler operation to PCB, ready queue and timer support.",Answer key: C.,,,,train,G408-2021-025,Prefer directly traceable alternatives and reduce historical model-exposure burden.
+Q408-2021-CN-033,CN,"2021 408 question paper, Question 33; original_language=zh; English translation/normalization","In the TCP/IP reference model, what main function is performed by the layer immediately below transport?
+A. Dialogue management
+B. Routing
+C. End-to-end segment transfer
+D. Node-to-node flow control",,Remember,"Retrieve the TCP/IP network layer's primary function. Text evidence: In the TCP/IP reference model, what main function is performed by the layer immediately below transport?
+A. Dialogue management
+B. Routing
+C. End-to-end segment transfer
+D. Node-to-node flow control","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the TCP/IP network layer's primary function.",Answer key: B.,,,,train,G408-2021-033,Prefer directly traceable alternatives and preserve topic coverage; reduce historical exposure.
+Q408-2021-CN-034,CN,"2021 408 question paper, Question 34; original_language=zh; English translation/normalization","What bit string is represented by the differential-Manchester waveform described below?
+A. 1011 1001
+B. 1101 0001
+C. 0010 1110
+D. 1011 0110","Eight equal bit intervals are delimited by dashed lines. First-half/second-half levels, left to right: H,L | H,L | L,H | H,L | L,H | L,H | L,H | H,L. Every bit has a midpoint transition. At the first boundary the waveform starts high; no preceding waveform segment is drawn. Subsequent boundary transitions (between bits 1/2 through 7/8): yes,no,no,no,yes,yes,no.",Apply,"Decode the supplied waveform using differential-Manchester conventions. Text evidence: What bit string is represented by the differential-Manchester waveform described below?
+A. 1011 1001
+B. 1101 0001
+C. 0010 1110
+D. 1011 0110 [Context: Eight equal bit intervals are delimited by dashed lines. First-half/second-half levels, left to right: H,L | H,L | L,H | H,L | L,H | L,H | L,H | H,L. Every bit ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Decode the supplied waveform using differential-Manchester conventions.",Answer key: A.,,,,test,G408-2021-034,Prior source-based Hold: missing initial differential-Manchester signal convention.
+Q408-2021-CN-040,CN,"2021 408 question paper, Question 40; original_language=zh; English translation/normalization","A sends data to B using TCP. At t0, A sends seq=501 carrying 200 B. At t1, A receives from B seq=601, ack_seq=501, rcwnd=500 B. Before receiving a new acknowledgement, which sequence-number range may A continue sending?
+A. 501-1000
+B. 601-1100
+C. 701-1000
+D. 801-1100",Time increases downward in the diagram. A's 200 B segment leaves at t0; B's labelled segment arrives at A at t1. No other labelled exchange is shown.,Apply,"Apply advertised-window and already-sent sequence-number bounds. Text evidence: A sends data to B using TCP. At t0, A sends seq=501 carrying 200 B. At t1, A receives from B seq=601, ack_seq=501, rcwnd=500 B. Before receiving a new acknowledgement, which sequence-number range may A continue sending?
+A. 501-1000
+B. 601-1100
+C. 701-1000
+D. 8 [Context: Time increases downward in the diagram. A's 200 B segment leaves at t0; B's labelled segment arrives at A at t1. No other labelled exchange is shown.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply advertised-window and already-sent sequence-number bounds.",Answer key: C.,,,,train,G408-2021-040,Prefer directly traceable alternatives and preserve topic coverage; reduce historical exposure.
+Q408-2022-DSA-004,DSA,"2022 408 question paper, Question 04; original_language=zh; English translation/normalization","A ternary tree T has 244 nodes. A leaf has height 1. What is T's minimum possible height?
+A. 8
+B. 7
+C. 6
+D. 5",,Apply,"Apply the maximum-node bound for ternary-tree height. Text evidence: A ternary tree T has 244 nodes. A leaf has height 1. What is T's minimum possible height?
+A. 8
+B. 7
+C. 6
+D. 5","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the maximum-node bound for ternary-tree height.",Answer key: C.,,,,dev,G408-2022-004,Tree counting/height coverage replaced by derived full-k-ary-tree tasks and retained alternatives.
+Q408-2022-COA-012,COA,"2022 408 question paper, Question 12; original_language=zh; English translation/normalization","A 1 GHz computer executes 10000 instructions of program P. 80% average one clock cycle each and 20% average ten cycles each. What are P's average CPI and CPU execution time?
+A. 2.8,28 microseconds
+B. 28,28 microseconds
+C. 2.8,28 milliseconds
+D. 28,28 milliseconds",,Apply,"Compute weighted CPI then execution time. Text evidence: A 1 GHz computer executes 10000 instructions of program P. 80% average one clock cycle each and 20% average ten cycles each. What are P's average CPI and CPU execution time?
+A. 2.8,28 microseconds
+B. 28,28 microseconds
+C. 2.8,28 milliseconds
+D. 28,28 milliseco","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute weighted CPI then execution time.",Answer key: A.,,,,dev,G408-2022-012,Routine CPI/execution-rate calculations; other performance scenarios retained.
+Q408-2022-COA-013,COA,"2022 408 question paper, Question 13; original_language=zh; English translation/normalization","What integer range can 32-bit two's complement represent?
+A. -2^32 through 2^31-1
+B. -2^31 through 2^31-1
+C. -2^32 through 2^32-1
+D. -2^31 through 2^32-1",,Remember,"Retrieve the 32-bit two's-complement range. Text evidence: What integer range can 32-bit two's complement represent?
+A. -2^32 through 2^31-1
+B. -2^31 through 2^31-1
+C. -2^32 through 2^32-1
+D. -2^31 through 2^32-1","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the 32-bit two's-complement range.",Answer key: B.,,,,dev,G408-2022-013,Prefer directly traceable source questions while retaining representative computational or conceptual coverage.
+Q408-2022-COA-020,COA,"2022 408 question paper, Question 20; original_language=zh; English translation/normalization","What is the main sequence for converting high-level-language source into an executable object file?
+A. Preprocess -> compile -> assemble -> link
+B. Preprocess -> assemble -> compile -> link
+C. Preprocess -> compile -> link -> assemble
+D. Preprocess -> assemble -> link -> compile",,Remember,"Retrieve the preprocessing, compilation, assembly and linking order. Text evidence: What is the main sequence for converting high-level-language source into an executable object file?
+A. Preprocess -> compile -> assemble -> link
+B. Preprocess -> assemble -> compile -> link
+C. Preprocess -> compile -> link -> assemble
+D. Preprocess -> assemble","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the preprocessing, compilation, assembly and linking order.",Answer key: A.,,,,train,G408-2022-020,Prefer directly traceable source questions while retaining representative computational or conceptual coverage.
+Q408-2022-OS-023,OS,"2022 408 question paper, Question 23; original_language=zh; English translation/normalization","Which statement about a multiprogramming system is incorrect?
+A. It supports concurrent process execution.
+B. It need not support virtual-memory management.
+C. It needs to manage shared resources.
+D. The more processes there are, the higher CPU utilization is.",,Understand,"Interpret multiprogramming benefits and reject unconditional utilization growth. Text evidence: Which statement about a multiprogramming system is incorrect?
+A. It supports concurrent process execution.
+B. It need not support virtual-memory management.
+C. It needs to manage shared resources.
+D. The more processes there are, the higher CPU utilization is.","Assistant-proposed reannotation, pending independent human adjudication; not gold. Interpret multiprogramming benefits and reject unconditional utilization growth.",Answer key: D.,,,,dev,G408-2022-023,Prefer directly traceable alternatives and reduce historical model-exposure burden.
+Q408-2022-CN-034,CN,"2022 408 question paper, Question 34; original_language=zh; English translation/normalization","A noiseless channel has bandwidth 200 kHz and uses ASK modulation with four amplitude levels. What is its maximum data transmission rate?
+A. 200 kbps
+B. 400 kbps
+C. 800 kbps
+D. 1600 kbps",,Apply,"Apply the noiseless-channel signaling-rate formula. Text evidence: A noiseless channel has bandwidth 200 kHz and uses ASK modulation with four amplitude levels. What is its maximum data transmission rate?
+A. 200 kbps
+B. 400 kbps
+C. 800 kbps
+D. 1600 kbps","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the noiseless-channel signaling-rate formula.",Answer key: C.,,,,test,G408-2022-034,Nyquist modulation template overlaps Phase 1 pilot 2009 question 034.
+Q408-2022-CN-038,CN,"2022 408 question paper, Question 38; original_language=zh; English translation/normalization","Hosts A and B have an established TCP connection with MSS=1 KB, and A always has data to send to B. A's retransmission timer expires when its congestion window is 16 KB. What is the minimum time for that window to grow back to 16 KB?
+A. 4 RTT
+B. 5 RTT
+C. 11 RTT
+D. 16 RTT",,Apply,"Simulate congestion-window growth after timeout. Text evidence: Hosts A and B have an established TCP connection with MSS=1 KB, and A always has data to send to B. A's retransmission timer expires when its congestion window is 16 KB. What is the minimum time for that window to grow back to 16 KB?
+A. 4 RTT
+B. 5 RTT
+C. 11 RT","Assistant-proposed reannotation, pending independent human adjudication; not gold. Simulate congestion-window growth after timeout.",Answer key: C.,,,,train,G408-2022-038,Prefer directly traceable alternatives and preserve topic coverage; reduce historical exposure.
+Q408-2023-DSA-004,DSA,"2023 408 question paper, Question 04; original_language=zh; English translation/normalization","A set S has six characters with frequencies 3,4,5,6,8,10. What is the weighted average length of a Huffman code for S?
+A. 2.4
+B. 2.5
+C. 2.67
+D. 2.75",,Apply,"Construct Huffman merges and compute weighted average code length. Text evidence: A set S has six characters with frequencies 3,4,5,6,8,10. What is the weighted average length of a Huffman code for S?
+A. 2.4
+B. 2.5
+C. 2.67
+D. 2.75","Assistant-proposed reannotation, pending independent human adjudication; not gold. Construct Huffman merges and compute weighted average code length.",Answer key: B.,,,,train,G408-2023-004,"Prefer fully source-traceable recent extraction; same skill family retained, including higher-order alternatives."
+Q408-2023-COA-012,COA,"2023 408 question paper, Question 12; original_language=zh; English translation/normalization","Machine M has clock rate 1.5 GHz. Program P executes 5 x 10^5 instructions with average CPI=1.2. What are P's instruction execution rate and user CPU time on M?
+A. 0.8 GIPS,0.4 ms
+B. 0.8 GIPS,0.4 microseconds
+C. 1.25 GIPS,0.4 ms
+D. 1.25 GIPS,0.4 microseconds",,Apply,"Compute instruction rate and CPU time from the machine parameters. Text evidence: Machine M has clock rate 1.5 GHz. Program P executes 5 x 10^5 instructions with average CPI=1.2. What are P's instruction execution rate and user CPU time on M?
+A. 0.8 GIPS,0.4 ms
+B. 0.8 GIPS,0.4 microseconds
+C. 1.25 GIPS,0.4 ms
+D. 1.25 GIPS,0.4 microseconds","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute instruction rate and CPU time from the machine parameters.",Answer key: C.,,,,train,G408-2023-012,Prefer directly traceable source questions while retaining representative computational or conceptual coverage.
+Q408-2023-COA-013,COA,"2023 408 question paper, Question 13; original_language=zh; English translation/normalization","If short variable x=-8190, what is its machine representation?
+A. E002H
+B. E001H
+C. 9FFFH
+D. 9FFEH",,Apply,"Encode the negative short integer in two's complement. Text evidence: If short variable x=-8190, what is its machine representation?
+A. E002H
+B. E001H
+C. 9FFFH
+D. 9FFEH","Assistant-proposed reannotation, pending independent human adjudication; not gold. Encode the negative short integer in two's complement.",Answer key: A.,,,,train,G408-2023-013,Routine two’s-complement arithmetic/representation duplicated by retained alternatives.
+Q408-2023-OS-025,OS,"2023 408 question paper, Question 25; original_language=zh; English translation/normalization","A system uses paged memory management and a bitmap to manage free page frames. The page size is 4 KB and physical memory capacity is 16 GB. How much space does the bitmap occupy?
+A. 128 B
+B. 128 KB
+C. 512 KB
+D. 4 MB",,Apply,"Calculate frame count and one-bit-per-frame bitmap capacity. Text evidence: A system uses paged memory management and a bitmap to manage free page frames. The page size is 4 KB and physical memory capacity is 16 GB. How much space does the bitmap occupy?
+A. 128 B
+B. 128 KB
+C. 512 KB
+D. 4 MB","Assistant-proposed reannotation, pending independent human adjudication; not gold. Calculate frame count and one-bit-per-frame bitmap capacity.","Answer key only (provided 2023 answer PDF, Question 025): C.",,,,test,G408-2023-025,Prefer directly traceable alternatives and reduce historical model-exposure burden.
+Q408-2021-OS-046a,OS,"2021 408 question paper, Question 46, sub-question 1; original_language=zh; English translation/normalization","State the execution order of the operating-system initialization program, partition boot program, ROM boot program and disk boot program.",The disk contains a master boot record with a disk boot program and partition table. The first sector of each partition contains a partition boot program. The system also has a boot program in ROM and uses a multi-stage boot process.,Remember,"Retrieve the conventional multistage boot order. Text evidence: State the execution order of the operating-system initialization program, partition boot program, ROM boot program and disk boot program. [Context: The disk contains a master boot record with a disk boot program and partition table. The first sector of each partition contains a partition boot program. The s]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the conventional multistage boot order.",Official reference-answer translation/summary: ROM boot program → disk boot program → partition boot program → operating-system initialization program.,Remember,"Supplied summary lists ROM boot, disk boot, partition boot and OS initialization in order.",demonstrates,train,G408-2021-046,Legacy boot/physical formatting assumptions; remove same-parent group to prioritize practical OS tasks.
+Q408-2021-OS-046b,OS,"2021 408 question paper, Question 46, sub-question 2; original_language=zh; English translation/normalization","When preparing a hard disk as a boot disk, give the correct order of OS installation, physical formatting, logical formatting and disk partitioning.",The disk contains a master boot record with a disk boot program and partition table. The first sector of each partition contains a partition boot program. The system also has a boot program in ROM and uses a multi-stage boot process.,Remember,"Retrieve disk preparation stages in their defined order. Text evidence: When preparing a hard disk as a boot disk, give the correct order of OS installation, physical formatting, logical formatting and disk partitioning. [Context: The disk contains a master boot record with a disk boot program and partition table. The first sector of each partition contains a partition boot program. The s]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve disk preparation stages in their defined order.",Official reference-answer translation/summary: Physical formatting → disk partitioning → logical formatting → operating-system installation.,Remember,"Supplied summary lists physical formatting, partitioning, logical formatting and installation.",demonstrates,train,G408-2021-046,Legacy boot/physical formatting assumptions; remove same-parent group to prioritize practical OS tasks.
+Q408-2021-OS-046c,OS,"2021 408 question paper, Question 46, sub-question 3; original_language=zh; English translation/normalization","In which operation from part (2) are disk sectors divided, and in which operation is the file-system root directory created?",The disk contains a master boot record with a disk boot program and partition table. The first sector of each partition contains a partition boot program. The system also has a boot program in ROM and uses a multi-stage boot process.,Remember,"In which operation from part (2) are disk sectors divided, and in which operation is the file-system root directory created?","Codex provisional adjudication, not human gold. Adopt blind proposal: Associate sector division and root-directory creation with their standard formatting stages. This operational interpretation is sufficient without raising the category for difficulty alone.","Official reference-answer translation/summary: Sector division is performed during physical formatting. The file-system structures, including the root directory, are created during logical formatting.",Remember,Supplied summary associates sector division with physical formatting and root creation with logical formatting.,demonstrates,train,G408-2021-046,Legacy boot/physical formatting assumptions; remove same-parent group to prioritize practical OS tasks.
+Q408-2022-COA-044b,COA,"2022 408 question paper, Question 44, sub-question 2; original_language=zh; English translation/normalization",Estimate the average access time for one sector.,"A disk drive has four double-sided platters, 20,000 tracks per surface, 500 sectors per track, 512 bytes per sector, 7200 RPM and an average seek time of 5 ms.",Apply,"Calculate seek, rotation and transfer components. Text evidence: Estimate the average access time for one sector. [Context: A disk drive has four double-sided platters, 20,000 tracks per surface, 500 sectors per track, 512 bytes per sector, 7200 RPM and an average seek time of 5 ms.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Calculate seek, rotation and transfer components.",Official reference-answer translation/summary: Average access time = seek time + average rotational latency + transfer time. One revolution takes 60/7200 s ≈ 8.33 ms; average latency ≈ 4.17 ms; transfer time ≈ 8.33/500 ms. Total ≈ 9.18 ms.,Apply,"Supplied summary adds seek, half-revolution latency and one-sector transfer time to obtain about 9.18 ms.",demonstrates,dev,G408-2022-044,Disk access-time template represented by 2013 question 021; reduce redundancy.
+Q408-2022-CN-047b,CN,"2022 408 question paper, Question 47, sub-question 2; original_language=zh; English translation/normalization",The signal propagation speed is 2 x 10^8 m/s. Minimum Ethernet frame length is 64 B. Each passage through Device2 adds 1.51 microseconds. What is the maximum separation between H2 and H3?,"R is a router, S an Ethernet switch, AP an 802.11 access point. Topology: Internet--R; R's E0--S; S--DHCP server and S--AP. Another R interface--Device1. Device1--H1 and Device1--Device2. Device2--H2 and Device2--H3. H4 and H5 associate wirelessly with AP.
+R E0:192.168.0.1/25, MAC00-11-11-11-11-A1.
+DHCP:192.168.0.2/25, MAC00-11-11-11-11-B1.
+AP MAC00-11-11-11-11-C1.
+H4:192.168.0.3/25, MAC00-11-11-11-11-D1.
+H5:192.168.0.4/25, MAC00-11-11-11-11-E1.
+H1 and H2 share a broadcast domain but not a collision domain. H2 and H3 share a collision domain. H4 and H5 are connected and have obtained IP addresses by DHCP. Available device types are routers, 100BaseT Ethernet switches and 100BaseT hubs.",Apply,"Apply the round-trip collision-detection timing bound. Text evidence: The signal propagation speed is 2 x 10^8 m/s. Minimum Ethernet frame length is 64 B. Each passage through Device2 adds 1.51 microseconds. What is the maximum separation between H2 and H3? [Context: R is a router, S an Ethernet switch, AP an 802.11 access point. Topology: Internet--R; R's E0--S; S--DHCP server and S--AP. Another R interface--Device1. Device]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the round-trip collision-detection timing bound.","The supplied booklet's final result is 210 m. Its printed intermediate substituted equation omits a factor of two and is not adopted as a valid derivation. Independent audit check, not an official derivation: the 64 B frame at 100 Mbps takes 5.12 microseconds; 2*(D/(2 x 10^8)+1.51 microseconds) <= 5.12 microseconds gives D<=210 m.",Remember,Original-answer portion reports 210 m; the valid round-trip inequality is explicitly marked as an independent audit addition.,partly_demonstrates,train,G408-2022-047,Collision-distance template overlaps 2016 question 036; imported solution has prior arithmetic discrepancy.
+Q408-2018-DSA-004,DSA,"2018 408 question paper, Question 04; English translation/normalization; original_language=zh; English translation/normalization","In a nonempty complete binary tree T, all leaves are at the same level and every non-leaf node has two children. If T has k leaves, how many nodes does it have in total?
+A. 2k - 1
+B. 2k
+C. k^2
+D. 2^k - 1",,Apply,"Apply full binary-tree node/leaf identities. Text evidence: In a nonempty complete binary tree T, all leaves are at the same level and every non-leaf node has two children. If T has k leaves, how many nodes does it have in total?
+A. 2k - 1
+B. 2k
+C. k^2
+D. 2^k - 1","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply full binary-tree node/leaf identities.",Answer key: A.,,,,train,G408-2018-004,Full-binary-tree counting largely subsumed by full-k-ary derivation tasks.
+Q408-2018-DSA-008,DSA,"2018 408 question paper, Question 08; English translation/normalization; original_language=zh; English translation/normalization","What is the minimum number of keys in a B-tree of order 3 and height 5?
+A. 15
+B. 31
+C. 62
+D. 242",,Apply,"Apply the B-tree minimum occupancy recurrence over five levels. Text evidence: What is the minimum number of keys in a B-tree of order 3 and height 5?
+A. 15
+B. 31
+C. 62
+D. 242","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the B-tree minimum occupancy recurrence over five levels.",Answer key: B.,,,,train,G408-2018-008,"Prefer fully source-traceable recent extraction; same skill family retained, including higher-order alternatives."
+Q408-2018-DSA-011,DSA,"2018 408 question paper, Question 11; English translation/normalization; original_language=zh; English translation/normalization","Which sequence of intermediate states correctly constructs a max-heap from (6,1,5,9,8,4,7)?
+A. (6,1,7,9,8,4,5) -> (6,9,7,1,8,4,5) -> (9,6,7,1,8,4,5) -> (9,8,7,1,6,4,5)
+B. (6,9,5,1,8,4,7) -> (6,9,7,1,8,4,5) -> (9,6,7,1,8,4,5) -> (9,8,7,1,6,4,5)
+C. (6,9,5,1,8,4,7) -> (9,6,5,1,8,4,7) -> (9,6,7,1,8,4,5) -> (9,8,7,1,6,4,5)
+D. (6,1,7,9,8,4,5) -> (7,1,6,9,8,4,5) -> (7,9,6,1,8,4,5) -> (9,7,6,1,8,4,5) -> (9,8,6,1,7,4,5)",,Apply,"Execute bottom-up max-heap adjustments and compare state sequences. Text evidence: Which sequence of intermediate states correctly constructs a max-heap from (6,1,5,9,8,4,7)?
+A. (6,1,7,9,8,4,5) -> (6,9,7,1,8,4,5) -> (9,6,7,1,8,4,5) -> (9,8,7,1,6,4,5)
+B. (6,9,5,1,8,4,7) -> (6,9,7,1,8,4,5) -> (9,6,7,1,8,4,5) -> (9,8,7,1,6,4,5)
+C. (6,9,5,1,8,4,","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute bottom-up max-heap adjustments and compare state sequences.",Answer key: A.,,,,test,G408-2018-011,Heap adjustment coverage already retained elsewhere; reduce procedural redundancy.
+Q408-2018-COA-013,COA,"2018 408 question paper, Question 13; English translation/normalization; original_language=zh; English translation/normalization","The machine representations of signed two's-complement integers x and y are FFFF FFDFH and 0000 0041H, respectively. Which statement about x, y and the machine result of x - y is correct?
+A. x = -65, y = 41, and x - y overflows.
+B. x = -33, y = 65, and the result is FFFF FF9DH.
+C. x = -33, y = 65, and the result is FFFF FF9EH.
+D. x = -65, y = 41, and the result is FFFF FF96H.",,Apply,"Decode fixed-width signed operands and subtraction. Text evidence: The machine representations of signed two's-complement integers x and y are FFFF FFDFH and 0000 0041H, respectively. Which statement about x, y and the machine result of x - y is correct?
+A. x = -65, y = 41, and x - y overflows.
+B. x = -33, y = 65, and the res","Assistant-proposed reannotation, pending independent human adjudication; not gold. Decode fixed-width signed operands and subtraction.",Answer key: C.,,,,test,G408-2018-013,Routine two’s-complement arithmetic/representation duplicated by retained alternatives.
+Q408-2018-CN-033,CN,"2018 408 question paper, Question 33; English translation/normalization; original_language=zh; English translation/normalization","Which TCP/IP application-layer protocol can use a connectionless transport-layer service?
+A. FTP
+B. DNS
+C. SMTP
+D. HTTP",,Remember,"Retrieve the transport-service dependency of standard application protocols. Text evidence: Which TCP/IP application-layer protocol can use a connectionless transport-layer service?
+A. FTP
+B. DNS
+C. SMTP
+D. HTTP","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the transport-service dependency of standard application protocols.",Answer key: B.,,,,dev,G408-2018-033,Prefer directly traceable alternatives and preserve topic coverage; reduce historical exposure.
+Q408-2019-DSA-001,DSA,"2019 408 question paper, Question 01; English translation/normalization; original_language=zh; English translation/normalization","Let n be a nonnegative integer representing the problem size. What is the time complexity of the following code?
+A. O(log n)
+B. O(n^(1/2))
+C. O(n)
+D. O(n^2)","x = 0;
+while (n >= (x + 1) * (x + 1))
+    x = x + 1;",Analyse,"Derive the iteration bound of the square-threshold while loop. Text evidence: Let n be a nonnegative integer representing the problem size. What is the time complexity of the following code?
+A. O(log n)
+B. O(n^(1/2))
+C. O(n)
+D. O(n^2) [Context: x = 0;
+while (n >= (x + 1) * (x + 1))
+    x = x + 1;]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Derive the iteration bound of the square-threshold while loop.",Answer key: B.,,,,train,G408-2019-001,Older imported time-complexity task; redundant with diverse verified code-complexity items.
+Q408-2019-OS-014,OS,"2019 408 question paper, Question 14; English translation/normalization; original_language=zh; English translation/normalization","Which statement about page-fault handling is incorrect?
+A. A page fault is an exception detected by the CPU during address translation.
+B. A page fault is handled by a page-fault handler provided by the operating system.
+C. The page-fault handler reads the missing page from external storage according to the faulting page address.
+D. After the page fault has been handled, execution resumes at the instruction following the instruction that caused the fault.",,Understand,"Distinguish instruction restart after a fault from advancing to the next instruction. Text evidence: Which statement about page-fault handling is incorrect?
+A. A page fault is an exception detected by the CPU during address translation.
+B. A page fault is handled by a page-fault handler provided by the operating system.
+C. The page-fault handler reads the mis","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish instruction restart after a fault from advancing to the next instruction.",Answer key: D.,,,,train,G408-2019-014,Prefer directly traceable alternatives and reduce historical model-exposure burden.
+Q408-2020-DSA-002,DSA,"2020 408 question paper, Question 02; English translation/normalization; original_language=zh; English translation/normalization","Starting with an empty stack S, elements arrive in the order a, b, c, d, e. After operations Push, Push, Pop, Push, Pop, Push, Push, Pop, what is the sequence of popped elements?
+A. b, a, c
+B. b, a, e
+C. b, c, a
+D. b, c, e",,Apply,"Execute the push/pop sequence on an initially empty stack. Text evidence: Starting with an empty stack S, elements arrive in the order a, b, c, d, e. After operations Push, Push, Pop, Push, Pop, Push, Push, Pop, what is the sequence of popped elements?
+A. b, a, c
+B. b, a, e
+C. b, c, a
+D. b, c, e","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute the push/pop sequence on an initially empty stack.",Answer key: D.,,,,train,G408-2020-002,"Prefer fully source-traceable recent extraction; same skill family retained, including higher-order alternatives."
+Q408-2020-COA-013,COA,"2020 408 question paper, Question 13; English translation/normalization; original_language=zh; English translation/normalization","Signed integers use two's-complement representation and float values use IEEE 754. Variable x can have type int or float only. If the machine representation of x is C800 0000H, which value can x have?
+A. -7 x 2^27
+B. -2^16
+C. 2^17
+D. 25 x 2^27",,Apply,"Interpret the bit pattern under the two permitted data types. Text evidence: Signed integers use two's-complement representation and float values use IEEE 754. Variable x can have type int or float only. If the machine representation of x is C800 0000H, which value can x have?
+A. -7 x 2^27
+B. -2^16
+C. 2^17
+D. 25 x 2^27","Assistant-proposed reannotation, pending independent human adjudication; not gold. Interpret the bit pattern under the two permitted data types.",Answer key: A.,,,,dev,G408-2020-013,Prefer directly traceable source questions while retaining representative computational or conceptual coverage.
+Q408-2024-DSA-001,DSA,"2024 408 question paper, Question 01; English translation/normalization; original_language=zh; English translation/normalization","In a nonempty singly linked list L with a head node pointed to by h, each node has data and next fields, and next points to the immediate successor. Pointer p designates a node that is neither the first nor the last node of L. What is the result of executing the statement sequence below?
+A. Insert the node pointed to by q after the node pointed to by p.
+B. Insert the node pointed to by p after the node pointed to by q.
+C. Move the node pointed to by p immediately after L's head node.
+D. Move the node pointed to by q immediately after L's head node.","q=p->next;
+p->next=q->next;
+q->next=h->next;
+h->next=q;",Apply,"Trace list-pointer statements to identify the resulting move. Text evidence: In a nonempty singly linked list L with a head node pointed to by h, each node has data and next fields, and next points to the immediate successor. Pointer p designates a node that is neither the first nor the last node of L. What is the result of executing t [Context: q=p->next;
+p->next=q->next;
+q->next=h->next;
+h->next=q;]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Trace list-pointer statements to identify the resulting move.",Answer key: D.,,,,test,G408-2024-001,Linked-list insertion/deletion coverage represented elsewhere; legacy source not locally reverified.
+Q408-2010-DSA-005,DSA,"2010 408 question paper, Question 005; original_language=zh; English translation/normalization","A tree T of degree 4 has 20 nodes of degree 4, 10 of degree 3, one of degree 2 and 10 of degree 1. How many leaves does T have?
+A. 41
+B. 82
+C. 113
+D. 122",,Apply,"A tree T of degree 4 has 20 nodes of degree 4, 10 of degree 3, one of degree 2 and 10 of degree 1. How many leaves does T have?",Apply the degree-count relation for a tree.,B. 82,,,,,G408-2010-005,Tree counting/height coverage replaced by derived full-k-ary-tree tasks and retained alternatives.
+Q408-2010-DSA-009,DSA,"2010 408 question paper, Question 009; original_language=zh; English translation/normalization","An array-based list L has length 16 and its elements are ordered by key. If binary search is used to locate an element absent from L, what is the maximum number of key comparisons?
+A. 4
+B. 5
+C. 6
+D. 7",,Apply,"An array-based list L has length 16 and its elements are ordered by key. If binary search is used to locate an element absent from L, what is the maximum number of key comparisons?",Determine the worst-case comparison count for unsuccessful binary search.,B. 5,,,,,G408-2010-009,Binary-search comparison-count template; retain 2023 alternative.
+Q408-2010-DSA-010,DSA,"2010 408 question paper, Question 010; original_language=zh; English translation/normalization","Quicksort is implemented recursively on an array-based list. Which statement about the number of recursive calls is correct?
+A. The number of recursive calls is independent of initial data order
+B. Processing the longer partition first after each partitioning reduces recursive calls
+C. Processing the shorter partition first after each partitioning reduces recursive calls
+D. The number of recursive calls is independent of the processing order of the partitions obtained",,Understand,Quicksort is implemented recursively on an array-based list. Which statement about the number of recursive calls is correct?,Distinguish recursion count from the order in which partitions are processed.,D. The number of recursive calls is independent of the processing order of the partitions obtained,,,,,G408-2010-010,Recursive call count may depend on implementation/base-case convention; avoid ambiguity.
+Q408-2010-COA-015,COA,"2010 408 question paper, Question 015; original_language=zh; English translation/normalization","Several 2K×4-bit chips form an 8K×8-bit memory. What is the lowest address of the chip containing address 0B1FH?
+A. 0000H
+B. 0600H
+C. 0700H
+D. 0800H",,Apply,Several 2K×4-bit chips form an 8K×8-bit memory. What is the lowest address of the chip containing address 0B1FH?,Find the start address of the chip's address block.,D. 0800H,,,,,G408-2010-015,Memory-chip sizing/address coverage retained in 2009 and newer items.
+Q408-2010-COA-020,COA,"2010 408 question paper, Question 020; original_language=zh; English translation/normalization","Which option consists entirely of abbreviations for bus standards?
+A. PCI, CRT, USB, EISA
+B. ISA, CPI, VESA, EISA
+C. ISA, SCSI, RAM, MIPS
+D. ISA, EISA, PCI, PCI-Express",,Remember,Which option consists entirely of abbreviations for bus standards?,Recognise the set of bus-standard abbreviations.,"D. ISA, EISA, PCI, PCI-Express",,,,,G408-2010-020,Older bus terminology/specification may be dated; retain more general bus principles.
+Q408-2010-OS-031,OS,"2010 408 question paper, Question 031; original_language=zh; English translation/normalization","What is the main purpose of setting the current working directory?
+A. Save external storage space
+B. Save main memory space
+C. Speed up file retrieval
+D. Speed up file reading/writing",,Understand,What is the main purpose of setting the current working directory?,Identify the purpose of a current working directory.,C. Speed up file retrieval,,,,,G408-2010-031,Low-information OS boot/input/directory recall; richer related tasks retained.
+Q408-2010-CN-038,CN,"2010 408 question paper, Question 038; original_language=zh; English translation/normalization","Which network devices can suppress broadcast storms? I. Repeater. II. Hub. III. Bridge. IV. Router.
+A. I and II only
+B. III only
+C. III and IV only
+D. IV only",,Understand,Which network devices can suppress broadcast storms? I. Repeater. II. Hub. III. Bridge. IV. Router.,Distinguish devices that separate broadcast domains.,D. IV only,,,,,G408-2010-038,Broadcast storm mitigation depends on bridge/switch features; avoid overly broad device claim.
+Q408-2010-CN-040,CN,"2010 408 question paper, Question 040; original_language=zh; English translation/normalization","If the local DNS server has no cached entry, and recursive resolution is used to resolve the domain name of a host on another network, how many domain-name request messages are sent by the user host and local DNS server respectively?
+A. One, one
+B. One, multiple
+C. Multiple, one
+D. Multiple, multiple",,Understand,"If the local DNS server has no cached entry, and recursive resolution is used to resolve the domain name of a host on another network, how many domain-name request messages are sent by the user host and local DNS server respectively?",Distinguish the messages transmitted by the host and local DNS server under recursive resolution.,"A. One, one",,,,,G408-2010-040,Recursive DNS count depends on interpretation; richer DNS scenarios retained.
+Q408-2011-DSA-010,DSA,"2011 408 question paper, Question 010; original_language=zh; English translation/normalization","Which storage organisation is suitable for a sequence to be sorted using quicksort?
+A. Contiguous storage
+B. Hash storage
+C. Linked storage
+D. Indexed storage",,Remember,Which storage organisation is suitable for a sequence to be sorted using quicksort?,Recognise the storage organisation suitable for quicksort.,A. Contiguous storage,,,,,G408-2011-010,Low-information routine recall/calculation; retain broader sorting and complexity tasks.
+Q408-2011-DSA-011,DSA,"2011 408 question paper, Question 011; original_language=zh; English translation/normalization","The sequence 25,13,10,12,9 is a max-heap. Insert new element 18 at the end and restore the max-heap. How many comparisons between elements are made during adjustment?
+A. 1
+B. 2
+C. 4
+D. 5",,Apply,"The sequence 25,13,10,12,9 is a max-heap. Insert new element 18 at the end and restore the max-heap. How many comparisons between elements are made during adjustment?",Trace comparisons during max-heap insertion.,B. 2,,,,,G408-2011-011,Heap adjustment coverage already retained elsewhere; reduce procedural redundancy.
+Q408-2011-COA-014,COA,"2011 408 question paper, Question 014; original_language=zh; English translation/normalization","Which of the following storage types does not use random access?
+A. EPROM
+B. CDROM
+C. DRAM
+D. SRAM",,Remember,Which of the following storage types does not use random access?,Recognise the storage type not using random access.,B. CDROM,,,,,G408-2011-014,CD-ROM random access wording is technically ambiguous; exclude pending clarification.
+Q408-2011-COA-015,COA,"2011 408 question paper, Question 015; original_language=zh; English translation/normalization","A computer's memory is byte-addressable with main-memory address space of 64 MB. Using 4MB×8-bit RAM chips to form 32 MB of main memory, what is the minimum bit width of the memory address register MAR?
+A. 22 bits
+B. 23 bits
+C. 25 bits
+D. 26 bits",,Apply,"A computer's memory is byte-addressable with main-memory address space of 64 MB. Using 4MB×8-bit RAM chips to form 32 MB of main memory, what is the minimum bit width of the memory address register MAR?",Determine address register width from the stated address space.,D. 26 bits,,,,,G408-2011-015,Memory-chip sizing/address coverage retained in 2009 and newer items.
+Q408-2011-OS-030,OS,"2011 408 question paper, Question 030; original_language=zh; English translation/normalization","In virtual memory management, the address translation mechanism converts logical addresses to physical addresses. At which stage is the logical address formed?
+A. Editing
+B. Compilation
+C. Linking
+D. Loading",,Remember,"In virtual memory management, the address translation mechanism converts logical addresses to physical addresses. At which stage is the logical address formed?",Recall which stage forms the logical addresses used in virtual memory.,C. Linking,,,,,G408-2011-030,Logical address formation depends on terminology and linking/loading model; avoid ambiguity.
+Q408-2012-DSA-001,DSA,"2012 408 question paper, Question 001; original_language=zh; English translation/normalization","The following algorithm computes the factorial of integer n (n≥0). What is its time complexity? int fact(int n){ if (n<=1) return 1; return n*fact(n-1); }
+A. O(log₂n)
+B. O(n)
+C. O(nlog₂n)
+D. O(n²)",,Apply,The following algorithm computes the factorial of integer n (n≥0). What is its time complexity? int fact(int n){ if (n<=1) return 1; return n*fact(n-1); },Find the recursion count of the given factorial implementation.,B. O(n),,,,,G408-2012-001,Low-information routine recall/calculation; retain broader sorting and complexity tasks.
+Q408-2012-DSA-006,DSA,"2012 408 question paper, Question 006; original_language=zh; English translation/normalization","A directed graph uses an adjacency matrix whose entries below the main diagonal are all zero. Which conclusion about its topological order is correct?
+A. Exists and is unique
+B. Exists and is not unique
+C. Exists and may not be unique
+D. Existence cannot be determined",,Understand,A directed graph uses an adjacency matrix whose entries below the main diagonal are all zero. Which conclusion about its topological order is correct?,Infer topological ordering existence from an upper-triangular adjacency matrix.,C. Exists and may not be unique,,,,,G408-2012-006,Diagonal-zero assumption/self-loop condition not explicitly established in source stem.
+Q408-2012-COA-020,COA,"2012 408 question paper, Question 020; original_language=zh; English translation/normalization","Which description of USB bus characteristics is incorrect?
+A. Supports plug and play and hot swapping of peripherals
+B. Connects multiple peripherals by cascading
+C. A communication bus connecting different peripherals
+D. Transmits two data bits simultaneously with high transfer rate",,Remember,Which description of USB bus characteristics is incorrect?,Recognise USB bus characteristics.,D. Transmits two data bits simultaneously with high transfer rate,,,,,G408-2012-020,Older bus terminology/specification may be dated; retain more general bus principles.
+Q408-2012-OS-023,OS,"2012 408 question paper, Question 023; original_language=zh; English translation/normalization","Which event cannot occur in user mode?
+A. System call
+B. External interrupt
+C. Process switching
+D. Page fault",,Understand,Which event cannot occur in user mode?,Distinguish user-mode events from privileged process switching.,C. Process switching,,,,,G408-2012-023,User/kernel-mode questions overlap retained 2013 and 2021 tasks.
+Q408-2012-OS-025,OS,"2012 408 question paper, Question 025; original_language=zh; English translation/normalization","Which statement about virtual memory is correct?
+A. Virtual memory can only use contiguous allocation
+B. Virtual memory can only use non-contiguous allocation
+C. Its capacity is limited only by external storage
+D. Its capacity is limited only by main memory",,Understand,Which statement about virtual memory is correct?,Distinguish virtual memory allocation requirements from capacity limitations.,B. Virtual memory can only use non-contiguous allocation,,,,,G408-2012-025,Virtual-memory noncontiguous allocation wording may be overgeneralized.
+Q408-2013-OS-029,OS,"2013 408 question paper, Question 029; original_language=zh; English translation/normalization","After computer startup, where is the operating system ultimately loaded?
+A. BIOS
+B. ROM
+C. EPROM
+D. RAM",,Remember,"After computer startup, where is the operating system ultimately loaded?",Recall where the operating system is ultimately loaded at boot.,D. RAM,,,,,G408-2013-029,Low-information OS boot/input/directory recall; richer related tasks retained.
+Q408-2013-CN-040,CN,"2013 408 question paper, Question 040; original_language=zh; English translation/normalization","Which statements about SMTP are correct? I. Only supports transfer of seven-bit ASCII content. II. Supports sending mail between mail servers. III. Supports sending mail from a user agent to a mail server. IV. Supports sending mail from a mail server to a user agent.
+A. I, II and III only
+B. I, II and IV only
+C. I, III and IV only
+D. II, III and IV only",,Understand,Which statements about SMTP are correct? I. Only supports transfer of seven-bit ASCII content. II. Supports sending mail between mail servers. III. Supports sending mail from a user agent to a mail server. IV. Supports sending mail from a mail server to a user agent.,Recognise the base SMTP protocol's content and message-transfer roles.,"A. I, II and III only",,,,,G408-2013-040,SMTP seven-bit limitation ignores protocol extensions; historical ambiguity.
+Q408-2014-CN-040,CN,"2014 408 question paper, Question 040; original_language=zh; English translation/normalization","When using a browser to access the homepage of a university website, which protocol cannot be used?
+A. PPP
+B. ARP
+C. UDP
+D. SMTP",,Understand,"When using a browser to access the homepage of a university website, which protocol cannot be used?",Recognize protocols that may be involved in web access.,D. SMTP,,,,,G408-2014-040,Absolute claim about protocol use while browsing is context-dependent.
+Q408-2015-COA-020,COA,"2015 408 question paper, Question 020; original_language=zh; English translation/normalization","A disk rotates at 7200 rpm, has an average seek time of 8 ms, and contains 1000 sectors per track. What is the approximate average access time for one sector?
+A. 8.1ms
+B. 12.2ms
+C. 16.3ms
+D. 20.5ms",,Apply,"A disk rotates at 7200 rpm, has an average seek time of 8 ms, and contains 1000 sectors per track. What is the approximate average access time for one sector?","Calculate access time from seek, rotational latency and transfer time.",B. 12.2ms,,,,,G408-2015-020,Disk access-time template represented by 2013 question 021; reduce redundancy.
+Q408-2015-OS-023,OS,"2015 408 question paper, Question 023; original_language=zh; English translation/normalization","When handling an external interrupt, what should be saved by the operating system?
+A. Contents of the program counter (PC)
+B. Contents of general-purpose registers
+C. Contents of the TLB
+D. Contents of the cache",,Remember,"When handling an external interrupt, what should be saved by the operating system?",Recall which register contents are saved by the OS during an interrupt.,B. Contents of general-purpose registers,,,,,G408-2015-023,Architecture-dependent interrupt register-saving assumptions; richer interrupt tasks retained.
+Q408-2015-OS-024,OS,"2015 408 question paper, Question 024; original_language=zh; English translation/normalization","Assume the following instructions are already loaded into the instruction register. Which cannot cause the CPU to switch from user mode to kernel (system) mode during execution?
+A. DIV R0,R1; (R0)/(R1)→R0
+B. INT n; generate a software interrupt
+C. NOT R0; negate the bits of R0
+D. MOV R0,addr; load memory data at addr into R0",,Understand,Assume the following instructions are already loaded into the instruction register. Which cannot cause the CPU to switch from user mode to kernel (system) mode during execution?,Distinguish instructions that can cause a transition to kernel mode.,C. NOT R0; negate the bits of R0,,,,,G408-2015-024,User/kernel-mode questions overlap retained 2013 and 2021 tasks.
+Q408-2015-CN-040,CN,"2015 408 question paper, Question 040; original_language=zh; English translation/normalization","A browser sends this HTTP request: GET /index.html HTTP/1.1; Host: www.test.edu.cn; Connection: Close; Cookie: 123456. Which statement is incorrect?
+A. The browser requests index.html
+B. Index.html is stored on www.test.edu.cn
+C. The browser requests a persistent connection
+D. The browser has previously visited www.test.edu.cn",,Understand,A browser sends this HTTP request: GET /index.html HTTP/1.1; Host: www.test.edu.cn; Connection: Close; Cookie: 123456. Which statement is incorrect?,Interpret the HTTP request fields and connection directive.,C. The browser requests a persistent connection,,,,,G408-2015-040,Cookie does not establish that this browser previously visited the host; ambiguous options.
+Q408-2016-CN-040,CN,"2016 408 question paper, Question 040; original_language=zh; English translation/normalization","Assume all domain name servers use iterative queries for resolution. When H4 accesses the website with canonical domain name www.abc.xyz.com, what are the minimum and maximum numbers of DNS queries that DNS server 201.1.1.1 may issue while resolving it?
+A. 0,3
+B. 1,3
+C. 0,4
+D. 1,4","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Apply,"Assume all domain name servers use iterative queries for resolution. When H4 accesses the website with canonical domain name www.abc.xyz.com, what are the minimum and maximum numbers of DNS queries that DNS server 201.1.1.1 may issue while resolving it?",Determine minimum and maximum iterative DNS queries given caching.,"C. 0,4",,,,,G408-2016-CN-033-041,Maximum iterative DNS query count depends on delegation/cache assumptions; source reasoning ambiguous.
+Q408-2009-CN-039,CN,"2009 408 question paper, Question 039; original_language=zh; English translation/normalization","A TCP connection always sends segments with a maximum segment size of 1 KB, and the sender has enough data to send. A timeout occurs when the congestion window is 16 KB. If all segment transmissions in the following four RTTs succeed, what is the congestion window when all segments sent in the fourth RTT have been positively acknowledged?
+A. 7KB
+B. 8KB
+C. 9KB
+D. 16KB",,Apply,"A TCP connection always sends segments with a maximum segment size of 1 KB, and the sender has enough data to send. A timeout occurs when the congestion window is 16 KB. If all segment transmissions in the following four RTTs succeed, what is the congestion window when all segments sent in the fourth RTT have been positively acknowledged?",Trace congestion window recovery after a timeout.,C. 9KB,,,,,G408-2009-039,TCP slow-start/timeout template overlap and legacy initial-window assumptions; retain richer alternatives.
+Q408-2017-CN-039,CN,"2017 408 question paper, Question 039; original_language=zh; English translation/normalization","A initiates a TCP connection to B. MSS=1 KB, RTT=5 ms, and B allocates a 64 KB receive buffer. What is the minimum time from successful connection establishment until A's sending window reaches 32 KB?
+A. 25ms
+B. 30ms
+C. 160ms
+D. 165ms",,Apply,"A initiates a TCP connection to B. MSS=1 KB, RTT=5 ms, and B allocates a 64 KB receive buffer. What is the minimum time from successful connection establishment until A's sending window reaches 32 KB?",Trace TCP slow start until the window reaches 32 KB.,A. 25ms,,,,,G408-2017-039,TCP slow-start/timeout template overlap and legacy initial-window assumptions; retain richer alternatives.
+Q408-2013-CN-034,CN,"2013 408 question paper, Question 034; original_language=zh; English translation/normalization","If the waveform shown is received by a 10BaseT network adapter, what bit string does it receive? (Diagram: the respective first- and second-half bit levels in eight bit intervals are LH, LH, HL, HL, LH, HL, HL, LH, where L is low and H is high.)
+A. 0011 0110
+B. 1010 1101
+C. 0101 0010
+D. 1100 0101",,Apply,"If the waveform shown is received by a 10BaseT network adapter, what bit string does it receive? (Diagram: the respective first- and second-half bit levels in eight bit intervals are LH, LH, HL, HL, LH, HL, HL, LH, where L is low and H is high.)",Decode the given Manchester waveform using the Ethernet bit convention.,A. 0011 0110,,,,,G408-2013-034,Manchester polarity convention and waveform translation require independent resolution.
+Q408-2010-CN-036,CN,"2010 408 question paper, Question 036; original_language=zh; English translation/normalization","If router R discards an IP packet due to congestion, which ICMP message type can R send to the source host that sent the IP packet?
+A. Redirect
+B. Destination unreachable
+C. Source quench
+D. Time exceeded",,Remember,"If router R discards an IP packet due to congestion, which ICMP message type can R send to the source host that sent the IP packet?",Recall the ICMP message defined in the historical exam's protocol context.,C. Source quench,,,,,G408-2010-036,Obsolete ICMP Source Quench; exclude from contemporary dataset.

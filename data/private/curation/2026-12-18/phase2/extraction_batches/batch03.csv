@@ -1,0 +1,141 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID
+Q408-2011-DSA-004,DSA,"2011 408 question paper, Question 004; original_language=zh; English translation/normalization","A complete binary tree has 768 nodes. How many leaves does it have?
+A. 257
+B. 258
+C. 384
+D. 385",,Apply,A complete binary tree has 768 nodes. How many leaves does it have?,Compute leaf count using complete binary tree properties.,C. 384,,,,,G408-2011-004
+Q408-2011-DSA-005,DSA,"2011 408 question paper, Question 005; original_language=zh; English translation/normalization","A binary tree has preorder traversal 1,2,3,4 and postorder traversal 4,3,2,1. Which sequence cannot be its inorder traversal?
+A. 1,2,3,4
+B. 2,3,4,1
+C. 3,2,4,1
+D. 4,3,2,1",,Analyse,"A binary tree has preorder traversal 1,2,3,4 and postorder traversal 4,3,2,1. Which sequence cannot be its inorder traversal?",Infer traversal constraints from preorder and postorder sequences.,"C. 3,2,4,1",,,,,G408-2011-005
+Q408-2011-DSA-007,DSA,"2011 408 question paper, Question 007; original_language=zh; English translation/normalization","Which key sequence cannot constitute a search path in a binary search tree?
+A. 95,22,91,24,94,71
+B. 92,20,91,34,88,35
+C. 21,89,77,29,36,38
+D. 12,25,71,68,33,34",,Apply,Which key sequence cannot constitute a search path in a binary search tree?,Trace key-range constraints along a binary search tree search path.,"A. 95,22,91,24,94,71",,,,,G408-2011-007
+Q408-2011-DSA-009,DSA,"2011 408 question paper, Question 009; original_language=zh; English translation/normalization","Which measures correctly improve hash table lookup efficiency? I. Increase the load factor. II. Design a hash function with few collisions. III. Avoid clustering when resolving collisions.
+A. I only
+B. II only
+C. I and II only
+D. II and III only",,Understand,Which measures correctly improve hash table lookup efficiency? I. Increase the load factor. II. Design a hash function with few collisions. III. Avoid clustering when resolving collisions.,Distinguish factors that affect hash lookup efficiency.,D. II and III only,,,,,G408-2011-009
+Q408-2011-DSA-010,DSA,"2011 408 question paper, Question 010; original_language=zh; English translation/normalization","Which storage organisation is suitable for a sequence to be sorted using quicksort?
+A. Contiguous storage
+B. Hash storage
+C. Linked storage
+D. Indexed storage",,Remember,Which storage organisation is suitable for a sequence to be sorted using quicksort?,Recognise the storage organisation suitable for quicksort.,A. Contiguous storage,,,,,G408-2011-010
+Q408-2011-DSA-011,DSA,"2011 408 question paper, Question 011; original_language=zh; English translation/normalization","The sequence 25,13,10,12,9 is a max-heap. Insert new element 18 at the end and restore the max-heap. How many comparisons between elements are made during adjustment?
+A. 1
+B. 2
+C. 4
+D. 5",,Apply,"The sequence 25,13,10,12,9 is a max-heap. Insert new element 18 at the end and restore the max-heap. How many comparisons between elements are made during adjustment?",Trace comparisons during max-heap insertion.,B. 2,,,,,G408-2011-011
+Q408-2011-COA-012,COA,"2011 408 question paper, Question 012; original_language=zh; English translation/normalization","Which metric describes floating-point operation speed?
+A. MIPS
+B. CPI
+C. IPC
+D. MFLOPS",,Remember,Which metric describes floating-point operation speed?,Recall the floating-point operation throughput metric.,D. MFLOPS,,,,,G408-2011-012
+Q408-2011-COA-013,COA,"2011 408 question paper, Question 013; original_language=zh; English translation/normalization","Data of type float normally use IEEE 754 single precision. If the compiler allocates float variable x to a 32-bit floating-point register FR1 and x=-8.25, what is the content of FR1?
+A. C104 0000H
+B. C242 0000H
+C. C184 0000H
+D. C1C2 0000H",,Apply,"Data of type float normally use IEEE 754 single precision. If the compiler allocates float variable x to a 32-bit floating-point register FR1 and x=-8.25, what is the content of FR1?",Encode a specified value using IEEE 754 single precision.,A. C104 0000H,,,,,G408-2011-013
+Q408-2011-COA-014,COA,"2011 408 question paper, Question 014; original_language=zh; English translation/normalization","Which of the following storage types does not use random access?
+A. EPROM
+B. CDROM
+C. DRAM
+D. SRAM",,Remember,Which of the following storage types does not use random access?,Recognise the storage type not using random access.,B. CDROM,,,,,G408-2011-014
+Q408-2011-COA-015,COA,"2011 408 question paper, Question 015; original_language=zh; English translation/normalization","A computer's memory is byte-addressable with main-memory address space of 64 MB. Using 4MB×8-bit RAM chips to form 32 MB of main memory, what is the minimum bit width of the memory address register MAR?
+A. 22 bits
+B. 23 bits
+C. 25 bits
+D. 26 bits",,Apply,"A computer's memory is byte-addressable with main-memory address space of 64 MB. Using 4MB×8-bit RAM chips to form 32 MB of main memory, what is the minimum bit width of the memory address register MAR?",Determine address register width from the stated address space.,D. 26 bits,,,,,G408-2011-015
+Q408-2011-COA-016,COA,"2011 408 question paper, Question 016; original_language=zh; English translation/normalization","Displacement addressing generates an effective address by adding a register's content to a formal address. Which addressing mode is not displacement addressing?
+A. Indirect addressing
+B. Base addressing
+C. Relative addressing
+D. Indexed addressing",,Understand,Displacement addressing generates an effective address by adding a register's content to a formal address. Which addressing mode is not displacement addressing?,Distinguish displacement addressing from other addressing modes.,A. Indirect addressing,,,,,G408-2011-016
+Q408-2011-COA-018,COA,"2011 408 question paper, Question 018; original_language=zh; English translation/normalization","Which instruction-set characteristics facilitate instruction pipelining? I. Regular instruction formats of equal length. II. Instructions and data stored with boundary alignment. III. Only Load/Store instructions can access memory operands.
+A. I and II only
+B. II and III only
+C. I and III only
+D. I, II and III",,Understand,Which instruction-set characteristics facilitate instruction pipelining? I. Regular instruction formats of equal length. II. Instructions and data stored with boundary alignment. III. Only Load/Store instructions can access memory operands.,Identify instruction-set properties that facilitate pipelining.,"D. I, II and III",,,,,G408-2011-018
+Q408-2011-COA-022,COA,"2011 408 question paper, Question 022; original_language=zh; English translation/normalization","A processor has clock frequency 50 MHz and uses periodic polling for device A's I/O. Each execution of the polling routine requires at least 500 clock cycles. During operation it must poll at least 200 times per second to avoid data loss. What minimum percentage of total CPU time is spent on A's I/O?
+A. 0.02%
+B. 0.05%
+C. 0.20%
+D. 0.50%",,Apply,A processor has clock frequency 50 MHz and uses periodic polling for device A's I/O. Each execution of the polling routine requires at least 500 clock cycles. During operation it must poll at least 200 times per second to avoid data loss. What minimum percentage of total CPU time is spent on A's I/O?,Compute CPU time fraction consumed by polling.,C. 0.20%,,,,,G408-2011-022
+Q408-2011-OS-023,OS,"2011 408 question paper, Question 023; original_language=zh; English translation/normalization","Which scheduling algorithm favours short jobs and does not cause starvation?
+A. First-come first-served
+B. Highest response ratio next
+C. Round robin
+D. Non-preemptive shortest-job first",,Understand,Which scheduling algorithm favours short jobs and does not cause starvation?,Match scheduling properties of favouring short jobs and avoiding starvation to an algorithm.,B. Highest response ratio next,,,,,G408-2011-023
+Q408-2011-OS-024,OS,"2011 408 question paper, Question 024; original_language=zh; English translation/normalization","Which of the following executes in user mode?
+A. Command interpreter
+B. Page fault handler
+C. Process scheduler
+D. Clock interrupt handler",,Remember,Which of the following executes in user mode?,Identify a program operating in user mode.,A. Command interpreter,,,,,G408-2011-024
+Q408-2011-OS-025,OS,"2011 408 question paper, Question 025; original_language=zh; English translation/normalization","In a system supporting multithreading, which resource cannot be shared by the threads created by process P?
+A. Process P's code segment
+B. Files opened in P
+C. P's global variables
+D. The stack pointer of a thread in P",,Understand,"In a system supporting multithreading, which resource cannot be shared by the threads created by process P?",Distinguish per-thread state from resources shared within a process.,D. The stack pointer of a thread in P,,,,,G408-2011-025
+Q408-2011-OS-026,OS,"2011 408 question paper, Question 026; original_language=zh; English translation/normalization","After a user program issues a disk I/O request, which is the correct processing sequence?
+A. User program→system call handler→interrupt handler→device driver
+B. User program→system call handler→device driver→interrupt handler
+C. User program→device driver→system call handler→interrupt handler
+D. User program→device driver→interrupt handler→system call handler",,Understand,"After a user program issues a disk I/O request, which is the correct processing sequence?",Recognise the order of components handling a disk I/O request.,B. User program→system call handler→device driver→interrupt handler,,,,,G408-2011-026
+Q408-2011-OS-028,OS,"2011 408 question paper, Question 028; original_language=zh; English translation/normalization","Which operations may the OS perform when handling a page fault? I. Modify the page table. II. Disk I/O. III. Allocate a page frame.
+A. I and II only
+B. II only
+C. III only
+D. I, II and III",,Understand,Which operations may the OS perform when handling a page fault? I. Modify the page table. II. Disk I/O. III. Allocate a page frame.,Identify possible operations in handling a page fault.,"D. I, II and III",,,,,G408-2011-028
+Q408-2011-OS-029,OS,"2011 408 question paper, Question 029; original_language=zh; English translation/normalization","When a system is thrashing, which measures can effectively be taken? I. Remove some processes. II. Increase capacity of the disk swap area. III. Raise user process priorities.
+A. I only
+B. II only
+C. III only
+D. I and II only",,Understand,"When a system is thrashing, which measures can effectively be taken? I. Remove some processes. II. Increase capacity of the disk swap area. III. Raise user process priorities.",Identify a remedy for thrashing using memory pressure and multiprogramming.,A. I only,,,,,G408-2011-029
+Q408-2011-OS-030,OS,"2011 408 question paper, Question 030; original_language=zh; English translation/normalization","In virtual memory management, the address translation mechanism converts logical addresses to physical addresses. At which stage is the logical address formed?
+A. Editing
+B. Compilation
+C. Linking
+D. Loading",,Remember,"In virtual memory management, the address translation mechanism converts logical addresses to physical addresses. At which stage is the logical address formed?",Recall which stage forms the logical addresses used in virtual memory.,C. Linking,,,,,G408-2011-030
+Q408-2011-OS-031,OS,"2011 408 question paper, Question 031; original_language=zh; English translation/normalization","A file occupies ten disk blocks. They are read one by one into main-memory buffers and transferred to the user area for analysis. Each buffer is the size of one disk block. Reading one disk block into a buffer takes 100 μs, transfer from buffer to user area takes 50 μs, and CPU analysis of one block takes 50 μs. What are the total read-and-analysis times under single and double buffering respectively?
+A. 1500μs,1000μs
+B. 1550μs,1100μs
+C. 1550μs,1550μs
+D. 2000μs,2000μs",,Apply,"A file occupies ten disk blocks. They are read one by one into main-memory buffers and transferred to the user area for analysis. Each buffer is the size of one disk block. Reading one disk block into a buffer takes 100 μs, transfer from buffer to user area takes 50 μs, and CPU analysis of one block takes 50 μs. What are the total read-and-analysis times under single and double buffering respectively?",Compute completion times with single and double buffering.,"B. 1550μs,1100μs",,,,,G408-2011-031
+Q408-2011-CN-033,CN,"2011 408 question paper, Question 033; original_language=zh; English translation/normalization","What service does the network layer of the TCP/IP reference model provide?
+A. Connectionless unreliable datagram service
+B. Connectionless reliable datagram service
+C. Connection-oriented unreliable virtual-circuit service
+D. Connection-oriented reliable virtual-circuit service",,Remember,What service does the network layer of the TCP/IP reference model provide?,Recall the service model of the TCP/IP network layer.,A. Connectionless unreliable datagram service,,,,,G408-2011-033
+Q408-2011-CN-034,CN,"2011 408 question paper, Question 034; original_language=zh; English translation/normalization","A communication link has a data transmission rate of 2400 bps and uses four-phase modulation. What is its baud rate?
+A. 600 baud
+B. 1200 baud
+C. 4800 baud
+D. 9600 baud",,Apply,A communication link has a data transmission rate of 2400 bps and uses four-phase modulation. What is its baud rate?,Convert bit rate to baud rate with four-phase modulation.,B. 1200 baud,,,,,G408-2011-034
+Q408-2011-CN-035,CN,"2011 408 question paper, Question 035; original_language=zh; English translation/normalization","The data link layer uses Selective Repeat (SR). The sender has sent frames 0–3 and received acknowledgement of frame 1; frames 0 and 2 time out in sequence. How many frames now require retransmission?
+A. 1
+B. 2
+C. 3
+D. 4",,Apply,The data link layer uses Selective Repeat (SR). The sender has sent frames 0–3 and received acknowledgement of frame 1; frames 0 and 2 time out in sequence. How many frames now require retransmission?,Apply selective-repeat retransmission to individually timed-out frames.,B. 2,,,,,G408-2011-035
+Q408-2011-CN-036,CN,"2011 408 question paper, Question 036; original_language=zh; English translation/normalization","Which MAC protocol acknowledges correctly received data frames?
+A. CSMA
+B. CDMA
+C. CSMA/CD
+D. CSMA/CA",,Remember,Which MAC protocol acknowledges correctly received data frames?,Recall which MAC protocol acknowledges correctly received data frames.,D. CSMA/CA,,,,,G408-2011-036
+Q408-2011-CN-038,CN,"2011 408 question paper, Question 038; original_language=zh; English translation/normalization","In subnet 192.168.4.0/30, what is the maximum number of hosts that can receive an IP packet addressed to 192.168.4.3?
+A. 0
+B. 1
+C. 2
+D. 4",,Apply,"In subnet 192.168.4.0/30, what is the maximum number of hosts that can receive an IP packet addressed to 192.168.4.3?",Determine the number of hosts in the subnet that may receive its directed broadcast.,C. 2,,,,,G408-2011-038
+Q408-2011-CN-039,CN,"2011 408 question paper, Question 039; original_language=zh; English translation/normalization","Host A sends host B a TCP segment (SYN=1, seq=11220) to establish a connection. If B accepts the request, which could be a correct TCP segment sent by B to A?
+A. SYN=0, ACK=0, seq=11221, ack=11221
+B. SYN=1, ACK=1, seq=11220, ack=11220
+C. SYN=1, ACK=1, seq=11221, ack=11221
+D. SYN=0, ACK=0, seq=11220, ack=11220",,Apply,"Host A sends host B a TCP segment (SYN=1, seq=11220) to establish a connection. If B accepts the request, which could be a correct TCP segment sent by B to A?",Apply TCP connection establishment sequence and acknowledgement rules.,"C. SYN=1, ACK=1, seq=11221, ack=11221",,,,,G408-2011-039
+Q408-2011-CN-040,CN,"2011 408 question paper, Question 040; original_language=zh; English translation/normalization","A TCP connection exists between hosts A and B. A sends three consecutive segments with payloads of 300 B, 400 B and 500 B respectively. The third segment has sequence number 900. If B receives only the first and third segments correctly, what acknowledgement number does it send to A?
+A. 300
+B. 500
+C. 1200
+D. 1400",,Apply,"A TCP connection exists between hosts A and B. A sends three consecutive segments with payloads of 300 B, 400 B and 500 B respectively. The third segment has sequence number 900. If B receives only the first and third segments correctly, what acknowledgement number does it send to A?",Determine the cumulative acknowledgement after a gap in consecutive TCP segments.,B. 500,,,,,G408-2011-040

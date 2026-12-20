@@ -1,0 +1,140 @@
+2011|DSA|004|1|C|Apply|Compute leaf count using complete binary tree properties.
+若一棵完全二叉树有768个结点，则该二叉树中叶结点的个数是____。
+A complete binary tree has 768 nodes. How many leaves does it have?
+257|258|384|385
+=
+2011|DSA|005|1|C|Analyse|Infer traversal constraints from preorder and postorder sequences.
+若一棵二叉树的前序遍历序列和后序遍历序列分别为1,2,3,4和4,3,2,1，则该二叉树的中序遍历序列不会是____。
+A binary tree has preorder traversal 1,2,3,4 and postorder traversal 4,3,2,1. Which sequence cannot be its inorder traversal?
+1,2,3,4|2,3,4,1|3,2,4,1|4,3,2,1
+=
+2011|DSA|007|1|A|Apply|Trace key-range constraints along a binary search tree search path.
+对于下列关键字序列，不可能构成某二叉排序树中一条查找路径的序列是____。
+Which key sequence cannot constitute a search path in a binary search tree?
+95,22,91,24,94,71|92,20,91,34,88,35|21,89,77,29,36,38|12,25,71,68,33,34
+=
+2011|DSA|009|1;2|D|Understand|Distinguish factors that affect hash lookup efficiency.
+为提高散列（Hash）表的查找效率，可以采取的正确措施是____。 I. 增大装填（载）因子 II. 设计冲突（碰撞）少的散列函数 III. 处理冲突（碰撞）时避免产生聚集（堆积）现象
+Which measures correctly improve hash table lookup efficiency? I. Increase the load factor. II. Design a hash function with few collisions. III. Avoid clustering when resolving collisions.
+仅I|仅II|仅I、II|仅II、III
+I only|II only|I and II only|II and III only
+2011|DSA|010|2|A|Remember|Recognise the storage organisation suitable for quicksort.
+为实现快速排序算法，待排序序列宜采用的存储方式是____。
+Which storage organisation is suitable for a sequence to be sorted using quicksort?
+顺序存储|散列存储|链式存储|索引存储
+Contiguous storage|Hash storage|Linked storage|Indexed storage
+2011|DSA|011|2|B|Apply|Trace comparisons during max-heap insertion.
+已知序列25,13,10,12,9是大根堆，在序列尾部插入新元素18，将其再调整为大根堆，调整过程中元素之间进行的比较次数是____。
+The sequence 25,13,10,12,9 is a max-heap. Insert new element 18 at the end and restore the max-heap. How many comparisons between elements are made during adjustment?
+1|2|4|5
+=
+2011|COA|012|2|D|Remember|Recall the floating-point operation throughput metric.
+下列选项中，描述浮点数操作速度指标的是____。
+Which metric describes floating-point operation speed?
+MIPS|CPI|IPC|MFLOPS
+=
+2011|COA|013|2|A|Apply|Encode a specified value using IEEE 754 single precision.
+float型数据通常用IEEE 754单精度浮点数格式表示。若编译器将float型变量x分配到一个32位浮点寄存器FR1中，且x=-8.25，则FR1的内容是____。
+Data of type float normally use IEEE 754 single precision. If the compiler allocates float variable x to a 32-bit floating-point register FR1 and x=-8.25, what is the content of FR1?
+C104 0000H|C242 0000H|C184 0000H|C1C2 0000H
+=
+2011|COA|014|2|B|Remember|Recognise the storage type not using random access.
+下列各类存储器中，不采用随机存取方式的是____。
+Which of the following storage types does not use random access?
+EPROM|CDROM|DRAM|SRAM
+=
+2011|COA|015|2|D|Apply|Determine address register width from the stated address space.
+某计算机存储器按字节编址，主存地址空间大小为64MB，现用4MB×8位的RAM芯片组成32MB的主存储器，则存储器地址寄存器MAR的位数至少是____。
+A computer's memory is byte-addressable with main-memory address space of 64 MB. Using 4MB×8-bit RAM chips to form 32 MB of main memory, what is the minimum bit width of the memory address register MAR?
+22位|23位|25位|26位
+22 bits|23 bits|25 bits|26 bits
+2011|COA|016|2|A|Understand|Distinguish displacement addressing from other addressing modes.
+偏移寻址通过将某个寄存器内容与一个形式地址相加而生成有效地址。下列寻址方式中，不属于偏移寻址方式的是____。
+Displacement addressing generates an effective address by adding a register's content to a formal address. Which addressing mode is not displacement addressing?
+间接寻址|基址寻址|相对寻址|变址寻址
+Indirect addressing|Base addressing|Relative addressing|Indexed addressing
+2011|COA|018|2|D|Understand|Identify instruction-set properties that facilitate pipelining.
+下列给出的指令系统特点中，有利于实现指令流水线的是____。 I. 指令格式规整且长度一致 II. 指令和数据按边界对齐存放 III. 只有Load/Store指令才能对操作数进行存储访问
+Which instruction-set characteristics facilitate instruction pipelining? I. Regular instruction formats of equal length. II. Instructions and data stored with boundary alignment. III. Only Load/Store instructions can access memory operands.
+仅I、II|仅II、III|仅I、III|I、II、III
+I and II only|II and III only|I and III only|I, II and III
+2011|COA|022|3|C|Apply|Compute CPU time fraction consumed by polling.
+某计算机处理器主频为50MHz，采用定时查询方式控制设备A的I/O，查询程序运行一次所用的时钟周期数至少为500。在设备A工作期间，为保证数据不丢失，每秒需对其查询至少200次，则CPU用于设备A的I/O的时间占整个CPU时间的百分比至少是____。
+A processor has clock frequency 50 MHz and uses periodic polling for device A's I/O. Each execution of the polling routine requires at least 500 clock cycles. During operation it must poll at least 200 times per second to avoid data loss. What minimum percentage of total CPU time is spent on A's I/O?
+0.02%|0.05%|0.20%|0.50%
+=
+2011|OS|023|3|B|Understand|Match scheduling properties of favouring short jobs and avoiding starvation to an algorithm.
+下列选项中，满足短任务优先且不会发生饥饿现象的调度算法是____。
+Which scheduling algorithm favours short jobs and does not cause starvation?
+先来先服务|高响应比优先|时间片轮转|非抢占式短任务优先
+First-come first-served|Highest response ratio next|Round robin|Non-preemptive shortest-job first
+2011|OS|024|3|A|Remember|Identify a program operating in user mode.
+下列选项中，在用户态执行的是____。
+Which of the following executes in user mode?
+命令解释程序|缺页处理程序|进程调度程序|时钟中断处理程序
+Command interpreter|Page fault handler|Process scheduler|Clock interrupt handler
+2011|OS|025|3|D|Understand|Distinguish per-thread state from resources shared within a process.
+在支持多线程的系统中，进程P创建的若干线程不能共享的是____。
+In a system supporting multithreading, which resource cannot be shared by the threads created by process P?
+进程P的代码段|进程P中打开的文件|进程P的全局变量|进程P中某线程的栈指针
+Process P's code segment|Files opened in P|P's global variables|The stack pointer of a thread in P
+2011|OS|026|3|B|Understand|Recognise the order of components handling a disk I/O request.
+用户程序发出磁盘I/O请求后，系统的正确处理流程是____。
+After a user program issues a disk I/O request, which is the correct processing sequence?
+用户程序→系统调用处理程序→中断处理程序→设备驱动程序|用户程序→系统调用处理程序→设备驱动程序→中断处理程序|用户程序→设备驱动程序→系统调用处理程序→中断处理程序|用户程序→设备驱动程序→中断处理程序→系统调用处理程序
+User program→system call handler→interrupt handler→device driver|User program→system call handler→device driver→interrupt handler|User program→device driver→system call handler→interrupt handler|User program→device driver→interrupt handler→system call handler
+2011|OS|028|3|D|Understand|Identify possible operations in handling a page fault.
+在缺页处理过程中，操作系统执行的操作可能是____。 I. 修改页表 II. 磁盘I/O III. 分配页框
+Which operations may the OS perform when handling a page fault? I. Modify the page table. II. Disk I/O. III. Allocate a page frame.
+仅I、II|仅II|仅III|I、II和III
+I and II only|II only|III only|I, II and III
+2011|OS|029|3|A|Understand|Identify a remedy for thrashing using memory pressure and multiprogramming.
+当系统发生抖动（thrashing）时，可以采取的有效措施是____。 I. 撤销部分进程 II. 增加磁盘交换区的容量 III. 提高用户进程的优先级
+When a system is thrashing, which measures can effectively be taken? I. Remove some processes. II. Increase capacity of the disk swap area. III. Raise user process priorities.
+仅I|仅II|仅III|仅I、II
+I only|II only|III only|I and II only
+2011|OS|030|3|C|Remember|Recall which stage forms the logical addresses used in virtual memory.
+在虚拟内存管理中，地址变换机构将逻辑地址变换为物理地址，形成该逻辑地址的阶段是____。
+In virtual memory management, the address translation mechanism converts logical addresses to physical addresses. At which stage is the logical address formed?
+编辑|编译|链接|装载
+Editing|Compilation|Linking|Loading
+2011|OS|031|4|B|Apply|Compute completion times with single and double buffering.
+某文件占10个磁盘块，现要把该文件磁盘块逐个读入主存缓冲区，并送用户区进行分析。假设一个缓冲区与一个磁盘块大小相同，把一个磁盘块读入缓冲区的时间为100μs，将缓冲区的数据传送到用户区的时间是50μs，CPU对一块数据进行分析的时间为50μs。在单缓冲区和双缓冲区结构下，读入并分析完该文件的时间分别是____。
+A file occupies ten disk blocks. They are read one by one into main-memory buffers and transferred to the user area for analysis. Each buffer is the size of one disk block. Reading one disk block into a buffer takes 100 μs, transfer from buffer to user area takes 50 μs, and CPU analysis of one block takes 50 μs. What are the total read-and-analysis times under single and double buffering respectively?
+1500μs,1000μs|1550μs,1100μs|1550μs,1550μs|2000μs,2000μs
+=
+2011|CN|033|4|A|Remember|Recall the service model of the TCP/IP network layer.
+TCP/IP参考模型的网络层提供的是____。
+What service does the network layer of the TCP/IP reference model provide?
+无连接不可靠的数据报服务|无连接可靠的数据报服务|有连接不可靠的虚电路服务|有连接可靠的虚电路服务
+Connectionless unreliable datagram service|Connectionless reliable datagram service|Connection-oriented unreliable virtual-circuit service|Connection-oriented reliable virtual-circuit service
+2011|CN|034|4|B|Apply|Convert bit rate to baud rate with four-phase modulation.
+若某通信链路的数据传输速率为2400bps，采用四相位调制，则该链路的波特率是____。
+A communication link has a data transmission rate of 2400 bps and uses four-phase modulation. What is its baud rate?
+600波特|1200波特|4800波特|9600波特
+600 baud|1200 baud|4800 baud|9600 baud
+2011|CN|035|4|B|Apply|Apply selective-repeat retransmission to individually timed-out frames.
+数据链路层采用选择重传协议（SR）传输数据，发送方已发送了0~3号数据帧，现已收到1号帧的确认，而0、2号帧依次超时，则此时需要重传的帧数是____。
+The data link layer uses Selective Repeat (SR). The sender has sent frames 0–3 and received acknowledgement of frame 1; frames 0 and 2 time out in sequence. How many frames now require retransmission?
+1|2|3|4
+=
+2011|CN|036|4|D|Remember|Recall which MAC protocol acknowledges correctly received data frames.
+下列选项中，对正确接收到的数据帧进行确认的MAC协议是____。
+Which MAC protocol acknowledges correctly received data frames?
+CSMA|CDMA|CSMA/CD|CSMA/CA
+=
+2011|CN|038|4|C|Apply|Determine the number of hosts in the subnet that may receive its directed broadcast.
+在子网192.168.4.0/30中能接收目的地址为192.168.4.3的IP分组的最大主机数是____。
+In subnet 192.168.4.0/30, what is the maximum number of hosts that can receive an IP packet addressed to 192.168.4.3?
+0|1|2|4
+=
+2011|CN|039|4;5|C|Apply|Apply TCP connection establishment sequence and acknowledgement rules.
+主机甲向主机乙发送一个（SYN=1, seq=11220）的TCP段，期望与主机乙建立TCP连接，若主机乙接受该连接请求，则主机乙向主机甲发送的正确的TCP段可能是____。
+Host A sends host B a TCP segment (SYN=1, seq=11220) to establish a connection. If B accepts the request, which could be a correct TCP segment sent by B to A?
+SYN=0, ACK=0, seq=11221, ack=11221|SYN=1, ACK=1, seq=11220, ack=11220|SYN=1, ACK=1, seq=11221, ack=11221|SYN=0, ACK=0, seq=11220, ack=11220
+=
+2011|CN|040|5|B|Apply|Determine the cumulative acknowledgement after a gap in consecutive TCP segments.
+主机甲与主机乙之间已建立一个TCP连接，主机甲向主机乙发送了3个连续的TCP段，分别包含300B、400B和500B的有效载荷，第3个段的序号为900。若主机乙仅正确接收到第1段和第3段，则主机乙发送给主机甲的确认序号是____。
+A TCP connection exists between hosts A and B. A sends three consecutive segments with payloads of 300 B, 400 B and 500 B respectively. The third segment has sequence number 900. If B receives only the first and third segments correctly, what acknowledgement number does it send to A?
+300|500|1200|1400
+=

@@ -1,0 +1,120 @@
+2013|DSA|001|1|D|Apply|Derive worst-case complexity of merging two sorted linked lists.
+已知两个长度分别为m和n的升序链表，若将它们合并为一个长度为m+n的降序链表，则最坏情况下的时间复杂度是____。
+Two ascending linked lists have lengths m and n. If they are merged into a descending linked list of length m+n, what is the worst-case time complexity?
+O(n)|O(mn)|O(min(m,n))|O(max(m,n))
+=
+2013|DSA|003|1|D|Apply|Perform balanced search tree insertions and count zero balance factors.
+若将关键字1,2,3,4,5,6,7依次插入到初始为空的平衡二叉树T中，则T中平衡因子为0的分支结点的个数是____。
+Insert keys 1,2,3,4,5,6,7 in order into an initially empty balanced binary tree T. How many internal nodes in T have balance factor zero?
+0|1|2|3
+=
+2013|DSA|004|1|B|Apply|Calculate minimum weighted external path length for the ternary tree.
+已知三叉树T中6个叶结点的权分别是2,3,4,5,6,7，T的带权（外部）路径长度最小是____。
+A ternary tree T has six leaves with weights 2,3,4,5,6,7. What is the minimum weighted external path length of T?
+27|46|54|56
+=
+2013|DSA|006|1|C|Analyse|Reason about tree shape after deleting and reinserting leaf versus internal nodes.
+在任意一棵非空二叉排序树T1中，删除某结点v之后形成二叉排序树T2，再将v插入T2形成二叉排序树T3。下列关于T1与T3的叙述中，正确的是____。 I. 若v是T1的叶结点，则T1与T3不同 II. 若v是T1的叶结点，则T1与T3相同 III. 若v不是T1的叶结点，则T1与T3不同 IV. 若v不是T1的叶结点，则T1与T3相同
+In any nonempty binary search tree T1, delete node v to form T2, then insert v into T2 to form T3. Which statements are correct? I. If v is a leaf of T1, T1 and T3 differ. II. If v is a leaf of T1, T1 and T3 are identical. III. If v is not a leaf of T1, T1 and T3 differ. IV. If v is not a leaf of T1, T1 and T3 are identical.
+仅I、III|仅I、IV|仅II、III|仅II、IV
+I and III only|I and IV only|II and III only|II and IV only
+2013|DSA|011|2|C|Apply|Apply two passes of radix sort preserving the key digits.
+对给定的关键字序列110,119,007,911,114,120,122进行基数排序，则第2趟分配收集后得到的关键字序列是____。
+Apply radix sort to keys 110,119,007,911,114,120,122. What sequence is obtained after the second distribution and collection pass?
+007,110,119,114,911,120,122|007,110,119,114,911,122,120|007,110,911,114,119,120,122|110,120,911,122,114,007,119
+=
+2013|COA|012|2|C|Apply|Compute weighted CPI and MIPS from instruction frequencies and clock.
+某计算机主频为1.2GHz，其指令分为4类，它们在基准程序中所占比例及CPI如下表所示：A 50% 2；B 20% 3；C 10% 4；D 20% 5。该机的MIPS数是____。
+A computer has a 1.2 GHz clock. Its four instruction types have the following proportions and CPI in the benchmark: A 50%,2; B 20%,3; C 10%,4; D 20%,5. What is its MIPS rating?
+100|200|400|600
+=
+2013|COA|015|2|C|Apply|Compute the parity-bit count for a single-error-correcting Hamming code.
+用海明码对长度为8位的数据进行检/纠错时，若能纠正一位错误，则校验位数至少为____。
+Hamming code is used to detect/correct errors in eight-bit data. If one error must be correctable, what is the minimum number of check bits?
+2|3|4|5
+=
+2013|COA|017|3|D|Apply|Calculate the indexed effective address and fetch its operand.
+假设变址寄存器R的内容为1000H，指令中的形式地址为2000H；地址1000H中的内容为2000H，地址2000H中的内容为3000H，地址3000H中的内容为4000H，则变址寻址方式下访问到的操作数是____。
+Index register R contains 1000H and the instruction's formal address is 2000H. Address 1000H contains 2000H, 2000H contains 3000H and 3000H contains 4000H. What operand is accessed using indexed addressing?
+1000H|2000H|3000H|4000H
+=
+2013|COA|018|3|C|Apply|Calculate pipeline throughput including fill time.
+某CPU主频为1.03GHz，采用4级指令流水线，每个流水段的执行需要1个时钟周期。假定CPU执行了100条指令，在其执行过程中，没有发生任何流水线阻塞，此时流水线的吞吐率为____。
+A CPU runs at 1.03 GHz with a four-stage instruction pipeline, each stage taking one clock cycle. It executes 100 instructions without stalls. What is the pipeline throughput?
+0.25×10^9条指令/秒|0.97×10^9条指令/秒|1.0×10^9条指令/秒|1.03×10^9条指令/秒
+0.25×10^9 instructions/s|0.97×10^9 instructions/s|1.0×10^9 instructions/s|1.03×10^9 instructions/s
+2013|COA|020|3|B|Understand|Distinguish RAID reliability mechanisms from throughput improvements.
+下列选项中，用于提高RAID可靠性的措施有____。 I. 磁盘镜像 II. 条带化 III. 奇偶校验 IV. 增加Cache机制
+Which measures improve RAID reliability? I. Disk mirroring. II. Striping. III. Parity. IV. Adding a cache mechanism.
+仅I、II|仅I、III|仅I、III和IV|仅II、III和IV
+I and II only|I and III only|I, III and IV only|II, III and IV only
+2013|COA|021|3|B|Apply|Compute average disk read time with seek, rotation, transfer and controller latency.
+某磁盘的转速为10000rpm，平均寻道时间是6ms，磁盘传输速率是20MB/s，磁盘控制器延迟为0.2ms，读取一个4KB的扇区所需的平均时间约为____。
+A disk rotates at 10000 rpm, has average seek time 6 ms, transfer rate 20 MB/s and controller delay 0.2 ms. What is the approximate average time to read one 4 KB sector?
+9ms|9.4ms|12ms|12.4ms
+=
+2013|OS|023|3|A|Understand|Distinguish actions involved in deleting a file from deleting its containing directory.
+用户在删除某文件的过程中，操作系统不可能执行的操作是____。
+Which operation cannot be performed by the OS during deletion of a file?
+删除此文件所在的目录|删除与此文件关联的目录项|删除与此文件对应的文件控制块|释放与此文件关联的内存缓冲区
+Delete the directory containing the file|Delete the directory entry associated with the file|Delete the file control block corresponding to the file|Release the memory buffer associated with the file
+2013|OS|024|3|A|Understand|Match file allocation organisation to fast random playback on CD-ROM.
+为支持CD-ROM中视频文件的快速随机播放，播放性能最好的文件数据块组织方式是____。
+To support fast random playback of video files on CD-ROM, which file data-block organisation provides the best playback performance?
+连续结构|链式结构|直接索引结构|多级索引结构
+Contiguous structure|Linked structure|Direct indexed structure|Multilevel indexed structure
+2013|OS|025|3;4|C|Understand|Identify the system component responsible for disk physical address calculation.
+用户程序发出磁盘I/O请求后，系统的处理流程是：用户程序→系统调用处理程序→设备驱动程序→中断处理程序。其中，计算数据所在磁盘的柱面号、磁头号、扇区号的程序是____。
+After a user program issues a disk I/O request, processing is user program→system call handler→device driver→interrupt handler. Which program calculates the cylinder, head and sector numbers of the data on disk?
+用户程序|系统调用处理程序|设备驱动程序|中断处理程序
+User program|System call handler|Device driver|Interrupt handler
+2013|OS|026|4|A|Understand|Distinguish inode capacity factors from total system inode count.
+若某文件系统索引结点（inode）中有直接地址项和间接地址项，则下列选项中，与单个文件长度无关的因素是____。
+A file system inode contains direct and indirect addresses. Which factor is unrelated to the length of a single file?
+索引结点的总数|间接地址索引的级数|地址项的个数|文件块大小
+Total number of inodes|Number of levels of indirect addressing|Number of address entries|File block size
+2013|OS|028|4|B|Understand|Distinguish exceptions and system calls from ordinary function calls.
+下列选项中，会导致用户进程从用户态切换到内核态的操作是____。 I. 整数除以零 II. sin()函数调用 III. read系统调用
+Which operations cause a user process to switch from user to kernel mode? I. Integer division by zero. II. Calling sin(). III. read system call.
+仅I、II|仅I、III|仅II、III|I、II和III
+I and II only|I and III only|II and III only|I, II and III
+2013|OS|029|4|D|Remember|Recall where the operating system is ultimately loaded at boot.
+计算机开机后，操作系统最终被加载到____。
+After computer startup, where is the operating system ultimately loaded?
+BIOS|ROM|EPROM|RAM
+=
+2013|OS|032|4|B|Understand|Distinguish safe states, deadlock avoidance and deadlock prevention.
+下列关于银行家算法的叙述中，正确的是____。
+Which statement about the banker's algorithm is correct?
+银行家算法可以预防死锁|当系统处于安全状态时，系统中一定无死锁进程|当系统处于不安全状态时，系统中一定会出现死锁进程|银行家算法破坏了死锁必要条件中的“请求和保持”条件
+The banker's algorithm prevents deadlock|When the system is in a safe state, it has no deadlocked processes|When the system is unsafe, deadlocked processes must occur|The banker's algorithm breaks the hold-and-wait necessary condition for deadlock
+2013|CN|033|4|B|Remember|Recall the function of the presentation layer adjacent to the application layer.
+在OSI参考模型中，下列功能需由应用层的相邻层实现的是____。
+In the OSI reference model, which function is implemented by the layer adjacent to the application layer?
+对话管理|数据格式转换|路由选择|可靠数据传输
+Dialogue management|Data format conversion|Routing|Reliable data transfer
+2013|CN|036|5|B|Remember|Identify the multiple-access method in which collisions can occur.
+下列介质访问控制方法中，可能发生冲突的是____。
+Which medium access control method can experience collisions?
+CDMA|CSMA|TDMA|FDMA
+=
+2013|CN|037|5|A|Apply|Apply HDLC zero-bit stuffing to the provided bit string.
+HDLC协议对01111100 01111110组帧后对应的比特串为____。
+What bit string corresponds to 01111100 01111110 after HDLC framing?
+01111100 00111110 10|01111100 01111101 01111110|01111100 01111101 0|01111100 01111110 01111101
+=
+2013|CN|038|5|B|Apply|Compute minimum cut-through delay from destination-address reception.
+对于100Mbps的以太网交换机，当输出端口无排队，以直通交换（cut-through switching）方式转发一个以太网帧（不包括前导码）时，引入的转发延迟至少是____。
+A 100 Mbps Ethernet switch has no output-port queue and forwards an Ethernet frame (excluding preamble) using cut-through switching. What is its minimum forwarding delay?
+0μs|0.48μs|5.12μs|121.44μs
+=
+2013|CN|039|5|B|Apply|Compute outgoing TCP sequence and acknowledgement numbers using received segment fields.
+主机甲与主机乙之间已建立一个TCP连接，双方持续有数据传输，且数据无差错和丢失。若甲收到1个来自乙的TCP段，该段的序号为1913、确认序号为2046、有效载荷为100字节，则甲立即发送给乙的TCP段的序号和确认序号分别是____。
+A TCP connection exists between A and B, with continuous data transfer in both directions and no errors or loss. A receives a segment from B with sequence number 1913, acknowledgement number 2046 and payload 100 bytes. What are the sequence and acknowledgement numbers of the TCP segment immediately sent by A to B?
+2046,2012|2046,2013|2047,2012|2047,2013
+=
+2013|CN|040|5|A|Understand|Recognise the base SMTP protocol's content and message-transfer roles.
+下列关于SMTP协议的叙述中，正确的是____。 I. 只支持传输7比特ASCII码内容 II. 支持在邮件服务器之间发送邮件 III. 支持从用户代理向邮件服务器发送邮件 IV. 支持从邮件服务器向用户代理发送邮件
+Which statements about SMTP are correct? I. Only supports transfer of seven-bit ASCII content. II. Supports sending mail between mail servers. III. Supports sending mail from a user agent to a mail server. IV. Supports sending mail from a mail server to a user agent.
+仅I、II和III|仅I、II和IV|仅I、III和IV|仅II、III和IV
+I, II and III only|I, II and IV only|I, III and IV only|II, III and IV only

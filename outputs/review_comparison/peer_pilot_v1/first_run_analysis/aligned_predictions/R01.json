@@ -1,0 +1,70 @@
+{
+  "case_id": "R01",
+  "input": {
+    "Question": "In a binary linear error-correcting code with parity-check matrix H, state the definition of the syndrome of a received column vector r. What syndrome is obtained for an error-free codeword?",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "The syndrome is s = H r, calculated over GF(2), so addition is XOR. Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error. A zero syndrome is a code-membership check, not proof that no possible undetectable error occurred."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "execution": "local_baseline"
+  },
+  "qwen": {
+    "demonstrated_bloom": "Remember",
+    "evidence": "The syndrome is s = H r, calculated over GF(2), so addition is XOR. Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is to recall and state precise mathematical definitions and a direct consequence (zero syndrome for error-free codewords) — a Remember-level task. The Reference Answer explicitly provides the definition (s = H r over GF(2), with XOR as addition) and correctly states the syndrome for an error-free codeword (zero), directly matching the two-part question. The quotation supports both required elements: the definition and the specific syndrome value. No reasoning beyond accurate recall is required or expected; the inclusion of interpretive commentary ('A zero syndrome is a code-membership check...') is supplementary and does not undermine the core demonstration of remembering the definition and fact.\nFeedback: State the syndrome definition as s = Hr over GF(2) with XOR addition, and explicitly note that error-free codewords yield s = 0.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "73dde54b-010d-9da5-b181-4801caf67031",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 564,
+            "completion_tokens": 254,
+            "total_tokens": 818
+          },
+          "reservation": 3783,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Remember",
+      "model_alignment": "demonstrates"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Remember\",\n  \"evidence\": \"The syndrome is s = H r, calculated over GF(2), so addition is XOR. Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error.\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is to recall and state precise mathematical definitions and a direct consequence (zero syndrome for error-free codewords) — a Remember-level task. The Reference Answer explicitly provides the definition (s = H r over GF(2), with XOR as addition) and correctly states the syndrome for an error-free codeword (zero), directly matching the two-part question. The quotation supports both required elements: the definition and the specific syndrome value. No reasoning beyond accurate recall is required or expected; the inclusion of interpretive commentary ('A zero syndrome is a code-membership check...') is supplementary and does not undermine the core demonstration of remembering the definition and fact.\",\n  \"feedback\": \"State the syndrome definition as s = Hr over GF(2) with XOR addition, and explicitly note that error-free codewords yield s = 0.\"\n}"
+  }
+}

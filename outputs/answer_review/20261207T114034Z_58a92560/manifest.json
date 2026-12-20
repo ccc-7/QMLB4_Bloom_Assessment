@@ -1,0 +1,25 @@
+{
+  "kind": "owner-reviewed development checks; not blind gold",
+  "prompt_version": "qmlb4-answer-v2",
+  "review_sha256": "0557fa25b6c39b043a9183d533bedf2662bd5a4afaf3b84782684d5a6b299d16",
+  "mode": "real_http",
+  "config": {
+    "model": "qwen-plus",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "timeout": 30,
+    "retries": 0,
+    "max_output_tokens": 512,
+    "max_requests": 4,
+    "max_reserved_tokens": 240000,
+    "retry_delay": 1,
+    "enable_thinking": false
+  },
+  "cases": [
+    "N1",
+    "N2",
+    "N3",
+    "G1"
+  ],
+  "requests": 4,
+  "reserved_units": 15552
+}

@@ -1,0 +1,100 @@
+{
+  "case_id": "N1",
+  "input": {
+    "Question": "An application stores completed orders in a table. Its only query is\n`SELECT * FROM orders WHERE customer_id = ? ORDER BY created_at DESC LIMIT 20`.\nThere are millions of rows and the query must avoid scanning all orders for a customer.\nChoose a B-tree index and justify its column order for this query. Assume the database supports\nmixed sort directions in composite indexes and can scan this index in query order.",
+    "Context": null,
+    "Reference Answer": "A composite index on `(customer_id, created_at DESC)`."
+  },
+  "human_expectation": {
+    "case_id": "N1",
+    "answer_bloom": "unknown",
+    "alignment": "does_not_demonstrate",
+    "evidence": "A composite index on `(customer_id, created_at DESC)`.",
+    "reason": "The answer supplies a plausible index and column order. The result alone leaves the cognitive process uncertain. The required justification for the column order is absent."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "evidence_locatable": false,
+    "development_check": {
+      "bloom_matches": true,
+      "alignment_matches": false,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    }
+  },
+  "qwen": {
+    "demonstrated_bloom": "Apply",
+    "evidence": "A composite index on `(customer_id, created_at DESC)`.",
+    "evidence_status": "ok",
+    "alignment_status": "partly_demonstrates",
+    "rationale": "The primary cognitive demand is justification: the task explicitly requires *choosing* an index *and justifying its column order* for a specific query pattern (equality filter + descending sort + LIMIT). The Reference Answer provides only the correct index definition but omits all justification \u2014 no explanation of why `customer_id` must come first (to support the equality predicate efficiently), why `created_at DESC` follows (to enable index-order retrieval matching the `ORDER BY ... DESC` and avoid sorting), or how this ordering satisfies the query\u2019s need to avoid full scans. The answer demonstrates *application* of indexing principles (selecting appropriate columns and sort direction) but fails the explicit justification requirement. No missing context prevents judgment: the query and performance goal are fully specified.\nFeedback: Explain why the index column order `(customer_id, created_at DESC)` allows the database to locate rows for a given `customer_id` and then read them in `created_at DESC` order without sorting or scanning unrelated customers.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "a4b85eb5-9297-9b0d-a4b7-acd322f8ff79",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 558,
+            "completion_tokens": 258,
+            "total_tokens": 816
+          },
+          "reservation": 3773,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Apply",
+      "model_alignment": "partly_demonstrates"
+    },
+    "evidence_locatable": true,
+    "development_check": {
+      "bloom_matches": false,
+      "alignment_matches": false,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Apply\",\n  \"evidence\": \"A composite index on `(customer_id, created_at DESC)`.\",\n  \"alignment\": \"partly_demonstrates\",\n  \"rationale\": \"The primary cognitive demand is justification: the task explicitly requires *choosing* an index *and justifying its column order* for a specific query pattern (equality filter + descending sort + LIMIT). The Reference Answer provides only the correct index definition but omits all justification \u2014 no explanation of why `customer_id` must come first (to support the equality predicate efficiently), why `created_at DESC` follows (to enable index-order retrieval matching the `ORDER BY ... DESC` and avoid sorting), or how this ordering satisfies the query\u2019s need to avoid full scans. The answer demonstrates *application* of indexing principles (selecting appropriate columns and sort direction) but fails the explicit justification requirement. No missing context prevents judgment: the query and performance goal are fully specified.\",\n  \"feedback\": \"Explain why the index column order `(customer_id, created_at DESC)` allows the database to locate rows for a given `customer_id` and then read them in `created_at DESC` order without sorting or scanning unrelated customers.\"\n}"
+  }
+}

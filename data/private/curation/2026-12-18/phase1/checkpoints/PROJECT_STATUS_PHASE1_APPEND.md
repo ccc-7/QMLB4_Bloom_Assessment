@@ -1,0 +1,7 @@
+## 2026-12-18 — Final dataset rebuild, Phase 1 (cloud pilot; pending review)
+
+- Inspected uploaded repository snapshot (HEAD 8622327; pre-existing dirty worktree, not modified) and uploaded later PROJECT_STATUS(5).md. The live Windows repository and D:\AnacondaLoad\envs\bloom\python.exe were inaccessible; no overwrite of live PROJECT_STATUS.md.
+- Verified candidate CSV SHA-256 53a31bff8c2ff29458294d87974a39a2ee23fe52309e72a112cb7ef3fe7350f2; 1,000 rows, 212 Q408 rows (DSA66/COA56/OS50/CN40), 788 AI candidates, 961 groups and zero existing cross-split groups. No original data or historical runs changed.
+- Opened and rendered all 18 scanned sources (172 pages); no text layer, Chinese OCR unavailable in this environment. Completed 12 image-based bilingual pilot records (3 per course, 11 source groups) for development review only; no human labels, no final split. All 11 groups excluded from final Test. 2011 title/footer conflict held; no bulk extraction.
+- Private curation package contains source/page inventory and hashes, OCR failure diagnostics, 12-row pilot, source provenance, translation/answer review, gap report, development exposure register and manifest.
+- Pending: user-side verify Windows Git/environment and merge this status entry, controller review, verify 2011 independently, resolve rights, human review, semantic duplicate check, larger candidate extraction, final split and training. No model training, formal Test, paid external API, commit or push.

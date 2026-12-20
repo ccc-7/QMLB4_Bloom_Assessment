@@ -1,0 +1,28 @@
+{
+  "kind": "single-reviewer developmental pilot; not independent gold",
+  "mode": "real_http",
+  "cases": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R08",
+    "R07",
+    "R09"
+  ],
+  "prompt_version": "qmlb4-answer-v2",
+  "config": {
+    "model": "qwen-plus",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "timeout": 30,
+    "retries": 0,
+    "max_output_tokens": 512,
+    "max_requests": 9,
+    "max_reserved_tokens": 240000,
+    "retry_delay": 1,
+    "enable_thinking": false
+  },
+  "requests": 9
+}

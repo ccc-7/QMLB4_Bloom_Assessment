@@ -1,0 +1,130 @@
+{
+  "version": "real400-content-freeze-v1",
+  "freeze_date": "2026-12-19",
+  "content_frozen": true,
+  "formal_split_frozen": false,
+  "source_permission": "not verified; private research only",
+  "statistics": {
+    "total": 400,
+    "course": {
+      "DSA": 100,
+      "COA": 100,
+      "OS": 100,
+      "CN": 100
+    },
+    "bloom": {
+      "Apply": 185,
+      "Remember": 60,
+      "Analyse": 53,
+      "Evaluate": 3,
+      "Understand": 84,
+      "Create": 15
+    },
+    "bloom_train_only": {
+      "Apply": 94,
+      "Evaluate": 3,
+      "Analyse": 27,
+      "Understand": 38,
+      "Remember": 21,
+      "Create": 7
+    },
+    "bloom_unassigned": {
+      "Remember": 39,
+      "Apply": 91,
+      "Analyse": 26,
+      "Understand": 46,
+      "Create": 8
+    },
+    "course_bloom": {
+      "DSA": {
+        "Apply": 44,
+        "Remember": 7,
+        "Analyse": 23,
+        "Evaluate": 2,
+        "Understand": 14,
+        "Create": 10
+      },
+      "COA": {
+        "Understand": 20,
+        "Apply": 54,
+        "Remember": 14,
+        "Analyse": 12
+      },
+      "OS": {
+        "Remember": 17,
+        "Apply": 27,
+        "Understand": 41,
+        "Analyse": 9,
+        "Create": 5,
+        "Evaluate": 1
+      },
+      "CN": {
+        "Remember": 22,
+        "Apply": 60,
+        "Understand": 9,
+        "Analyse": 9
+      }
+    },
+    "group_count": 339,
+    "train_only": 190,
+    "unassigned": 210,
+    "owner_decisions": {
+      "Accept": 231,
+      "Revise": 169
+    },
+    "blind_completed": 400,
+    "blind_vs_independent_ai_agree": 334,
+    "blind_vs_independent_ai_kappa": 0.7607004949148856,
+    "blind_vs_final_agree": 364,
+    "ai_vs_final_agree": 370,
+    "changed_rows": 169,
+    "changed_fields": 212,
+    "changed_field_counts": {
+      "Bloom Label": 30,
+      "Rationale": 167,
+      "Evidence": 3,
+      "Question Context": 9,
+      "Reference Answer": 2,
+      "Question": 1
+    },
+    "special_content_repairs": 11,
+    "source_clarifications": 10,
+    "changed_question_context_post_blind": 10,
+    "exact_duplicate_count": 0,
+    "split_counts_feasible": true,
+    "formal_splits_assigned": 0,
+    "source_pdf_fresh_checks_this_freeze": 0,
+    "owner_attested_annotation_origin": "personally completed blind, self-reported",
+    "holdout_evaluate": 0,
+    "owner_accepted_evaluate_limitation": true
+  },
+  "input_hashes": {
+    "owner_blind_400_COMPLETED.csv": "b90362d011a81e3e5d4db8789f74b4daa1e8a1420de1232f6c8620aff8d7a291",
+    "final_owner_review_400_COMPLETED.csv": "60103a7839538515e59f9b01e92c2733f07a85c250d869780a79d5a579b4a2a0",
+    "QMLB4_Phase3_Independent_Review_DRAFT(1).zip": "10dd5984adccbccec5b43670c74e08a57383367f3a3cbaa92658c7148a38a41e"
+  },
+  "main_sha256": "05d0a29a71bc36088d472204f4a9266112b5c791e798b1a0e0c4b2df85c446b9",
+  "validation": {
+    "input_archive_internal_hashes": "all match",
+    "owner_files_unchanged_non_owner_fields": "all 400 x 2 match drafting baseline",
+    "id_and_field_contract": "passed",
+    "all_evidence_exact": "400/400",
+    "all_reference_answer_nonempty": "400/400",
+    "MCQ_options_complete": "318/318",
+    "source_pdf_and_answer_locators_hashes_present": "400/400 (inherited; no fresh file hash or visual check in freeze phase)",
+    "group_exposure_consistency": "339 groups; no mixed exposure rule",
+    "formal_group_split_200_80_120": "group-count feasible; formal Split unassigned; actual leakage check deferred",
+    "BST_C11_smoke_tests": 4,
+    "topological_order_C11_smoke_tests": 4,
+    "HDLC_data_bit_stuffing_check": "matches source answer option A",
+    "source_rights": "unverified; no public release"
+  },
+  "known_limitations": [
+    "All three Evaluate questions are Train-only; real Dev/Test cannot include Evaluate from this version. Owner explicitly accepts this content freeze and will separately decide independent real evaluation supplementation before formal split.",
+    "Ten items had Question/Context modifications after the blind pass; original owner labels are preserved for original wording. Final owner adjudication implemented per submitted instructions; not independent blind reannotation of modified phrasing.",
+    "Prior independent audit visual coverage: 31 original question pages and 8 original answer items, plus four replacement question and answer-key checks; historical source checks inherited otherwise. No new PDF visual verification in this freeze phase.",
+    "Source conditions clarified using source answers or textbook models on specified records, not claimed verbatim translation; exact provenance logged.",
+    "Historical and new semantic similarity screening cannot guarantee exhaustive semantic non-overlap; final split leakage check still required.",
+    "200 selected reference-label benchmark and actual Train/Dev/Test allocation are separate subsequent artifacts; 400 submitted blind annotations are preserved, not an assertion of 400 independently verified gold labels."
+  ]
+}

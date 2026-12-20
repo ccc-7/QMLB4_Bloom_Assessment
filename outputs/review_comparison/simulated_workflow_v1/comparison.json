@@ -1,0 +1,303 @@
+{
+  "kind": "offline independent-review comparison; not automatic gold",
+  "cases": [
+    "SIM-A",
+    "SIM-B",
+    "SIM-C"
+  ],
+  "warnings": [
+    "baseline/SIM-C: missing prediction",
+    "qwen/SIM-C: missing prediction"
+  ],
+  "rows": [
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "baseline",
+      "case_id": "SIM-A",
+      "human_evidence_locatable": true,
+      "prediction_evidence_locatable": true,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": "Understand",
+          "prediction_availability": "known",
+          "jointly_known": true,
+          "agreement": true
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": "demonstrates",
+          "prediction_availability": "known",
+          "jointly_known": true,
+          "agreement": true
+        }
+      }
+    },
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "baseline",
+      "case_id": "SIM-B",
+      "human_evidence_locatable": true,
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": null,
+          "human_availability": "unknown",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": null,
+          "human_availability": "abstained",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "baseline",
+      "case_id": "SIM-C",
+      "human_evidence_locatable": true,
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": null,
+          "human_availability": "unknown",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": null,
+          "human_availability": "abstained",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "qwen",
+      "case_id": "SIM-A",
+      "human_evidence_locatable": true,
+      "prediction_evidence_locatable": true,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "unknown",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": "demonstrates",
+          "prediction_availability": "known",
+          "jointly_known": true,
+          "agreement": true
+        }
+      }
+    },
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "qwen",
+      "case_id": "SIM-B",
+      "human_evidence_locatable": true,
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": null,
+          "human_availability": "unknown",
+          "prediction_value": null,
+          "prediction_availability": "failed",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": null,
+          "human_availability": "abstained",
+          "prediction_value": null,
+          "prediction_availability": "failed",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "qwen",
+      "case_id": "SIM-C",
+      "human_evidence_locatable": true,
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": null,
+          "human_availability": "unknown",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": null,
+          "human_availability": "abstained",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "baseline",
+      "field": "Answer Bloom",
+      "total": 3,
+      "human_known": 1,
+      "prediction_known": 1,
+      "human_coverage": 0.3333333333333333,
+      "prediction_coverage": 0.3333333333333333,
+      "jointly_known": 1,
+      "agreements": 1,
+      "agreement_when_jointly_known": 1.0,
+      "availability": {
+        "human": {
+          "known": 1,
+          "unknown": 2,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 1,
+          "unknown": 0,
+          "abstained": 1,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 1
+        }
+      }
+    },
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "baseline",
+      "field": "Alignment",
+      "total": 3,
+      "human_known": 1,
+      "prediction_known": 1,
+      "human_coverage": 0.3333333333333333,
+      "prediction_coverage": 0.3333333333333333,
+      "jointly_known": 1,
+      "agreements": 1,
+      "agreement_when_jointly_known": 1.0,
+      "availability": {
+        "human": {
+          "known": 1,
+          "unknown": 0,
+          "abstained": 2,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 1,
+          "unknown": 0,
+          "abstained": 1,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 1
+        }
+      }
+    },
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "qwen",
+      "field": "Answer Bloom",
+      "total": 3,
+      "human_known": 1,
+      "prediction_known": 0,
+      "human_coverage": 0.3333333333333333,
+      "prediction_coverage": 0.0,
+      "jointly_known": 0,
+      "agreements": 0,
+      "agreement_when_jointly_known": null,
+      "availability": {
+        "human": {
+          "known": 1,
+          "unknown": 2,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 0,
+          "unknown": 1,
+          "abstained": 0,
+          "failed": 1,
+          "invalid_input": 0,
+          "missing": 1
+        }
+      }
+    },
+    {
+      "reviewer_id": "SIMULATED-REVIEWER",
+      "method": "qwen",
+      "field": "Alignment",
+      "total": 3,
+      "human_known": 1,
+      "prediction_known": 1,
+      "human_coverage": 0.3333333333333333,
+      "prediction_coverage": 0.3333333333333333,
+      "jointly_known": 1,
+      "agreements": 1,
+      "agreement_when_jointly_known": 1.0,
+      "availability": {
+        "human": {
+          "known": 1,
+          "unknown": 0,
+          "abstained": 2,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 1,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 1,
+          "invalid_input": 0,
+          "missing": 1
+        }
+      }
+    }
+  ],
+  "policy": "All supplied cases in coverage denominator. Missing is distinct from failure, unknown and abstention. Joint agreement denominator excludes unavailable judgments; zero denominator -> null."
+}

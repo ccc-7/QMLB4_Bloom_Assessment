@@ -1,0 +1,100 @@
+{
+  "case_id": "N2",
+  "input": {
+    "Question": "An application stores completed orders in a table. Its only query is\n`SELECT * FROM orders WHERE customer_id = ? ORDER BY created_at DESC LIMIT 20`.\nThere are millions of rows and the query must avoid scanning all orders for a customer.\nChoose a B-tree index and justify its column order for this query. Assume the database supports\nmixed sort directions in composite indexes and can scan this index in query order.",
+    "Context": null,
+    "Reference Answer": "I would index `(customer_id, created_at DESC)` because both columns appear in the query\nand an index can make retrieval faster."
+  },
+  "human_expectation": {
+    "case_id": "N2",
+    "answer_bloom": "Understand",
+    "alignment": "partly_demonstrates",
+    "evidence": "because both columns appear in the query and an index can make retrieval faster.",
+    "reason": "The answer links the query columns to a general benefit of indexing. The same explanation would work with the columns reversed. It omits how the leading equality filter, time order, and early stop work together."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "evidence_locatable": false,
+    "development_check": {
+      "bloom_matches": false,
+      "alignment_matches": false,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    }
+  },
+  "qwen": {
+    "demonstrated_bloom": "Apply",
+    "evidence": "I would index `(customer_id, created_at DESC)` because both columns appear in the query\nand an index can make retrieval faster.",
+    "evidence_status": "ok",
+    "alignment_status": "partly_demonstrates",
+    "rationale": "The primary cognitive demand is justification: the task explicitly requires choosing *and justifying* the column order of a B-tree index for a specific query pattern (equality filter on customer_id, descending sort + limit on created_at). The reference answer correctly applies indexing principles by selecting the appropriate column order \u2014 `customer_id` first (for efficient equality lookup), then `created_at DESC` (to support the ORDER BY and avoid sorting) \u2014 which aligns with how B-trees serve range/equality + sort queries. However, the justification provided is incomplete: it states 'both columns appear in the query' and 'an index can make retrieval faster', but fails to explain *why this specific order* satisfies the query\u2019s access pattern \u2014 namely, that placing `customer_id` first enables index seek to the relevant subset, and including `created_at DESC` second allows the database to read the top 20 rows in sorted order directly from the index without sorting or scanning unrelated customers\u2019 orders. It omits the critical reasoning link between column order, index scan direction, and avoidance of full-table or full-customer scans \u2014 the core performance requirement stated in the question ('must avoid scanning all orders for a customer'). No missing context prevents judgment; the query and requirement are fully specified.\nFeedback: Explain how the chosen index column order enables the database to locate rows for a given customer *and then retrieve the most recent 20 in sorted order without additional sorting or scanning unrelated rows*.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "20d0570f-86b0-9eb0-9dfe-e1a6b7deaf97",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 572,
+            "completion_tokens": 371,
+            "total_tokens": 943
+          },
+          "reservation": 3848,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Apply",
+      "model_alignment": "partly_demonstrates"
+    },
+    "evidence_locatable": true,
+    "development_check": {
+      "bloom_matches": false,
+      "alignment_matches": true,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Apply\",\n  \"evidence\": \"I would index `(customer_id, created_at DESC)` because both columns appear in the query\\nand an index can make retrieval faster.\",\n  \"alignment\": \"partly_demonstrates\",\n  \"rationale\": \"The primary cognitive demand is justification: the task explicitly requires choosing *and justifying* the column order of a B-tree index for a specific query pattern (equality filter on customer_id, descending sort + limit on created_at). The reference answer correctly applies indexing principles by selecting the appropriate column order \u2014 `customer_id` first (for efficient equality lookup), then `created_at DESC` (to support the ORDER BY and avoid sorting) \u2014 which aligns with how B-trees serve range/equality + sort queries. However, the justification provided is incomplete: it states 'both columns appear in the query' and 'an index can make retrieval faster', but fails to explain *why this specific order* satisfies the query\u2019s access pattern \u2014 namely, that placing `customer_id` first enables index seek to the relevant subset, and including `created_at DESC` second allows the database to read the top 20 rows in sorted order directly from the index without sorting or scanning unrelated customers\u2019 orders. It omits the critical reasoning link between column order, index scan direction, and avoidance of full-table or full-customer scans \u2014 the core performance requirement stated in the question ('must avoid scanning all orders for a customer'). No missing context prevents judgment; the query and requirement are fully specified.\",\n  \"feedback\": \"Explain how the chosen index column order enables the database to locate rows for a given customer *and then retrieve the most recent 20 in sorted order without additional sorting or scanning unrelated rows*.\"\n}"
+  }
+}

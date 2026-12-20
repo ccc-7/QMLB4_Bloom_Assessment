@@ -1,0 +1,812 @@
+{
+  "kind": "offline independent-review comparison; not automatic gold",
+  "cases": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R08",
+    "R07",
+    "R09"
+  ],
+  "warnings": [
+    "qwen/R01: missing prediction",
+    "qwen/R02: missing prediction",
+    "qwen/R03: missing prediction",
+    "qwen/R04: missing prediction",
+    "qwen/R05: missing prediction",
+    "qwen/R06: missing prediction",
+    "qwen/R07: missing prediction",
+    "qwen/R08: missing prediction",
+    "qwen/R09: missing prediction"
+  ],
+  "rows": [
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R01",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "The syndrome is s = H r, calculated over GF(2)",
+          "locatable": true
+        },
+        {
+          "quote": "Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error.",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R02",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "The syndrome is s = H r, calculated over GF(2), so addition is XOR.",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Remember",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "partly_demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R03",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "grants authority over an object to its holder",
+          "locatable": true
+        },
+        {
+          "quote": "identify the object and specify the rights allowed",
+          "locatable": true
+        },
+        {
+          "quote": "Possession through an authorized transfer enables use of those rights",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R04",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder.",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "partly_demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R05",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "writes to that location are serialized consistently",
+          "locatable": true
+        },
+        {
+          "quote": "It does not by itself specify the ordering of all accesses to different locations",
+          "locatable": true
+        },
+        {
+          "quote": "Such cross-location ordering belongs to the memory-consistency model.",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R06",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "compatible views of writes to a single location",
+          "locatable": true
+        },
+        {
+          "quote": "writes to that location are serialized consistently",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "partly_demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R08",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "Scanning the entire adjacency matrix takes O(n^2) time",
+          "locatable": true
+        },
+        {
+          "quote": "Only a fixed number of scalar variables is used, so auxiliary space is O(1).",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": null,
+          "human_availability": "abstained",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R07",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices.",
+          "locatable": true
+        },
+        {
+          "quote": "Only a fixed number of scalar variables is used, so auxiliary space is O(1).",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Analyse",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "case_id": "R09",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "Choose the trie",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": false,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Remember",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "does_not_demonstrate",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "abstained",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R01",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "The syndrome is s = H r, calculated over GF(2)",
+          "locatable": true
+        },
+        {
+          "quote": "Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error.",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R02",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "The syndrome is s = H r, calculated over GF(2), so addition is XOR.",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Remember",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "partly_demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R03",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "grants authority over an object to its holder",
+          "locatable": true
+        },
+        {
+          "quote": "identify the object and specify the rights allowed",
+          "locatable": true
+        },
+        {
+          "quote": "Possession through an authorized transfer enables use of those rights",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R04",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder.",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "partly_demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R05",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "writes to that location are serialized consistently",
+          "locatable": true
+        },
+        {
+          "quote": "It does not by itself specify the ordering of all accesses to different locations",
+          "locatable": true
+        },
+        {
+          "quote": "Such cross-location ordering belongs to the memory-consistency model.",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R06",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "compatible views of writes to a single location",
+          "locatable": true
+        },
+        {
+          "quote": "writes to that location are serialized consistently",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "partly_demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R08",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "Scanning the entire adjacency matrix takes O(n^2) time",
+          "locatable": true
+        },
+        {
+          "quote": "Only a fixed number of scalar variables is used, so auxiliary space is O(1).",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Understand",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": null,
+          "human_availability": "abstained",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R07",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices.",
+          "locatable": true
+        },
+        {
+          "quote": "Only a fixed number of scalar variables is used, so auxiliary space is O(1).",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Analyse",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "demonstrates",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "case_id": "R09",
+      "human_evidence_locatable": true,
+      "human_evidence_segments": [
+        {
+          "quote": "Choose the trie",
+          "locatable": true
+        }
+      ],
+      "prediction_evidence_locatable": null,
+      "semantic_evidence_review": "pending human review",
+      "feedback_specificity_review": "pending human review",
+      "fields": {
+        "Answer Bloom": {
+          "human_value": "Remember",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        },
+        "Alignment": {
+          "human_value": "does_not_demonstrate",
+          "human_availability": "known",
+          "prediction_value": null,
+          "prediction_availability": "missing",
+          "jointly_known": false,
+          "agreement": null
+        }
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "field": "Answer Bloom",
+      "total": 9,
+      "human_known": 9,
+      "prediction_known": 0,
+      "human_coverage": 1.0,
+      "prediction_coverage": 0.0,
+      "jointly_known": 0,
+      "agreements": 0,
+      "agreement_when_jointly_known": null,
+      "availability": {
+        "human": {
+          "known": 9,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 0,
+          "unknown": 0,
+          "abstained": 9,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "field": "Alignment",
+      "total": 9,
+      "human_known": 8,
+      "prediction_known": 0,
+      "human_coverage": 0.8888888888888888,
+      "prediction_coverage": 0.0,
+      "jointly_known": 0,
+      "agreements": 0,
+      "agreement_when_jointly_known": null,
+      "availability": {
+        "human": {
+          "known": 8,
+          "unknown": 0,
+          "abstained": 1,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 0,
+          "unknown": 0,
+          "abstained": 9,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "field": "Answer Bloom",
+      "total": 9,
+      "human_known": 9,
+      "prediction_known": 0,
+      "human_coverage": 1.0,
+      "prediction_coverage": 0.0,
+      "jointly_known": 0,
+      "agreements": 0,
+      "agreement_when_jointly_known": null,
+      "availability": {
+        "human": {
+          "known": 9,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 0,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 9
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "field": "Alignment",
+      "total": 9,
+      "human_known": 8,
+      "prediction_known": 0,
+      "human_coverage": 0.8888888888888888,
+      "prediction_coverage": 0.0,
+      "jointly_known": 0,
+      "agreements": 0,
+      "agreement_when_jointly_known": null,
+      "availability": {
+        "human": {
+          "known": 8,
+          "unknown": 0,
+          "abstained": 1,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 0,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 9
+        }
+      }
+    }
+  ],
+  "policy": "All supplied cases in coverage denominator. Missing is distinct from failure, unknown and abstention. Joint agreement denominator excludes unavailable judgments; zero denominator -> null."
+}

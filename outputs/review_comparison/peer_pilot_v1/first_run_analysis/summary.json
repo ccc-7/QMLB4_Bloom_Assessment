@@ -1,0 +1,296 @@
+{
+  "kind": "single-reviewer developmental pilot; not blind gold",
+  "prompt_version": "qmlb4-answer-v2",
+  "source_directory": "outputs\\review_comparison\\peer_pilot_v1",
+  "original_file_sha256": {
+    "outputs\\review_comparison\\peer_pilot_v1\\cases_frozen.json": "793972ca783046f4221a1a205d3908745ad82a725adf99d1a3dda7231a5e3c35",
+    "outputs\\review_comparison\\peer_pilot_v1\\human_reviews.json": "78bf07a380423ee3dd507e9629379abb8c72e4903bb0831b902a0ab6aa6023f2",
+    "outputs\\review_comparison\\peer_pilot_v1\\manifest.json": "745c4b568a895a7b22b18836223df5b013ca9f36be3b9b6f9b2946c6480f5583",
+    "outputs\\review_comparison\\peer_pilot_v1\\per_case_review.md": "bee206373cc3b2ac382aaed120809a3f6ba30eab9aaf6ff8637ee280fd0c8e75",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_config_frozen.json": "81b5dae72536ba0fc8a3ac566b65d5fa68f2ab90697b3a880182b1234fa12095",
+    "outputs\\review_comparison\\peer_pilot_v1\\summary.md": "e44e75f91afa15d7caa135719a17515fb182f45a9d1dc56c9369a8c1d1b6c52e",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R01.json": "6b8fcf30f9b83dad4a46391100c749032823bc7e5b41bd61240f5d1844806807",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R02.json": "565e64a950807727c070035652e6f6599015fdc8853a0c1dc207d039bdfff919",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R03.json": "ba87facb055a62aab3e7938e93d78f4a5d113cde8186ceca6dd5b95840dc228f",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R04.json": "7a4585679244f898b54c1b5117a88783c6ad430b5582addf54a17ff43dcaac58",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R05.json": "0813688ccb8234ad86ed7a0533a6f79f9f03de5e349bc31c49fd6fcf48d4174d",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R06.json": "133bd29c48bc90e1023d0b7057685c35b66a85c05548788dc4584ccc163259b5",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R07.json": "9f421d50e66039392b6e1312015655f04abb105eec12f1e9d8476b8bbfe16fb7",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R08.json": "93d30ff6f44e802611ba47e6aca17784ee534abfc86a2cd6e5b3556281a19c52",
+    "outputs\\review_comparison\\peer_pilot_v1\\baseline_predictions\\R09.json": "6942a67c0b6bdfe472e686c13cdbf5ff384168975d901ffc30eac8a4dde44e5f",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\cases_original.json": "793972ca783046f4221a1a205d3908745ad82a725adf99d1a3dda7231a5e3c35",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\comparison.json": "3b18135405ec7453a441f03ab7096a3c617f244f6d3b3d1ae7b8a9e6b8db08a6",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\human_reviews_original.json": "78bf07a380423ee3dd507e9629379abb8c72e4903bb0831b902a0ab6aa6023f2",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R01.json": "6b8fcf30f9b83dad4a46391100c749032823bc7e5b41bd61240f5d1844806807",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R02.json": "565e64a950807727c070035652e6f6599015fdc8853a0c1dc207d039bdfff919",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R03.json": "ba87facb055a62aab3e7938e93d78f4a5d113cde8186ceca6dd5b95840dc228f",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R04.json": "7a4585679244f898b54c1b5117a88783c6ad430b5582addf54a17ff43dcaac58",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R05.json": "0813688ccb8234ad86ed7a0533a6f79f9f03de5e349bc31c49fd6fcf48d4174d",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R06.json": "133bd29c48bc90e1023d0b7057685c35b66a85c05548788dc4584ccc163259b5",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R07.json": "9f421d50e66039392b6e1312015655f04abb105eec12f1e9d8476b8bbfe16fb7",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R08.json": "93d30ff6f44e802611ba47e6aca17784ee534abfc86a2cd6e5b3556281a19c52",
+    "outputs\\review_comparison\\peer_pilot_v1\\comparison\\predictions_original\\R09.json": "6942a67c0b6bdfe472e686c13cdbf5ff384168975d901ffc30eac8a4dde44e5f",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\manifest.json": "a8d2778a35a6619def08108d8c41002465bbd9b39fce0096fe778a2b7d794030",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R01.json": "7ec89a4e2f939dec52f2ab51d23bc98da32f882f465acefd68095e704e35f27f",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R02.json": "e465fa4a2648dd01a66f7ea32d3fb2464478a00c04055cb9bbf089ea25d842c5",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R03.json": "f96212e9762014fd5bb49b239d100599f13e1f2d8d685a48dbe7f738f7b1253b",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R04.json": "3def1fd5ad4bf9242dcdf72badf162fdb3d884faa6fd4d2145ffb5ba7dc17856",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R05.json": "daae5fd3d1847d4f4d261635cff340ddfe379196316c6f3ecaf6e03386a7f830",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R06.json": "2e24b8d81e8f01682622d30311b9a213e1a8c70902a96a45762cb63a4d5b8646",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R07.json": "f8d3385da8b8bd931382f74ede83338232148ef1de552b51a1f966cccc0ed5cb",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R08.json": "c016515dbec6bdb4e967a02346b7d74e98f1d18e37c6fdd531c5eb33fc9c8a81",
+    "outputs\\review_comparison\\peer_pilot_v1\\qwen_first_run\\R09.json": "3b45a2832f5aaed48c15600d256785636949fdf351573d40b8abc765d15661c5"
+  },
+  "case_count": 9,
+  "request_audit": [
+    {
+      "case_id": "R01",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "73dde54b-010d-9da5-b181-4801caf67031",
+      "usage": {
+        "prompt_tokens": 564,
+        "completion_tokens": 254,
+        "total_tokens": 818
+      },
+      "qwen_evidence_locatable": true
+    },
+    {
+      "case_id": "R02",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "26f805a7-0617-9cd6-880b-8bc54ef577c9",
+      "usage": {
+        "prompt_tokens": 521,
+        "completion_tokens": 310,
+        "total_tokens": 831
+      },
+      "qwen_evidence_locatable": true
+    },
+    {
+      "case_id": "R03",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "bfc8b8af-c32c-9129-a244-c815be206bdb",
+      "usage": {
+        "prompt_tokens": 544,
+        "completion_tokens": 239,
+        "total_tokens": 783
+      },
+      "qwen_evidence_locatable": true
+    },
+    {
+      "case_id": "R04",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "cbd54eae-238d-9e1b-8369-3078659793b7",
+      "usage": {
+        "prompt_tokens": 502,
+        "completion_tokens": 276,
+        "total_tokens": 778
+      },
+      "qwen_evidence_locatable": true
+    },
+    {
+      "case_id": "R05",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "5bf0a43a-f1eb-93d9-881a-97ca2012e43b",
+      "usage": {
+        "prompt_tokens": 549,
+        "completion_tokens": 295,
+        "total_tokens": 844
+      },
+      "qwen_evidence_locatable": true
+    },
+    {
+      "case_id": "R06",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "15c9ebb4-08ba-9422-abed-e823601c7410",
+      "usage": {
+        "prompt_tokens": 522,
+        "completion_tokens": 307,
+        "total_tokens": 829
+      },
+      "qwen_evidence_locatable": true
+    },
+    {
+      "case_id": "R08",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "48c031b0-160a-94b1-9111-6d04ec6bd3ff",
+      "usage": {
+        "prompt_tokens": 522,
+        "completion_tokens": 243,
+        "total_tokens": 765
+      },
+      "qwen_evidence_locatable": true
+    },
+    {
+      "case_id": "R07",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "4b56c7b9-03ee-9955-9430-f3d12c2a6652",
+      "usage": {
+        "prompt_tokens": 780,
+        "completion_tokens": 294,
+        "total_tokens": 1074
+      },
+      "qwen_evidence_locatable": true
+    },
+    {
+      "case_id": "R09",
+      "input_equal": true,
+      "http_status": 200,
+      "attempts": 1,
+      "request_id": "61a5a9dd-70bf-93dd-925e-9c07edddf07e",
+      "usage": {
+        "prompt_tokens": 573,
+        "completion_tokens": 309,
+        "total_tokens": 882
+      },
+      "qwen_evidence_locatable": true
+    }
+  ],
+  "field_summaries": [
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "field": "Answer Bloom",
+      "total": 9,
+      "human_known": 9,
+      "prediction_known": 0,
+      "human_coverage": 1.0,
+      "prediction_coverage": 0.0,
+      "jointly_known": 0,
+      "agreements": 0,
+      "agreement_when_jointly_known": null,
+      "availability": {
+        "human": {
+          "known": 9,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 0,
+          "unknown": 0,
+          "abstained": 9,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "baseline",
+      "field": "Alignment",
+      "total": 9,
+      "human_known": 8,
+      "prediction_known": 0,
+      "human_coverage": 0.8888888888888888,
+      "prediction_coverage": 0.0,
+      "jointly_known": 0,
+      "agreements": 0,
+      "agreement_when_jointly_known": null,
+      "availability": {
+        "human": {
+          "known": 8,
+          "unknown": 0,
+          "abstained": 1,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 0,
+          "unknown": 0,
+          "abstained": 9,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "field": "Answer Bloom",
+      "total": 9,
+      "human_known": 9,
+      "prediction_known": 9,
+      "human_coverage": 1.0,
+      "prediction_coverage": 1.0,
+      "jointly_known": 9,
+      "agreements": 3,
+      "agreement_when_jointly_known": 0.3333333333333333,
+      "availability": {
+        "human": {
+          "known": 9,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 9,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "reviewer_id": "PEER-001",
+      "method": "qwen",
+      "field": "Alignment",
+      "total": 9,
+      "human_known": 8,
+      "prediction_known": 9,
+      "human_coverage": 0.8888888888888888,
+      "prediction_coverage": 1.0,
+      "jointly_known": 8,
+      "agreements": 5,
+      "agreement_when_jointly_known": 0.625,
+      "availability": {
+        "human": {
+          "known": 8,
+          "unknown": 0,
+          "abstained": 1,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        },
+        "prediction": {
+          "known": 9,
+          "unknown": 0,
+          "abstained": 0,
+          "failed": 0,
+          "invalid_input": 0,
+          "missing": 0
+        }
+      }
+    }
+  ],
+  "qwen_alignment_all_cases": {
+    "matches": 5,
+    "total": 9,
+    "rate": 0.5555555555555556
+  },
+  "evidence_note": "Locatability is mechanical only; semantic support and feedback constraints reviewed separately."
+}

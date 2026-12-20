@@ -1,0 +1,131 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID
+Q408-2012-DSA-001,DSA,"2012 408 question paper, Question 001; original_language=zh; English translation/normalization","The following algorithm computes the factorial of integer n (n≥0). What is its time complexity? int fact(int n){ if (n<=1) return 1; return n*fact(n-1); }
+A. O(log₂n)
+B. O(n)
+C. O(nlog₂n)
+D. O(n²)",,Apply,The following algorithm computes the factorial of integer n (n≥0). What is its time complexity? int fact(int n){ if (n<=1) return 1; return n*fact(n-1); },Find the recursion count of the given factorial implementation.,B. O(n),,,,,G408-2012-001
+Q408-2012-DSA-003,DSA,"2012 408 question paper, Question 003; original_language=zh; English translation/normalization","A binary tree has preorder traversal a,e,b,d,c and postorder traversal b,c,d,e,a. Which children does its root have?
+A. Only e
+B. e and b
+C. e and c
+D. Cannot determine",,Analyse,"A binary tree has preorder traversal a,e,b,d,c and postorder traversal b,c,d,e,a. Which children does its root have?",Infer the root's children from the two traversal sequences.,A. Only e,,,,,G408-2012-003
+Q408-2012-DSA-005,DSA,"2012 408 question paper, Question 005; original_language=zh; English translation/normalization","What is the time complexity of breadth-first traversal of a directed graph with n vertices and e edges stored in adjacency lists?
+A. O(n)
+B. O(e)
+C. O(n+e)
+D. O(ne)",,Remember,What is the time complexity of breadth-first traversal of a directed graph with n vertices and e edges stored in adjacency lists?,Recall breadth-first traversal complexity with adjacency lists.,C. O(n+e),,,,,G408-2012-005
+Q408-2012-DSA-006,DSA,"2012 408 question paper, Question 006; original_language=zh; English translation/normalization","A directed graph uses an adjacency matrix whose entries below the main diagonal are all zero. Which conclusion about its topological order is correct?
+A. Exists and is unique
+B. Exists and is not unique
+C. Exists and may not be unique
+D. Existence cannot be determined",,Understand,A directed graph uses an adjacency matrix whose entries below the main diagonal are all zero. Which conclusion about its topological order is correct?,Infer topological ordering existence from an upper-triangular adjacency matrix.,C. Exists and may not be unique,,,,,G408-2012-006
+Q408-2012-DSA-011,DSA,"2012 408 question paper, Question 011; original_language=zh; English translation/normalization","A sequence is sorted using binary insertion sort and direct insertion sort respectively. In which respect may they differ?
+A. Total number of passes
+B. Number of element moves
+C. Amount of auxiliary space
+D. Number of comparisons between elements",,Understand,A sequence is sorted using binary insertion sort and direct insertion sort respectively. In which respect may they differ?,Distinguish binary insertion sort from direct insertion sort.,D. Number of comparisons between elements,,,,,G408-2012-011
+Q408-2012-COA-012,COA,"2012 408 question paper, Question 012; original_language=zh; English translation/normalization","Benchmark A takes 100 seconds on a computer, of which 90 seconds are CPU time and the rest I/O time. If CPU speed increases by 50% while I/O speed is unchanged, how long does A take?
+A. 55s
+B. 60s
+C. 65s
+D. 70s",,Apply,"Benchmark A takes 100 seconds on a computer, of which 90 seconds are CPU time and the rest I/O time. If CPU speed increases by 50% while I/O speed is unchanged, how long does A take?",Recalculate execution time when only CPU speed improves.,D. 70s,,,,,G408-2012-012
+Q408-2012-COA-013,COA,"2012 408 question paper, Question 013; original_language=zh; English translation/normalization","Assume a compiler specifies int and short lengths of 32 and 16 bits respectively. Execute the C statements: unsigned short x=65530; unsigned int y=x; What is the machine representation of y?
+A. 0000 7FFAH
+B. 0000 FFFAH
+C. FFFF 7FFAH
+D. FFFF FFFAH",,Apply,Assume a compiler specifies int and short lengths of 32 and 16 bits respectively. Execute the C statements: unsigned short x=65530; unsigned int y=x; What is the machine representation of y?,Apply zero extension when converting unsigned short to unsigned int.,B. 0000 FFFAH,,,,,G408-2012-013
+Q408-2012-COA-016,COA,"2012 408 question paper, Question 016; original_language=zh; English translation/normalization","Which statement about flash memory is incorrect?
+A. Information can be read and written, with equal read and write speeds
+B. Storage cells consist of MOS transistors and it is semiconductor memory
+C. Information is retained without power, so it is nonvolatile memory
+D. It uses random access and can replace external computer storage",,Understand,Which statement about flash memory is incorrect?,"Distinguish flash-memory characteristics, including read/write speed.","A. Information can be read and written, with equal read and write speeds",,,,,G408-2012-016
+Q408-2012-COA-017,COA,"2012 408 question paper, Question 017; original_language=zh; English translation/normalization","A word-addressable computer has a four-line cache; each exchanged block is one word. Initially empty, the cache uses two-way set-associative mapping and LRU. Main-memory addresses accessed in order are 0,4,8,2,0,6,8,6,4,8. How many cache hits occur?
+A. 1
+B. 2
+C. 3
+D. 4",,Apply,"A word-addressable computer has a four-line cache; each exchanged block is one word. Initially empty, the cache uses two-way set-associative mapping and LRU. Main-memory addresses accessed in order are 0,4,8,2,0,6,8,6,4,8. How many cache hits occur?",Simulate two-way cache mapping and LRU replacement for the access sequence.,C. 3,,,,,G408-2012-017
+Q408-2012-COA-019,COA,"2012 408 question paper, Question 019; original_language=zh; English translation/normalization","A synchronous bus has a 100 MHz clock, width 32 bits and multiplexed address/data lines. Each address or data transfer takes one clock cycle. If the bus supports burst transfer, what minimum time is needed for a main-memory write transaction transferring 128 bits?
+A. 20ns
+B. 40ns
+C. 50ns
+D. 80ns",,Apply,"A synchronous bus has a 100 MHz clock, width 32 bits and multiplexed address/data lines. Each address or data transfer takes one clock cycle. If the bus supports burst transfer, what minimum time is needed for a main-memory write transaction transferring 128 bits?",Calculate burst bus cycles for an address and the required data words.,C. 50ns,,,,,G408-2012-019
+Q408-2012-COA-020,COA,"2012 408 question paper, Question 020; original_language=zh; English translation/normalization","Which description of USB bus characteristics is incorrect?
+A. Supports plug and play and hot swapping of peripherals
+B. Connects multiple peripherals by cascading
+C. A communication bus connecting different peripherals
+D. Transmits two data bits simultaneously with high transfer rate",,Remember,Which description of USB bus characteristics is incorrect?,Recognise USB bus characteristics.,D. Transmits two data bits simultaneously with high transfer rate,,,,,G408-2012-020
+Q408-2012-OS-023,OS,"2012 408 question paper, Question 023; original_language=zh; English translation/normalization","Which event cannot occur in user mode?
+A. System call
+B. External interrupt
+C. Process switching
+D. Page fault",,Understand,Which event cannot occur in user mode?,Distinguish user-mode events from privileged process switching.,C. Process switching,,,,,G408-2012-023
+Q408-2012-OS-024,OS,"2012 408 question paper, Question 024; original_language=zh; English translation/normalization","Interrupt handling and subroutine calls both save context on the stack. Which register's content must be saved in interrupt handling but need not be saved in a subroutine call?
+A. Program counter
+B. Program status word register
+C. General-purpose data register
+D. General-purpose address register",,Understand,Interrupt handling and subroutine calls both save context on the stack. Which register's content must be saved in interrupt handling but need not be saved in a subroutine call?,Contrast context saved by interrupts with that saved by subroutine calls.,B. Program status word register,,,,,G408-2012-024
+Q408-2012-OS-025,OS,"2012 408 question paper, Question 025; original_language=zh; English translation/normalization","Which statement about virtual memory is correct?
+A. Virtual memory can only use contiguous allocation
+B. Virtual memory can only use non-contiguous allocation
+C. Its capacity is limited only by external storage
+D. Its capacity is limited only by main memory",,Understand,Which statement about virtual memory is correct?,Distinguish virtual memory allocation requirements from capacity limitations.,B. Virtual memory can only use non-contiguous allocation,,,,,G408-2012-025
+Q408-2012-OS-026,OS,"2012 408 question paper, Question 026; original_language=zh; English translation/normalization","The OS I/O subsystem normally has four layers with defined interfaces to neighbouring layers. Which ordering is appropriate?
+A. User-level I/O software, device-independent software, device driver, interrupt handler
+B. User-level I/O software, device-independent software, interrupt handler, device driver
+C. User-level I/O software, device driver, device-independent software, interrupt handler
+D. User-level I/O software, interrupt handler, device-independent software, device driver",,Remember,The OS I/O subsystem normally has four layers with defined interfaces to neighbouring layers. Which ordering is appropriate?,Recall the layers of the I/O subsystem.,"A. User-level I/O software, device-independent software, device driver, interrupt handler",,,,,G408-2012-026
+Q408-2012-OS-028,OS,"2012 408 question paper, Question 028; original_language=zh; English translation/normalization","A user process reads disk-file data using the read system call. Which statements are correct? I. If the data is not in memory, the process enters a sleeping wait state. II. Requesting read switches the CPU from user to kernel mode. III. The read parameters should include the filename.
+A. I and II only
+B. I and III only
+C. II and III only
+D. I, II and III",,Understand,"A user process reads disk-file data using the read system call. Which statements are correct? I. If the data is not in memory, the process enters a sleeping wait state. II. Requesting read switches the CPU from user to kernel mode. III. The read parameters should include the filename.",Identify state and interface implications of the read system call.,A. I and II only,,,,,G408-2012-028
+Q408-2012-OS-029,OS,"2012 408 question paper, Question 029; original_language=zh; English translation/normalization","A multiprogrammed batch system has only jobs P1 and P2. P2 arrives 5 ms after P1. P1: compute 60 ms, I/O 80 ms, compute 20 ms. P2: compute 120 ms, I/O 40 ms, compute 40 ms. Ignoring scheduling and switching time, what is the minimum completion time for both jobs?
+A. 240ms
+B. 260ms
+C. 340ms
+D. 360ms",,Apply,"A multiprogrammed batch system has only jobs P1 and P2. P2 arrives 5 ms after P1. P1: compute 60 ms, I/O 80 ms, compute 20 ms. P2: compute 120 ms, I/O 40 ms, compute 40 ms. Ignoring scheduling and switching time, what is the minimum completion time for both jobs?",Schedule the two jobs with overlapping computation and I/O.,B. 260ms,,,,,G408-2012-029
+Q408-2012-OS-031,OS,"2012 408 question paper, Question 031; original_language=zh; English translation/normalization","Which statement about processes and threads is correct?
+A. Processes are the basic unit of resource allocation whether or not the system supports threads
+B. Threads are the basic unit of resource allocation and processes the basic unit of scheduling
+C. Switching both kernel-level and user-level threads requires kernel support
+D. Threads of the same process each have different address spaces",,Understand,Which statement about processes and threads is correct?,Distinguish process resource allocation from thread addressing and scheduling.,A. Processes are the basic unit of resource allocation whether or not the system supports threads,,,,,G408-2012-031
+Q408-2012-CN-033,CN,"2012 408 question paper, Question 033; original_language=zh; English translation/normalization","In the TCP/IP architecture, which protocol directly provides service to ICMP?
+A. PPP
+B. IP
+C. UDP
+D. TCP",,Remember,"In the TCP/IP architecture, which protocol directly provides service to ICMP?",Recall the protocol that directly serves ICMP.,B. IP,,,,,G408-2012-033
+Q408-2012-CN-034,CN,"2012 408 question paper, Question 034; original_language=zh; English translation/normalization","Which physical-layer interface characteristic describes the sequence of events used to complete each function?
+A. Mechanical
+B. Functional
+C. Procedural
+D. Electrical",,Remember,Which physical-layer interface characteristic describes the sequence of events used to complete each function?,Recall which physical interface characteristic defines event ordering.,C. Procedural,,,,,G408-2012-034
+Q408-2012-CN-035,CN,"2012 408 question paper, Question 035; original_language=zh; English translation/normalization","What service is provided by Ethernet's MAC protocol?
+A. Connectionless unreliable
+B. Connectionless reliable
+C. Connection-oriented unreliable
+D. Connection-oriented reliable",,Remember,What service is provided by Ethernet's MAC protocol?,Recall the Ethernet MAC service type.,A. Connectionless unreliable,,,,,G408-2012-035
+Q408-2012-CN-036,CN,"2012 408 question paper, Question 036; original_language=zh; English translation/normalization","Two hosts use Go-Back-N (GBN) at the data link layer, with data rate 16 kbps, one-way propagation delay 270 ms and data frame sizes 128–512 bytes. The receiver always acknowledges with a frame of the same length as the data frame. What minimum sequence-number bit width achieves maximum channel utilisation?
+A. 5
+B. 4
+C. 3
+D. 2",,Apply,"Two hosts use Go-Back-N (GBN) at the data link layer, with data rate 16 kbps, one-way propagation delay 270 ms and data frame sizes 128–512 bytes. The receiver always acknowledges with a frame of the same length as the data frame. What minimum sequence-number bit width achieves maximum channel utilisation?",Determine the minimum GBN sequence-number bits for maximal link utilisation.,B. 4,,,,,G408-2012-036
+Q408-2012-CN-037,CN,"2012 408 question paper, Question 037; original_language=zh; English translation/normalization","Which descriptions of IP router functions are correct? I. Run routing protocols and set routing tables. II. Appropriately discard IP packets when congestion is detected. III. Check received IP headers for errors, ensuring no IP packets are lost. IV. Forward received IP packets onto appropriate output links based on destination IP addresses.
+A. III and IV only
+B. I, II and III only
+C. I, II and IV only
+D. I, II, III and IV",,Understand,"Which descriptions of IP router functions are correct? I. Run routing protocols and set routing tables. II. Appropriately discard IP packets when congestion is detected. III. Check received IP headers for errors, ensuring no IP packets are lost. IV. Forward received IP packets onto appropriate output links based on destination IP addresses.",Distinguish router routing and forwarding functions from guaranteed delivery.,"C. I, II and IV only",,,,,G408-2012-037
+Q408-2012-CN-038,CN,"2012 408 question paper, Question 038; original_language=zh; English translation/normalization","What is the function of ARP?
+A. Look up MAC address from IP address
+B. Look up IP address from MAC address
+C. Look up IP address from domain name
+D. Look up domain name from IP address",,Remember,What is the function of ARP?,Recall the mapping performed by ARP.,A. Look up MAC address from IP address,,,,,G408-2012-038
+Q408-2012-CN-039,CN,"2012 408 question paper, Question 039; original_language=zh; English translation/normalization","A host has IP address 180.80.77.55 and subnet mask 255.255.252.0. If it sends a broadcast packet to its subnet, which destination address can be used?
+A. 180.80.76.0
+B. 180.80.76.255
+C. 180.80.77.255
+D. 180.80.79.255",,Apply,"A host has IP address 180.80.77.55 and subnet mask 255.255.252.0. If it sends a broadcast packet to its subnet, which destination address can be used?",Determine the subnet-directed broadcast address using the mask.,D. 180.80.79.255,,,,,G408-2012-039
+Q408-2012-CN-040,CN,"2012 408 question paper, Question 040; original_language=zh; English translation/normalization","The diagram shows email transmission and reception between user 1 and user 2: user 1→(1)→user 1's mail server→(2)→user 2's mail server→(3)→user 2. Which application-layer protocols can be used in stages 1, 2 and 3 respectively?
+A. SMTP, SMTP, SMTP
+B. POP3, SMTP, POP3
+C. POP3, SMTP, SMTP
+D. SMTP, SMTP, POP3",,Apply,"The diagram shows email transmission and reception between user 1 and user 2: user 1→(1)→user 1's mail server→(2)→user 2's mail server→(3)→user 2. Which application-layer protocols can be used in stages 1, 2 and 3 respectively?",Map email transmission stages to application-layer protocols.,"D. SMTP, SMTP, POP3",,,,,G408-2012-040

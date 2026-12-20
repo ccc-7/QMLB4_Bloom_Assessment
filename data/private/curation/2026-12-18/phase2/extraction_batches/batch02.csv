@@ -1,0 +1,146 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID
+Q408-2010-DSA-001,DSA,"2010 408 question paper, Question 001; original_language=zh; English translation/normalization","Elements a,b,c,d,e,f are pushed onto a stack in order. Push and pop operations may alternate, but three consecutive pops are forbidden. Which output sequence is impossible?
+A. dcebfa
+B. cbdaef
+C. bcaefd
+D. afedcb",,Apply,"Elements a,b,c,d,e,f are pushed onto a stack in order. Push and pop operations may alternate, but three consecutive pops are forbidden. Which output sequence is impossible?",Trace the stack constraint for the proposed output sequences.,D. afedcb,,,,,G408-2010-001
+Q408-2010-DSA-005,DSA,"2010 408 question paper, Question 005; original_language=zh; English translation/normalization","A tree T of degree 4 has 20 nodes of degree 4, 10 of degree 3, one of degree 2 and 10 of degree 1. How many leaves does T have?
+A. 41
+B. 82
+C. 113
+D. 122",,Apply,"A tree T of degree 4 has 20 nodes of degree 4, 10 of degree 3, one of degree 2 and 10 of degree 1. How many leaves does T have?",Apply the degree-count relation for a tree.,B. 82,,,,,G408-2010-005
+Q408-2010-DSA-006,DSA,"2010 408 question paper, Question 006; original_language=zh; English translation/normalization","A Huffman tree is constructed for n (n≥2) characters with distinct weights. Which statement about this Huffman tree is incorrect?
+A. The tree must be a complete binary tree
+B. There are no nodes of degree 1
+C. The two nodes with the smallest weights must be siblings
+D. The weight of any non-leaf node is not less than that of any node at the next level",,Understand,A Huffman tree is constructed for n (n≥2) characters with distinct weights. Which statement about this Huffman tree is incorrect?,Distinguish properties of Huffman trees from complete binary trees.,A. The tree must be a complete binary tree,,,,,G408-2010-006
+Q408-2010-DSA-007,DSA,"2010 408 question paper, Question 007; original_language=zh; English translation/normalization","An undirected graph G=(V,E) contains seven vertices. What is the minimum number of edges required to guarantee that G is connected in every case?
+A. 6
+B. 15
+C. 16
+D. 21",,Apply,"An undirected graph G=(V,E) contains seven vertices. What is the minimum number of edges required to guarantee that G is connected in every case?",Use the maximum edge count of a disconnected graph to find the required bound.,C. 16,,,,,G408-2010-007
+Q408-2010-DSA-009,DSA,"2010 408 question paper, Question 009; original_language=zh; English translation/normalization","An array-based list L has length 16 and its elements are ordered by key. If binary search is used to locate an element absent from L, what is the maximum number of key comparisons?
+A. 4
+B. 5
+C. 6
+D. 7",,Apply,"An array-based list L has length 16 and its elements are ordered by key. If binary search is used to locate an element absent from L, what is the maximum number of key comparisons?",Determine the worst-case comparison count for unsuccessful binary search.,B. 5,,,,,G408-2010-009
+Q408-2010-DSA-010,DSA,"2010 408 question paper, Question 010; original_language=zh; English translation/normalization","Quicksort is implemented recursively on an array-based list. Which statement about the number of recursive calls is correct?
+A. The number of recursive calls is independent of initial data order
+B. Processing the longer partition first after each partitioning reduces recursive calls
+C. Processing the shorter partition first after each partitioning reduces recursive calls
+D. The number of recursive calls is independent of the processing order of the partitions obtained",,Understand,Quicksort is implemented recursively on an array-based list. Which statement about the number of recursive calls is correct?,Distinguish recursion count from the order in which partitions are processed.,D. The number of recursive calls is independent of the processing order of the partitions obtained,,,,,G408-2010-010
+Q408-2010-DSA-011,DSA,"2010 408 question paper, Question 011; original_language=zh; English translation/normalization","When sorting (2,12,16,88,5,10), the first three passes produce: pass 1: 2,12,16,5,10,88; pass 2: 2,12,5,10,16,88; pass 3: 2,5,10,12,16,88. Which sorting method may have been used?
+A. Bubble sort
+B. Shell sort
+C. Merge sort
+D. Radix sort",,Analyse,"When sorting (2,12,16,88,5,10), the first three passes produce: pass 1: 2,12,16,5,10,88; pass 2: 2,12,5,10,16,88; pass 3: 2,5,10,12,16,88. Which sorting method may have been used?",Infer the sorting procedure from its first three passes.,A. Bubble sort,,,,,G408-2010-011
+Q408-2010-COA-012,COA,"2010 408 question paper, Question 012; original_language=zh; English translation/normalization","Which measures can shorten program execution time? I. Increase CPU clock frequency. II. Optimise datapath structure. III. Optimise the program during compilation.
+A. I and II only
+B. I and III only
+C. II and III only
+D. I, II and III",,Understand,Which measures can shorten program execution time? I. Increase CPU clock frequency. II. Optimise datapath structure. III. Optimise the program during compilation.,Identify hardware and compilation changes that reduce execution time.,"D. I, II and III",,,,,G408-2010-012
+Q408-2010-COA-013,COA,"2010 408 question paper, Question 013; original_language=zh; English translation/normalization","Four integers are represented by eight-bit two's complement values r1=FEH, r2=F2H, r3=90H, r4=F8H. If the result is stored in an eight-bit register, which operation overflows?
+A. r1×r2
+B. r2×r3
+C. r1×r4
+D. r2×r4",,Apply,"Four integers are represented by eight-bit two's complement values r1=FEH, r2=F2H, r3=90H, r4=F8H. If the result is stored in an eight-bit register, which operation overflows?",Interpret signed eight-bit values and compare products to the representable range.,B. r2×r3,,,,,G408-2010-013
+Q408-2010-COA-015,COA,"2010 408 question paper, Question 015; original_language=zh; English translation/normalization","Several 2K×4-bit chips form an 8K×8-bit memory. What is the lowest address of the chip containing address 0B1FH?
+A. 0000H
+B. 0600H
+C. 0700H
+D. 0800H",,Apply,Several 2K×4-bit chips form an 8K×8-bit memory. What is the lowest address of the chip containing address 0B1FH?,Find the start address of the chip's address block.,D. 0800H,,,,,G408-2010-015
+Q408-2010-COA-017,COA,"2010 408 question paper, Question 017; original_language=zh; English translation/normalization","Which combination of hits and misses cannot occur during one memory access?
+A. TLB miss, cache miss, page miss
+B. TLB miss, cache hit, page hit
+C. TLB hit, cache miss, page hit
+D. TLB hit, cache hit, page miss",,Understand,Which combination of hits and misses cannot occur during one memory access?,"Identify an incompatible combination of TLB, cache and page hits.","D. TLB hit, cache hit, page miss",,,,,G408-2010-017
+Q408-2010-COA-018,COA,"2010 408 question paper, Question 018; original_language=zh; English translation/normalization","Which register is visible to an assembly-language programmer?
+A. Memory address register (MAR)
+B. Program counter (PC)
+C. Memory data register (MDR)
+D. Instruction register (IR)",,Remember,Which register is visible to an assembly-language programmer?,Recall which CPU register is visible to assembly programmers.,B. Program counter (PC),,,,,G408-2010-018
+Q408-2010-COA-019,COA,"2010 408 question paper, Question 019; original_language=zh; English translation/normalization","Which of the following does not cause an instruction pipeline stall?
+A. Data bypassing (forwarding)
+B. Data dependency
+C. Conditional branch
+D. Resource conflict",,Understand,Which of the following does not cause an instruction pipeline stall?,Distinguish a pipeline hazard mitigation technique from hazard causes.,A. Data bypassing (forwarding),,,,,G408-2010-019
+Q408-2010-COA-020,COA,"2010 408 question paper, Question 020; original_language=zh; English translation/normalization","Which option consists entirely of abbreviations for bus standards?
+A. PCI, CRT, USB, EISA
+B. ISA, CPI, VESA, EISA
+C. ISA, SCSI, RAM, MIPS
+D. ISA, EISA, PCI, PCI-Express",,Remember,Which option consists entirely of abbreviations for bus standards?,Recognise the set of bus-standard abbreviations.,"D. ISA, EISA, PCI, PCI-Express",,,,,G408-2010-020
+Q408-2010-COA-022,COA,"2010 408 question paper, Question 022; original_language=zh; English translation/normalization","A computer's display memory uses DRAM chips. The required resolution is 1600×1200, colour depth 24 bits and frame frequency 85 Hz. If 50% of total video-memory bandwidth is used for screen refresh, what is the approximate minimum total bandwidth?
+A. 245 Mbps
+B. 979 Mbps
+C. 1958 Mbps
+D. 7834 Mbps",,Apply,"A computer's display memory uses DRAM chips. The required resolution is 1600×1200, colour depth 24 bits and frame frequency 85 Hz. If 50% of total video-memory bandwidth is used for screen refresh, what is the approximate minimum total bandwidth?",Compute display refresh bandwidth and adjust for the given utilisation fraction.,D. 7834 Mbps,,,,,G408-2010-022
+Q408-2010-OS-023,OS,"2010 408 question paper, Question 023; original_language=zh; English translation/normalization","Which interface does the operating system provide to applications?
+A. System calls
+B. Interrupts
+C. Library functions
+D. Primitives",,Remember,Which interface does the operating system provide to applications?,Recall the interface through which an application requests operating system services.,A. System calls,,,,,G408-2010-023
+Q408-2010-OS-024,OS,"2010 408 question paper, Question 024; original_language=zh; English translation/normalization","Which operations cause a new process to be created? I. Successful user login. II. Device allocation. III. Starting program execution.
+A. I and II only
+B. II and III only
+C. I and III only
+D. I, II and III",,Understand,Which operations cause a new process to be created? I. Successful user login. II. Device allocation. III. Starting program execution.,Distinguish operations that create processes from ordinary resource allocation.,C. I and III only,,,,,G408-2010-024
+Q408-2010-OS-025,OS,"2010 408 question paper, Question 025; original_language=zh; English translation/normalization","A semaphore associated with a resource has initial value 3 and current value 1. Let M be the number of available resource units and N the number of processes waiting for the resource. What are M and N respectively?
+A. 0,1
+B. 1,0
+C. 1,2
+D. 2,0",,Apply,A semaphore associated with a resource has initial value 3 and current value 1. Let M be the number of available resource units and N the number of processes waiting for the resource. What are M and N respectively?,Interpret the current semaphore value as resource availability and waiting count.,"B. 1,0",,,,,G408-2010-025
+Q408-2010-OS-026,OS,"2010 408 question paper, Question 026; original_language=zh; English translation/normalization","Which is an appropriate time to reduce a process's priority?
+A. The process has exhausted its time slice
+B. The process has just completed I/O and entered the ready queue
+C. The process has been in the ready queue for a long time
+D. The process changes from ready to running",,Understand,Which is an appropriate time to reduce a process's priority?,Identify the scheduling event that warrants reducing process priority.,A. The process has exhausted its time slice,,,,,G408-2010-026
+Q408-2010-OS-028,OS,"2010 408 question paper, Question 028; original_language=zh; English translation/normalization","A computer uses dynamic partitions with 55 MB main memory initially free and best-fit allocation. Operations occur in order: allocate 15 MB, allocate 30 MB, release 15 MB, allocate 8 MB, allocate 6 MB. What is the size of the largest free partition?
+A. 7MB
+B. 9MB
+C. 10MB
+D. 15MB",,Apply,"A computer uses dynamic partitions with 55 MB main memory initially free and best-fit allocation. Operations occur in order: allocate 15 MB, allocate 30 MB, release 15 MB, allocate 8 MB, allocate 6 MB. What is the size of the largest free partition?",Simulate the best-fit allocation and release sequence.,B. 9MB,,,,,G408-2010-028
+Q408-2010-OS-030,OS,"2010 408 question paper, Question 030; original_language=zh; English translation/normalization","A file inode contains seven address entries: four direct, two single-indirect and one double-indirect. Each entry is 4 B. Disk index blocks and data blocks are both 256 B. What is the maximum representable length of a single file?
+A. 33KB
+B. 519KB
+C. 1057KB
+D. 16513KB",,Apply,"A file inode contains seven address entries: four direct, two single-indirect and one double-indirect. Each entry is 4 B. Disk index blocks and data blocks are both 256 B. What is the maximum representable length of a single file?","Compute the file capacity supported by direct, single-indirect and double-indirect pointers.",C. 1057KB,,,,,G408-2010-030
+Q408-2010-OS-031,OS,"2010 408 question paper, Question 031; original_language=zh; English translation/normalization","What is the main purpose of setting the current working directory?
+A. Save external storage space
+B. Save main memory space
+C. Speed up file retrieval
+D. Speed up file reading/writing",,Understand,What is the main purpose of setting the current working directory?,Identify the purpose of a current working directory.,C. Speed up file retrieval,,,,,G408-2010-031
+Q408-2010-OS-032,OS,"2010 408 question paper, Question 032; original_language=zh; English translation/normalization","When a local user logs in via the keyboard, which program first obtains the keyboard input?
+A. Command interpreter
+B. Interrupt handler
+C. System call service routine
+D. User login program",,Remember,"When a local user logs in via the keyboard, which program first obtains the keyboard input?",Recall which program first receives keyboard input during local login.,B. Interrupt handler,,,,,G408-2010-032
+Q408-2010-CN-033,CN,"2010 408 question paper, Question 033; original_language=zh; English translation/normalization","Which item is not described by a network architecture?
+A. Network layers
+B. Protocols used at each layer
+C. Internal implementation details of protocols
+D. Functions each layer must perform",,Understand,Which item is not described by a network architecture?,Distinguish the architecture specification from protocol implementation details.,C. Internal implementation details of protocols,,,,,G408-2010-033
+Q408-2010-CN-035,CN,"2010 408 question paper, Question 035; original_language=zh; English translation/normalization","An autonomous system uses RIP. Router R1 receives a distance vector from neighbour R2 containing <net1,16>. Which conclusion follows?
+A. R2 can reach net1 via R1 with 17 hops
+B. R2 can reach net1 with 16 hops
+C. R1 can reach net1 via R2 with 17 hops
+D. R1 cannot reach net1 via R2",,Apply,"An autonomous system uses RIP. Router R1 receives a distance vector from neighbour R2 containing <net1,16>. Which conclusion follows?",Interpret the RIP unreachable metric in a received distance vector.,D. R1 cannot reach net1 via R2,,,,,G408-2010-035
+Q408-2010-CN-037,CN,"2010 408 question paper, Question 037; original_language=zh; English translation/normalization","A network has IP address space 192.168.5.0/24 and fixed-length subnetting with mask 255.255.255.248. What are the maximum number of subnets and the maximum assignable addresses per subnet, respectively?
+A. 32,8
+B. 32,6
+C. 8,32
+D. 8,30",,Apply,"A network has IP address space 192.168.5.0/24 and fixed-length subnetting with mask 255.255.255.248. What are the maximum number of subnets and the maximum assignable addresses per subnet, respectively?",Compute fixed-length subnet count and usable addresses per subnet.,"B. 32,6",,,,,G408-2010-037
+Q408-2010-CN-038,CN,"2010 408 question paper, Question 038; original_language=zh; English translation/normalization","Which network devices can suppress broadcast storms? I. Repeater. II. Hub. III. Bridge. IV. Router.
+A. I and II only
+B. III only
+C. III and IV only
+D. IV only",,Understand,Which network devices can suppress broadcast storms? I. Repeater. II. Hub. III. Bridge. IV. Router.,Distinguish devices that separate broadcast domains.,D. IV only,,,,,G408-2010-038
+Q408-2010-CN-039,CN,"2010 408 question paper, Question 039; original_language=zh; English translation/normalization","A TCP connection exists between A and B with maximum segment size 1000 B. A's current congestion window is 4000 B. After A sends two full-size segments consecutively, it successfully receives B's acknowledgement of the first segment, advertising a receive window of 2000 B. What maximum number of further bytes can A send to B at this point?
+A. 1000
+B. 2000
+C. 3000
+D. 4000",,Apply,"A TCP connection exists between A and B with maximum segment size 1000 B. A's current congestion window is 4000 B. After A sends two full-size segments consecutively, it successfully receives B's acknowledgement of the first segment, advertising a receive window of 2000 B. What maximum number of further bytes can A send to B at this point?",Determine remaining TCP send capacity from receiver window and outstanding data.,A. 1000,,,,,G408-2010-039
+Q408-2010-CN-040,CN,"2010 408 question paper, Question 040; original_language=zh; English translation/normalization","If the local DNS server has no cached entry, and recursive resolution is used to resolve the domain name of a host on another network, how many domain-name request messages are sent by the user host and local DNS server respectively?
+A. One, one
+B. One, multiple
+C. Multiple, one
+D. Multiple, multiple",,Understand,"If the local DNS server has no cached entry, and recursive resolution is used to resolve the domain name of a host on another network, how many domain-name request messages are sent by the user host and local DNS server respectively?",Distinguish the messages transmitted by the host and local DNS server under recursive resolution.,"A. One, one",,,,,G408-2010-040

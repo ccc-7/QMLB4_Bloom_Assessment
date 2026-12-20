@@ -1,0 +1,121 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID
+Q408-2016-DSA-001,DSA,"2016 408 question paper, Question 001; original_language=zh; English translation/normalization","A singly linked list has head element c and the following memory table (address, element, link address): 1000H,a,1010H; 1004H,b,100CH; 1008H,c,1000H; 100CH,d,NULL; 1010H,e,1004H; 1014H empty. Store f at 1014H and insert it logically between a and e. What are the link addresses of a,e,f respectively?
+A. 1010H,1014H,1004H
+B. 1010H,1004H,1014H
+C. 1014H,1010H,1004H
+D. 1014H,1004H,1010H",,Apply,"A singly linked list has head element c and the following memory table (address, element, link address): 1000H,a,1010H; 1004H,b,100CH; 1008H,c,1000H; 100CH,d,NULL; 1010H,e,1004H; 1014H empty. Store f at 1014H and insert it logically between a and e. What are the link addresses of a,e,f respectively?",Update linked-list pointers for an insertion at the given address.,"D. 1014H,1004H,1010H",,,,,G408-2016-001
+Q408-2016-DSA-002,DSA,"2016 408 question paper, Question 002; original_language=zh; English translation/normalization","A circular doubly linked list L has a header node and node fields prev,data,next. prev and next point to the immediate predecessor and successor respectively. Which statement sequence correctly deletes the node pointed to by p?
+A. p->next->prev=p->prev; p->prev->next=p->prev; free(p);
+B. p->next->prev=p->next; p->prev->next=p->next; free(p);
+C. p->next->prev=p->next; p->prev->next=p->prev; free(p);
+D. p->next->prev=p->prev; p->prev->next=p->next; free(p);",,Apply,"A circular doubly linked list L has a header node and node fields prev,data,next. prev and next point to the immediate predecessor and successor respectively. Which statement sequence correctly deletes the node pointed to by p?",Identify the correct pointer updates for deleting a doubly linked node.,D. p->next->prev=p->prev; p->prev->next=p->next; free(p);,,,,,G408-2016-002
+Q408-2016-DSA-005,DSA,"2016 408 question paper, Question 005; original_language=zh; English translation/normalization","If forest F has 15 edges and 25 nodes, how many trees does it contain?
+A. 8
+B. 9
+C. 10
+D. 11",,Apply,"If forest F has 15 edges and 25 nodes, how many trees does it contain?",Compute tree count using vertices minus edges.,C. 10,,,,,G408-2016-005
+Q408-2016-DSA-007,DSA,"2016 408 question paper, Question 007; original_language=zh; English translation/normalization","If a directed graph with n vertices and e arcs is stored using adjacency lists, what is the time complexity of topological sorting?
+A. O(n)
+B. O(n+e)
+C. O(n²)
+D. O(ne)",,Understand,"If a directed graph with n vertices and e arcs is stored using adjacency lists, what is the time complexity of topological sorting?",Relate adjacency-list storage to complexity of topological sorting.,B. O(n+e),,,,,G408-2016-007
+Q408-2016-COA-012,COA,"2016 408 question paper, Question 012; original_language=zh; English translation/normalization","Which program converts a high-level language source program into a machine-level object code file?
+A. Assembler
+B. Linker
+C. Compiler
+D. Interpreter",,Remember,Which program converts a high-level language source program into a machine-level object code file?,Recall the program that translates high-level source into object code.,C. Compiler,,,,,G408-2016-012
+Q408-2016-COA-014,COA,"2016 408 question paper, Question 014; original_language=zh; English translation/normalization","A computer has a 32-bit word, byte addressing and little-endian storage. A double variable has machine representation 1122 3344 5566 7788H and is stored in consecutive locations starting at 0000 8040H. What is stored at 0000 8046H?
+A. 22H
+B. 33H
+C. 77H
+D. 66H",,Apply,"A computer has a 32-bit word, byte addressing and little-endian storage. A double variable has machine representation 1122 3344 5566 7788H and is stored in consecutive locations starting at 0000 8040H. What is stored at 0000 8046H?",Map the bytes of a hexadecimal value to little-endian addresses.,A. 22H,,,,,G408-2016-014
+Q408-2016-COA-015,COA,"2016 408 question paper, Question 015; original_language=zh; English translation/normalization","Consider the C code: for(k=0; k<1000; k++) a[k]=a[k]+32; Array a and variable k are of type int, each int occupies 4 B, and the data cache is direct-mapped with 1 KB data capacity and 16 B blocks. The cache is initially empty. What is the approximate cache miss rate for accesses to a during execution?
+A. 1.25%
+B. 2.5%
+C. 12.5%
+D. 25%",,Apply,"Consider the C code: for(k=0; k<1000; k++) a[k]=a[k]+32; Array a and variable k are of type int, each int occupies 4 B, and the data cache is direct-mapped with 1 KB data capacity and 16 B blocks. The cache is initially empty. What is the approximate cache miss rate for accesses to a during execution?",Calculate cache misses over reads and writes to sequential array elements.,C. 12.5%,,,,,G408-2016-015
+Q408-2016-COA-016,COA,"2016 408 question paper, Question 016; original_language=zh; English translation/normalization","A 64 KB byte-addressed memory has a ROM region from 4000H to 5FFFH and RAM elsewhere. If 8K×4-bit SRAM chips are used, how many such chips are needed?
+A. 7
+B. 8
+C. 14
+D. 16",,Apply,"A 64 KB byte-addressed memory has a ROM region from 4000H to 5FFFH and RAM elsewhere. If 8K×4-bit SRAM chips are used, how many such chips are needed?",Calculate the number of SRAM chips needed for the RAM region.,C. 14,,,,,G408-2016-016
+Q408-2016-COA-019,COA,"2016 408 question paper, Question 019; original_language=zh; English translation/normalization","In a five-stage basic pipeline without forwarding (instruction fetch, decode/register read, execution, memory access, register write-back), which pair of instructions has a data hazard? I1: add R1,R2,R3; (R2)+(R3)→R1; I2: add R5,R2,R4; (R2)+(R4)→R5; I3: add R4,R5,R3; (R5)+(R3)→R4; I4: add R5,R2,R6; (R2)+(R6)→R5.
+A. I1 and I2
+B. I2 and I3
+C. I2 and I4
+D. I3 and I4",,Analyse,"In a five-stage basic pipeline without forwarding (instruction fetch, decode/register read, execution, memory access, register write-back), which pair of instructions has a data hazard? I1: add R1,R2,R3; (R2)+(R3)→R1; I2: add R5,R2,R4; (R2)+(R4)→R5; I3: add R4,R5,R3; (R5)+(R3)→R4; I4: add R5,R2,R6; (R2)+(R6)→R5.",Identify the read-after-write dependency in the instruction sequence.,B. I2 and I3,,,,,G408-2016-019
+Q408-2016-COA-022,COA,"2016 408 question paper, Question 022; original_language=zh; English translation/normalization","An exception is a special event inside the processor during instruction execution, whereas an interrupt is a request event from outside the processor. Which statement about interrupts or exceptions is incorrect?
+A. A page fault during memory access is an interrupt
+B. Integer division by zero is an exception
+C. Completion of DMA transfer is an interrupt
+D. A memory protection fault is an exception",,Understand,"An exception is a special event inside the processor during instruction execution, whereas an interrupt is a request event from outside the processor. Which statement about interrupts or exceptions is incorrect?",Distinguish internal exceptions from external interrupts.,A. A page fault during memory access is an interrupt,,,,,G408-2016-022
+Q408-2016-OS-023,OS,"2016 408 question paper, Question 023; original_language=zh; English translation/normalization","Which statements about batch-processing systems are correct? I. Batch processing allows multiple users to interact directly with the computer. II. Batch systems include single-program and multiprogram batch systems. III. Interrupt technology enables I/O devices in multiprogram batch systems to operate concurrently with the CPU.
+A. II and III only
+B. II only
+C. I and II only
+D. I and III only",,Understand,Which statements about batch-processing systems are correct? I. Batch processing allows multiple users to interact directly with the computer. II. Batch systems include single-program and multiprogram batch systems. III. Interrupt technology enables I/O devices in multiprogram batch systems to operate concurrently with the CPU.,Distinguish batch-processing system capabilities.,A. II and III only,,,,,G408-2016-023
+Q408-2016-OS-024,OS,"2016 408 question paper, Question 024; original_language=zh; English translation/normalization","A single-CPU system has one input device and one output device. Three concurrent jobs each require 2 ms input, 3 ms computation and 4 ms output in that order. What is the minimum time to complete all three jobs?
+A. 15ms
+B. 17ms
+C. 22ms
+D. 27ms",,Apply,"A single-CPU system has one input device and one output device. Three concurrent jobs each require 2 ms input, 3 ms computation and 4 ms output in that order. What is the minimum time to complete all three jobs?","Schedule overlapping input, computation and output.",B. 17ms,,,,,G408-2016-024
+Q408-2016-OS-025,OS,"2016 408 question paper, Question 025; original_language=zh; English translation/normalization","Three different critical resources R1,R2,R3 are shared by four processes p1,p2,p3,p4. Resource demands are: p1 requests R1 and R2; p2 requests R2 and R3; p3 requests R1 and R3; p4 requests R2. If deadlock occurs, what is the minimum number of deadlocked processes?
+A. 1
+B. 2
+C. 3
+D. 4",,Analyse,"Three different critical resources R1,R2,R3 are shared by four processes p1,p2,p3,p4. Resource demands are: p1 requests R1 and R2; p2 requests R2 and R3; p3 requests R1 and R3; p4 requests R2. If deadlock occurs, what is the minimum number of deadlocked processes?",Analyze resource request cycles to determine minimum deadlocked processes.,C. 3,,,,,G408-2016-025
+Q408-2016-OS-026,OS,"2016 408 question paper, Question 026; original_language=zh; English translation/normalization","A system uses the enhanced CLOCK replacement algorithm. Page table field A is the reference bit and M the modified bit. A=0 means not referenced recently, A=1 referenced recently, M=0 not modified, M=1 modified. Pages are classified by (A,M) into (0,0),(1,0),(0,1),(1,1). In what order does the algorithm evict these classes?
+A. (0,0),(0,1),(1,0),(1,1)
+B. (0,0),(1,0),(0,1),(1,1)
+C. (0,0),(0,1),(1,1),(1,0)
+D. (0,0),(1,1),(0,1),(1,0)",,Understand,"A system uses the enhanced CLOCK replacement algorithm. Page table field A is the reference bit and M the modified bit. A=0 means not referenced recently, A=1 referenced recently, M=0 not modified, M=1 modified. Pages are classified by (A,M) into (0,0),(1,0),(0,1),(1,1). In what order does the algorithm evict these classes?",Distinguish victim preferences in the enhanced CLOCK algorithm.,"A. (0,0),(0,1),(1,0),(1,1)",,,,,G408-2016-026
+Q408-2016-OS-028,OS,"2016 408 question paper, Question 028; original_language=zh; English translation/normalization","A process has the following segment table (segment number, length, starting memory address, permission, status): 0,100,6000,read-only,in memory; 1,200,…,read/write,not in memory; 2,300,4000,read/write,in memory. When accessing logical segment 2 with offset 400, what is the address translation result?
+A. Segment-not-present exception
+B. Memory address 4400
+C. Permission violation exception
+D. Bounds violation exception",,Apply,"A process has the following segment table (segment number, length, starting memory address, permission, status): 0,100,6000,read-only,in memory; 1,200,…,read/write,not in memory; 2,300,4000,read/write,in memory. When accessing logical segment 2 with offset 400, what is the address translation result?",Apply segmentation bounds checking to a given logical address.,D. Bounds violation exception,,,,,G408-2016-028
+Q408-2016-OS-031,OS,"2016 408 question paper, Question 031; original_language=zh; English translation/normalization","Which statement about SPOOLing technology is incorrect?
+A. Requires secondary storage
+B. Requires multiprogramming support
+C. Allows multiple jobs to share an exclusive device
+D. User jobs control data transfer between devices and input/output spools",,Understand,Which statement about SPOOLing technology is incorrect?,Distinguish the role of spooling from direct user control.,D. User jobs control data transfer between devices and input/output spools,,,,,G408-2016-031
+Q408-2016-CN-033,CN,"2016 408 question paper, Question 033; original_language=zh; English translation/normalization","In the OSI reference model, what are the highest functional layers implemented by R1, Switch and Hub respectively?
+A. 2,2,1
+B. 2,2,2
+C. 3,2,1
+D. 3,2,2","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Remember,"In the OSI reference model, what are the highest functional layers implemented by R1, Switch and Hub respectively?","Recall the highest layers implemented by routers, switches and hubs.","C. 3,2,1",,,,,G408-2016-CN-033-041
+Q408-2016-CN-034,CN,"2016 408 question paper, Question 034; original_language=zh; English translation/normalization","The link between R2 and R3 has a bandwidth of 8 kHz and a signal-to-noise ratio of 30 dB. Its actual data rate is approximately 50% of its theoretical maximum. What is the approximate actual rate?
+A. 8kbps
+B. 20kbps
+C. 40kbps
+D. 80kbps","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Apply,The link between R2 and R3 has a bandwidth of 8 kHz and a signal-to-noise ratio of 30 dB. Its actual data rate is approximately 50% of its theoretical maximum. What is the approximate actual rate?,Calculate the actual rate using Shannon capacity.,C. 40kbps,,,,,G408-2016-CN-033-041
+Q408-2016-CN-035,CN,"2016 408 question paper, Question 035; original_language=zh; English translation/normalization","If H2 sends one data frame to H4 and H4 immediately sends an acknowledgment frame to H2, which hosts other than H4 can receive that acknowledgment at the physical layer?
+A. H2 only
+B. H3 only
+C. H1 and H2 only
+D. H2 and H3 only","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Apply,"If H2 sends one data frame to H4 and H4 immediately sends an acknowledgment frame to H2, which hosts other than H4 can receive that acknowledgment at the physical layer?",Trace frame forwarding and hub replication.,D. H2 and H3 only,,,,,G408-2016-CN-033-041
+Q408-2016-CN-036,CN,"2016 408 question paper, Question 036; original_language=zh; English translation/normalization","The hub introduces a 1.535 μs delay while regenerating the bit stream. Signal propagation speed is 200 m/μs. Ignoring the Ethernet frame preamble, what is the theoretical maximum distance between H3 and H4?
+A. 200m
+B. 205m
+C. 359m
+D. 512m","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Apply,"The hub introduces a 1.535 μs delay while regenerating the bit stream. Signal propagation speed is 200 m/μs. Ignoring the Ethernet frame preamble, what is the theoretical maximum distance between H3 and H4?",Compute the maximum distance under Ethernet collision timing.,B. 205m,,,,,G408-2016-CN-033-041
+Q408-2016-CN-037,CN,"2016 408 question paper, Question 037; original_language=zh; English translation/normalization","Assume R1,R2,R3 exchange routing information using RIP and have converged. If R3 detects that network 201.1.2.0/25 is unreachable and advertises a new distance vector to R2, what is R2's distance to that network after updating?
+A. 2
+B. 3
+C. 16
+D. 17","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Apply,"Assume R1,R2,R3 exchange routing information using RIP and have converged. If R3 detects that network 201.1.2.0/25 is unreachable and advertises a new distance vector to R2, what is R2's distance to that network after updating?",Trace distance-vector route updates after loss of reachability.,B. 3,,,,,G408-2016-CN-033-041
+Q408-2016-CN-038,CN,"2016 408 question paper, Question 038; original_language=zh; English translation/normalization","Assume point-to-point links between R1,R2,R3 use 201.1.3.x/30 addresses. When H3 accesses web server S, what are the source and destination IP addresses of the outgoing IP packet forwarded by R2 that encapsulates the HTTP request?
+A. 192.168.3.251,130.18.10.1
+B. 192.168.3.251,201.1.3.9
+C. 201.1.3.8,130.18.10.1
+D. 201.1.3.10,130.18.10.1","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Apply,"Assume point-to-point links between R1,R2,R3 use 201.1.3.x/30 addresses. When H3 accesses web server S, what are the source and destination IP addresses of the outgoing IP packet forwarded by R2 that encapsulates the HTTP request?",Determine translated source and destination addresses through NAT.,"D. 201.1.3.10,130.18.10.1",,,,,G408-2016-CN-033-041
+Q408-2016-CN-039,CN,"2016 408 question paper, Question 039; original_language=zh; English translation/normalization","If H1 and H2 have default gateway 192.168.3.1 and subnet mask 255.255.255.128, while H3 and H4 both have default gateway 192.168.3.254 and subnet mask 255.255.255.128, which of the following may occur?
+A. H1 cannot communicate normally with H2 via IP
+B. Neither H2 nor H4 can access the Internet
+C. H1 cannot communicate normally with H3 via IP
+D. H3 cannot communicate normally with H4 via IP","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Apply,"If H1 and H2 have default gateway 192.168.3.1 and subnet mask 255.255.255.128, while H3 and H4 both have default gateway 192.168.3.254 and subnet mask 255.255.255.128, which of the following may occur?",Determine reachability under the given subnet masks and gateway addresses.,C. H1 cannot communicate normally with H3 via IP,,,,,G408-2016-CN-033-041
+Q408-2016-CN-040,CN,"2016 408 question paper, Question 040; original_language=zh; English translation/normalization","Assume all domain name servers use iterative queries for resolution. When H4 accesses the website with canonical domain name www.abc.xyz.com, what are the minimum and maximum numbers of DNS queries that DNS server 201.1.1.1 may issue while resolving it?
+A. 0,3
+B. 1,3
+C. 0,4
+D. 1,4","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",Apply,"Assume all domain name servers use iterative queries for resolution. When H4 accesses the website with canonical domain name www.abc.xyz.com, what are the minimum and maximum numbers of DNS queries that DNS server 201.1.1.1 may issue while resolving it?",Determine minimum and maximum iterative DNS queries given caching.,"C. 0,4",,,,,G408-2016-CN-033-041

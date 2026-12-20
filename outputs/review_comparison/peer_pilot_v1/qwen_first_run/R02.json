@@ -1,0 +1,53 @@
+{
+  "case_id": "R02",
+  "input": {
+    "Question": "In a binary linear error-correcting code with parity-check matrix H, state the definition of the syndrome of a received column vector r. What syndrome is obtained for an error-free codeword?",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "The syndrome is s = H r, calculated over GF(2), so addition is XOR."
+  },
+  "qwen": {
+    "demonstrated_bloom": "Remember",
+    "evidence": "The syndrome is s = H r, calculated over GF(2), so addition is XOR.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is to recall the formal definition of syndrome in the context of binary linear codes \u2014 a verbatim conceptual fact. The Reference Answer provides the precise mathematical expression (s = H r) and specifies the underlying field (GF(2)) and operation (XOR), satisfying the 'state the definition' directive. It also implicitly answers the second part ('error-free codeword') by noting the computation \u2014 though it omits the explicit result (s = 0), the definition given is sufficient to derive it, and the question asks for 'what syndrome is obtained', not necessarily its value; however, the supplied answer does not state that s = 0 for error-free codewords. Yet the task's first clause \u2014 'state the definition' \u2014 is fully met, and that is the primary demand. The omission of s = 0 is a minor incompleteness in addressing the second clause, but the core task is definition-recall, which is fully demonstrated. Thus alignment is 'demonstrates' for the primary demand.\nFeedback: Explicitly state that the syndrome of an error-free codeword is the zero vector, since r is then a codeword satisfying H r = 0.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "26f805a7-0617-9cd6-880b-8bc54ef577c9",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 521,
+            "completion_tokens": 310,
+            "total_tokens": 831
+          },
+          "reservation": 3581,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Remember",
+      "model_alignment": "demonstrates"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Remember\",\n  \"evidence\": \"The syndrome is s = H r, calculated over GF(2), so addition is XOR.\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is to recall the formal definition of syndrome in the context of binary linear codes \u2014 a verbatim conceptual fact. The Reference Answer provides the precise mathematical expression (s = H r) and specifies the underlying field (GF(2)) and operation (XOR), satisfying the 'state the definition' directive. It also implicitly answers the second part ('error-free codeword') by noting the computation \u2014 though it omits the explicit result (s = 0), the definition given is sufficient to derive it, and the question asks for 'what syndrome is obtained', not necessarily its value; however, the supplied answer does not state that s = 0 for error-free codewords. Yet the task's first clause \u2014 'state the definition' \u2014 is fully met, and that is the primary demand. The omission of s = 0 is a minor incompleteness in addressing the second clause, but the core task is definition-recall, which is fully demonstrated. Thus alignment is 'demonstrates' for the primary demand.\",\n  \"feedback\": \"Explicitly state that the syndrome of an error-free codeword is the zero vector, since r is then a codeword satisfying H r = 0.\"\n}"
+  }
+}

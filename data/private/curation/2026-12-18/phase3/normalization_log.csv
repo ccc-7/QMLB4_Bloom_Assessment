@@ -1,0 +1,1459 @@
+﻿Question ID,Changes,Original Question,Original Context,Original Reference Answer,Original Evidence,Original Rationale
+Q408-2021-DSA-001,evidence exact excerpt,"Given a non-empty circular singly linked list with a head node, let h point to the head node. Each node has fields data and next, where next points to the immediate successor. Let p be the tail pointer and q a temporary pointer. The task is to delete the first data node (the node immediately following the head node). Which of the following statement sequences correctly performs the deletion?
+A. h->next = h->next->next; q = h->next; free(q);
+B. q = h->next; h->next = h->next->next; free(q);
+C. q = h->next; h->next = q->next; if (p != q) p = h; free(q);
+D. q = h->next; h->next = q->next; if (p == q) p = h; free(q).",The head node is a sentinel node and is not the first data element. The list is circular; p points to the tail node.,"Official answer: D. The official explanation states that q first points to the node to be deleted (q = h->next); the head node is linked to q->next; if q is also the tail (p == q), p is reset to h; finally q is freed. This special case occurs when the circular list contains only one data node.","Given a non-empty circular singly linked list with a head node, let h point to the head node. Each node has fields data and next, where next points to the immediate successor. Let p be the tail pointer and q a temporary pointer. The task is to delete the first data node (the node immediately following the head node). Which of the following statement sequences correctly performs the deletion?
+The head node is a sentinel node and is not the first data element. The list is circular; p points to the tail node.","Codex provisional adjudication, not human gold. Known deletion procedure executed with explicit tail boundary: Apply remains sufficient."
+Q408-2021-DSA-002,expand inherited answer key using existing translated option,"Initially empty deque Q permits insertion only at one end, and both insertion and removal at the other. If the insertion sequence is 1,2,3,4,5, which removal sequence is impossible?
+A. 5,4,3,1,2
+B. 5,3,1,2,4
+C. 4,2,1,3,5
+D. 4,1,3,2,5",,Answer key: D.,"Initially empty deque Q permits insertion only at one end, and both insertion and removal at the other. If the insertion sequence is 1,2,3,4,5, which removal sequence is impossible?","Codex provisional adjudication, not human gold. Adopt blind proposal: Simulate the restricted deque operations for each proposed output and reject an unreachable sequence. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2021-DSA-003,expand inherited answer key using existing translated option; evidence exact excerpt,"Two-dimensional array A is stored in row-major order. Each element occupies one storage unit. A[0][0] is at address 100 and A[3][3] at address 220. What is the address of A[5][5]?
+A. 295
+B. 300
+C. 301
+D. 306",,Answer key: B.,"Infer row width from two addresses and apply the row-major indexing formula. Text evidence: Two-dimensional array A is stored in row-major order. Each element occupies one storage unit. A[0][0] is at address 100 and A[3][3] at address 220. What is the address of A[5][5]?
+A. 295
+B. 300
+C. 301
+D. 306","Assistant-proposed reannotation, pending independent human adjudication; not gold. Infer row width from two addresses and apply the row-major indexing formula."
+Q408-2021-DSA-004,expand inherited answer key using existing translated option,"Forest F corresponds to binary tree T. T has preorder a,b,d,c,e,g,f and inorder b,d,a,e,g,c,f. How many trees are in F?
+A. 1
+B. 2
+C. 3
+D. 4",,Answer key: C.,"Forest F corresponds to binary tree T. T has preorder a,b,d,c,e,g,f and inorder b,d,a,e,g,c,f. How many trees are in F?","Codex provisional adjudication, not human gold. Adopt blind proposal: Reconstruct the binary tree from preorder and inorder, then use the left-child/right-sibling forest conversion. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2021-DSA-006,expand inherited answer key using existing translated option; evidence exact excerpt,"After inserting key 23 into the given AVL tree, what key is at the root?
+A. 16
+B. 20
+C. 23
+D. 25",Initial tree: root 20; left child 16; right child 30. Node 30 has left child 25 and right child 40. All other child links are empty.,Answer key: D.,"Execute AVL insertion and rotations on the stated tree. Text evidence: After inserting key 23 into the given AVL tree, what key is at the root?
+A. 16
+B. 20
+C. 23
+D. 25 [Context: Initial tree: root 20; left child 16; right child 30. Node 30 has left child 25 and right child 40. All other child links are empty.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute AVL insertion and rotations on the stated tree."
+Q408-2021-DSA-007,expand inherited answer key using existing translated option; evidence exact excerpt,"How many topological orderings does the directed graph have?
+A. 1
+B. 2
+C. 3
+D. 4","Vertices: A,B,C,D,E,F. Directed edges: A->B, A->F, B->C, B->D, B->F, C->D, D->E, D->F, E->F.",Answer key: A.,"How many topological orderings does the directed graph have?
+Vertices: A,B,C,D,E,F. Directed edges: A->B, A->F, B->C, B->D, B->F, C->D, D->E, D->F, E->F.","Codex provisional adjudication, not human gold. Adopt blind proposal: Use indegree-based topological enumeration on the supplied edges to count admissible orders. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2021-DSA-008,expand inherited answer key using existing translated option; evidence exact excerpt,"Dijkstra's algorithm finds shortest paths from vertex 1 to all other vertices. Array dist stores the currently known shortest-path lengths to vertices 2,3,4,5, in that order. After the second shortest path is found and dist updated, what are its contents?
+A. 26,3,14,6
+B. 25,3,14,6
+C. 21,3,14,6
+D. 15,3,14,6","Directed weighted edges: 1->5 (6), 1->2 (26), 1->3 (3), 5->2 (15), 5->4 (8), 5->3 (6), 4->2 (1), 4->3 (6), 3->2 (22). Vertices: 1,2,3,4,5.",Answer key: C.,"Execute two Dijkstra selections and relaxations. Text evidence: Dijkstra's algorithm finds shortest paths from vertex 1 to all other vertices. Array dist stores the currently known shortest-path lengths to vertices 2,3,4,5, in that order. After the second shortest path is found and dist updated, what are its contents?
+A. 2 [Context: Directed weighted edges: 1->5 (6), 1->2 (26), 1->3 (3), 5->2 (15), 5->4 (8), 5->3 (6), 4->2 (1), 4->3 (6), 3->2 (22). Vertices: 1,2,3,4,5.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute two Dijkstra selections and relaxations."
+Q408-2021-DSA-009,expand inherited answer key using existing translated option,"An order-3 B-tree has height 3, with the root at level 1. If level 2 contains four keys in total, what is the maximum possible number of nodes?
+A. 11
+B. 10
+C. 9
+D. 8",,Answer key: A.,"An order-3 B-tree has height 3, with the root at level 1. If level 2 contains four keys in total, what is the maximum possible number of nodes?","Codex provisional adjudication, not human gold. Combines occupancy and level-count constraints to optimize a whole tree: retain Analyse."
+Q408-2021-COA-013,expand inherited answer key using existing translated option; evidence exact excerpt,"Signed integers use two's complement. Machine representations of x,y,z are FFFDH, FFDFH, 7FFCH. Which conclusion is correct?
+A. As unsigned integers, z < x < y.
+B. As unsigned integers, x < y < z.
+C. As signed integers, x < y < z.
+D. As signed integers, y < x < z.",,Answer key: D.,"Decode signed and unsigned representations and compare the values. Text evidence: Signed integers use two's complement. Machine representations of x,y,z are FFFDH, FFDFH, 7FFCH. Which conclusion is correct?
+A. As unsigned integers, z < x < y.
+B. As unsigned integers, x < y < z.
+C. As signed integers, x < y < z.
+D. As signed integers, y < x ","Assistant-proposed reannotation, pending independent human adjudication; not gold. Decode signed and unsigned representations and compare the values."
+Q408-2021-COA-016,expand inherited answer key using existing translated option; evidence exact excerpt,"Main memory uses 32-bit byte addresses. The cache data area is 32 KB; main-memory blocks are 32 B. With direct mapping and write-back, what is the minimum number of bits in a cache line?
+A. 275
+B. 274
+C. 258
+D. 257",,Answer key: A.,"Calculate data, tag, valid and dirty widths for a cache line. Text evidence: Main memory uses 32-bit byte addresses. The cache data area is 32 KB; main-memory blocks are 32 B. With direct mapping and write-back, what is the minimum number of bits in a cache line?
+A. 275
+B. 274
+C. 258
+D. 257","Assistant-proposed reannotation, pending independent human adjudication; not gold. Calculate data, tag, valid and dirty widths for a cache line."
+Q408-2021-COA-018,expand inherited answer key using existing translated option; evidence exact excerpt,"Which statement about the datapath is incorrect?
+A. It contains combinational logic (operation) components such as the ALU.
+B. It contains sequential logic (state) components such as registers.
+C. It does not contain circuitry for detecting and responding to exceptional events.
+D. Data-flow paths within it are controlled by control signals.",,Answer key: C.,"Distinguish datapath functionality from control/exception handling. Text evidence: Which statement about the datapath is incorrect?
+A. It contains combinational logic (operation) components such as the ALU.
+B. It contains sequential logic (state) components such as registers.
+C. It does not contain circuitry for detecting and responding to e","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish datapath functionality from control/exception handling."
+Q408-2021-COA-019,expand inherited answer key using existing translated option; evidence exact excerpt,"Which statement about buses is incorrect?
+A. A bus is a transmission medium for exchanging data between two or more components.
+B. A synchronous bus is clocked; clock frequency need not equal operating frequency.
+C. An asynchronous bus uses handshakes; one handshake transfers one bit of data.
+D. A burst bus transaction can transfer multiple data items consecutively.",,Answer key: C.,"Interpret synchronous, asynchronous and burst bus semantics. Text evidence: Which statement about buses is incorrect?
+A. A bus is a transmission medium for exchanging data between two or more components.
+B. A synchronous bus is clocked; clock frequency need not equal operating frequency.
+C. An asynchronous bus uses handshakes; one han","Assistant-proposed reannotation, pending independent human adjudication; not gold. Interpret synchronous, asynchronous and burst bus semantics."
+Q408-2021-COA-020,remove standalone boilerplate; format existing inline choices as A-D; expand inherited answer key using existing translated option; evidence exact excerpt,"Which item is not an I/O interface: disk drive, printer adapter, network controller or programmable interrupt controller?",No additional shared context is required; the question is interpreted as a standalone assessment item.,"Official answer key from the 2021 408 answer/explanation PDF, Question 20: A.","Classify peripheral devices versus I/O interface components. Text evidence: Which item is not an I/O interface: disk drive, printer adapter, network controller or programmable interrupt controller? [Context: No additional shared context is required; the question is interpreted as a standalone assessment item.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Classify peripheral devices versus I/O interface components."
+Q408-2021-COA-021,remove standalone boilerplate; format existing inline choices as A-D; expand inherited answer key using existing translated option; evidence exact excerpt,"An exception is detected during instruction execution, whereas an interrupt is detected after an instruction. Which event requires the faulting instruction to be restarted after its handler: system call, page fault, DMA completion or printer out-of-paper?",No additional shared context is required; the question is interpreted as a standalone assessment item.,"Official answer key from the 2021 408 answer/explanation PDF, Question 21: B.","Distinguish restartable faults from other events. Text evidence: An exception is detected during instruction execution, whereas an interrupt is detected after an instruction. Which event requires the faulting instruction to be restarted after its handler: system call, page fault, DMA completion or printer out-of-paper? [Context: No additional shared context is required; the question is interpreted as a standalone assessment item.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish restartable faults from other events."
+Q408-2021-COA-022,expand inherited answer key using existing translated option; evidence exact excerpt,"Which statement about CPU interrupt response in a nested-interrupt system is incorrect?
+A. Only in user mode can the CPU detect and respond to interrupts.
+B. The CPU enters an interrupt-response cycle only after detecting an interrupt request.
+C. When entering the interrupt-response cycle, the CPU must be interrupt-enabled.
+D. If the CPU detects an interrupt request, at least one unmasked interrupt source must be requesting service.",,Answer key: A.,"Interpret interrupt-enable and privilege conditions. Text evidence: Which statement about CPU interrupt response in a nested-interrupt system is incorrect?
+A. Only in user mode can the CPU detect and respond to interrupts.
+B. The CPU enters an interrupt-response cycle only after detecting an interrupt request.
+C. When entering","Assistant-proposed reannotation, pending independent human adjudication; not gold. Interpret interrupt-enable and privilege conditions."
+Q408-2021-OS-024,expand inherited answer key using existing translated option; evidence exact excerpt,"Which operations must the OS perform when creating a new process?
+I. Allocate a blank process control block.
+II. Initialize the process control block.
+III. Set the process state to running.
+A. I only
+B. I and II only
+C. I and III only
+D. II and III only",,Answer key: B.,"Identify required process-creation steps and reject premature running state. Text evidence: Which operations must the OS perform when creating a new process?
+I. Allocate a blank process control block.
+II. Initialize the process control block.
+III. Set the process state to running.
+A. I only
+B. I and II only
+C. I and III only
+D. II and III only","Assistant-proposed reannotation, pending independent human adjudication; not gold. Identify required process-creation steps and reject premature running state."
+Q408-2021-OS-026,expand inherited answer key using existing translated option; evidence exact excerpt,"A disk has 200 tracks (0-199), with the head at track 184. User requests in order are 184,187,176,182,199. Using SSTF scheduling, how many tracks does the head move in total?
+A. 37
+B. 38
+C. 41
+D. 42",,Answer key: C.,"Execute SSTF choices on the given request sequence. Text evidence: A disk has 200 tracks (0-199), with the head at track 184. User requests in order are 184,187,176,182,199. Using SSTF scheduling, how many tracks does the head move in total?
+A. 37
+B. 38
+C. 41
+D. 42","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute SSTF choices on the given request sequence."
+Q408-2021-OS-027,expand inherited answer key using existing translated option; evidence exact excerpt,"Which events can cause the process scheduler to execute?
+I. Completion of interrupt handling
+II. A process blocks
+III. A process finishes execution
+IV. A process exhausts its time slice
+A. I and III only
+B. II and IV only
+C. III and IV only
+D. I, II, III and IV",,Answer key: D.,"Relate scheduler invocation to execution-state events. Text evidence: Which events can cause the process scheduler to execute?
+I. Completion of interrupt handling
+II. A process blocks
+III. A process finishes execution
+IV. A process exhausts its time slice
+A. I and III only
+B. II and IV only
+C. III and IV only
+D. I, II, III and I","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate scheduler invocation to execution-state events."
+Q408-2021-OS-028,expand inherited answer key using existing translated option; evidence exact excerpt,"A byte-addressed demand-paging system has 4 KB pages. Process P has two fixed page frames and uses enhanced Clock replacement. Given the page-table excerpt, what physical address results when P accesses virtual address 02A01H?
+A. 00A01H
+B. 20A01H
+C. 60A01H
+D. 80A01H","Page | Frame | Present | Referenced | Modified
+2 | 20H | 0 | 0 | 0
+3 | 60H | 1 | 1 | 0
+4 | 80H | 1 | 1 | 1
+Present:1=present,0=absent; Referenced:1=accessed,0=not accessed; Modified:1=modified,0=unmodified. Other rows are omitted in the original excerpt.",Answer key: C.,"Execute enhanced-Clock replacement and address translation. Text evidence: A byte-addressed demand-paging system has 4 KB pages. Process P has two fixed page frames and uses enhanced Clock replacement. Given the page-table excerpt, what physical address results when P accesses virtual address 02A01H?
+A. 00A01H
+B. 20A01H
+C. 60A01H
+D.  [Context: Page | Frame | Present | Referenced | Modified
+2 | 20H | 0 | 0 | 0
+3 | 60H | 1 | 1 | 0
+4 | 80H | 1 | 1 | 1
+Present:1=present,0=absent; Referenced:1=accessed,0=n]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute enhanced-Clock replacement and address translation."
+Q408-2021-OS-029,expand inherited answer key using existing translated option; evidence exact excerpt,"In a two-level paging system, what does the CPU page-table base register contain?
+A. Starting virtual address of the current process's first-level page table.
+B. Starting physical address of the current process's first-level page table.
+C. Starting virtual address of the current process's second-level page table.
+D. Starting physical address of the current process's second-level page table.",,Answer key: B.,"Retrieve the page-table base register's defined content. Text evidence: In a two-level paging system, what does the CPU page-table base register contain?
+A. Starting virtual address of the current process's first-level page table.
+B. Starting physical address of the current process's first-level page table.
+C. Starting virtual add","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the page-table base register's defined content."
+Q408-2021-OS-030,remove standalone boilerplate; format existing inline choices as A-D; expand inherited answer key using existing translated option; evidence exact excerpt,"A directory contains file file1. Which operation is not required when deleting the file: deleting a shortcut, releasing its FCB, freeing disk space or removing its directory entry?",No additional shared context is required; the question is interpreted as a standalone assessment item.,"Official answer key from the 2021 408 answer/explanation PDF, Question 30: A.","Distinguish file deletion from shortcut deletion and storage cleanup. Text evidence: A directory contains file file1. Which operation is not required when deleting the file: deleting a shortcut, releasing its FCB, freeing disk space or removing its directory entry? [Context: No additional shared context is required; the question is interpreted as a standalone assessment item.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish file deletion from shortcut deletion and storage cleanup."
+Q408-2021-OS-031,expand inherited answer key using existing translated option; candidate Bloom revised,"There are n processes (n>=2), each needing two units of a particular type of critical resource. What minimum total number of units guarantees no deadlock?
+A. 2
+B. n
+C. n+1
+D. 2n",,Answer key: C.,"There are n processes (n>=2), each needing two units of a particular type of critical resource. What minimum total number of units guarantees no deadlock?","Codex provisional adjudication, not human gold. Deriving a guarantee for arbitrary n from worst-case hold-and-wait supports Analyse without assuming a memorized formula."
+Q408-2021-OS-032,remove standalone boilerplate; format existing inline choices as A-D; expand inherited answer key using existing translated option; evidence exact excerpt,"Which operation is performed through a system call: page replacement, process scheduling, creating a process or generating a random integer?",No additional shared context is required; the question is interpreted as a standalone assessment item.,"Official answer key from the 2021 408 answer/explanation PDF, Question 32: C.","Recognize the standard user-visible system-call operation. Text evidence: Which operation is performed through a system call: page replacement, process scheduling, creating a process or generating a random integer? [Context: No additional shared context is required; the question is interpreted as a standalone assessment item.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Recognize the standard user-visible system-call operation."
+Q408-2021-CN-035,expand inherited answer key using existing translated option; evidence exact excerpt,"An IP network is divided into three subnets. One is 192.168.9.128/26. Which network cannot be one of the other two?
+A. 192.168.9.0/25
+B. 192.168.9.0/26
+C. 192.168.9.192/26
+D. 192.168.9.192/27",,Answer key: B.,"Assess whether candidate prefixes can coexist in the three-subnet partition. Text evidence: An IP network is divided into three subnets. One is 192.168.9.128/26. Which network cannot be one of the other two?
+A. 192.168.9.0/25
+B. 192.168.9.0/26
+C. 192.168.9.192/26
+D. 192.168.9.192/27","Assistant-proposed reannotation, pending independent human adjudication; not gold. Assess whether candidate prefixes can coexist in the three-subnet partition."
+Q408-2021-CN-036,expand inherited answer key using existing translated option; evidence exact excerpt,"A router fragments an IP datagram of total length 1580 B (20 B header) onto an MTU=800 B link. Each fragment is as large as possible. What are the second fragment's total-length field and MF flag?
+A. 796,0
+B. 796,1
+C. 800,0
+D. 800,1",,Answer key: B.,"Apply MTU, header and eight-byte fragment constraints. Text evidence: A router fragments an IP datagram of total length 1580 B (20 B header) onto an MTU=800 B link. Each fragment is as large as possible. What are the second fragment's total-length field and MF flag?
+A. 796,0
+B. 796,1
+C. 800,0
+D. 800,1","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply MTU, header and eight-byte fragment constraints."
+Q408-2021-CN-037,expand inherited answer key using existing translated option; evidence exact excerpt,"All routers use distance-vector routing. Router E's direct costs to neighbours A,B,C,D are 8,10,12,6. Given the received distance vectors, what are E's updated distances to Net1,Net2,Net3,Net4?
+A. 9,10,12,6
+B. 9,10,28,20
+C. 9,20,12,20
+D. 9,20,28,20","Destination | A's vector | B's vector | C's vector | D's vector
+Net1 | 1 | 23 | 20 | 22
+Net2 | 12 | 35 | 30 | 28
+Net3 | 24 | 18 | 16 | 36
+Net4 | 36 | 30 | 8 | 24",Answer key: D.,"Execute the distance-vector minimum-cost update. Text evidence: All routers use distance-vector routing. Router E's direct costs to neighbours A,B,C,D are 8,10,12,6. Given the received distance vectors, what are E's updated distances to Net1,Net2,Net3,Net4?
+A. 9,10,12,6
+B. 9,10,28,20
+C. 9,20,12,20
+D. 9,20,28,20 [Context: Destination | A's vector | B's vector | C's vector | D's vector
+Net1 | 1 | 23 | 20 | 22
+Net2 | 12 | 35 | 30 | 28
+Net3 | 24 | 18 | 16 | 36
+Net4 | 36 | 30 | 8 | 2]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute the distance-vector minimum-cost update."
+Q408-2021-CN-038,expand inherited answer key using existing translated option,"A client first sends FIN to request closure of a TCP connection. After receiving the server's FIN and sending ACK, to which state does the client transition?
+A. CLOSE_WAIT
+B. TIME_WAIT
+C. FIN_WAIT_1
+D. FIN_WAIT_2",,Answer key: B.,"A client first sends FIN to request closure of a TCP connection. After receiving the server's FIN and sending ACK, to which state does the client transition?","Codex provisional adjudication, not human gold. Adopt blind proposal: Recall the active TCP closer's state after acknowledging the peer's FIN. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2021-CN-039,expand inherited answer key using existing translated option; evidence exact excerpt,"A 12 B application payload is sent in one UDP datagram and, separately, in one TCP segment. What are their respective maximum payload (application-data) transmission efficiencies?
+A. 37.5%,16.7%
+B. 37.5%,37.5%
+C. 60.0%,16.7%
+D. 60.0%,37.5%",,Answer key: D.,"Compute payload/header efficiency for the two protocols. Text evidence: A 12 B application payload is sent in one UDP datagram and, separately, in one TCP segment. What are their respective maximum payload (application-data) transmission efficiencies?
+A. 37.5%,16.7%
+B. 37.5%,37.5%
+C. 60.0%,16.7%
+D. 60.0%,37.5%","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute payload/header efficiency for the two protocols."
+Q408-2022-DSA-001,expand inherited answer key using existing translated option; evidence exact excerpt,"What is the time complexity of this code?
+A. O(log n)
+B. O(n)
+C. O(n log n)
+D. O(n^2)","int sum=0;
+for(int i=1;i<n;i*=2)
+ for(int j=0;j<i;j++) sum++;",Answer key: B.,"Derive total work across a geometrically increasing nested loop. Text evidence: What is the time complexity of this code?
+A. O(log n)
+B. O(n)
+C. O(n log n)
+D. O(n^2) [Context: int sum=0;
+for(int i=1;i<n;i*=2)
+ for(int j=0;j<i;j++) sum++;]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Derive total work across a geometrically increasing nested loop."
+Q408-2022-DSA-002,expand inherited answer key using existing translated option,"Given a finite symbol set S, in and out are arbitrary permutations of all elements of S. For an initially empty stack ST, which statement is correct?
+A. If in is ST's push sequence, it is impossible to determine whether out is a possible pop sequence.
+B. If out is ST's pop sequence, it is impossible to determine whether in is a possible push sequence.
+C. If in is a push sequence and out its corresponding pop sequence, in and out must differ.
+D. If in is a push sequence and out its corresponding pop sequence, they may be reverses of each other.",,Answer key: D.,"Given a finite symbol set S, in and out are arbitrary permutations of all elements of S. For an initially empty stack ST, which statement is correct?","Codex provisional adjudication, not human gold. Adopt blind proposal: Interpret stack LIFO semantics and possible push/pop relationships without a concrete execution instance. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2022-DSA-003,expand inherited answer key using existing translated option; evidence exact excerpt,"Nodes p and q are adjacent in binary tree T's inorder traversal, with p before q. Which relationships are impossible?
+I. q is p's parent.
+II. q is p's right child.
+III. q is p's right sibling.
+IV. q is the parent of p's parent.
+A. I only
+B. III only
+C. II and III only
+D. II and IV only",,Answer key: B.,"Infer possible ancestor/sibling relationships under adjacent inorder visits. Text evidence: Nodes p and q are adjacent in binary tree T's inorder traversal, with p before q. Which relationships are impossible?
+I. q is p's parent.
+II. q is p's right child.
+III. q is p's right sibling.
+IV. q is the parent of p's parent.
+A. I only
+B. III only
+C. II and ","Assistant-proposed reannotation, pending independent human adjudication; not gold. Infer possible ancestor/sibling relationships under adjacent inorder visits."
+Q408-2022-DSA-005,expand inherited answer key using existing translated option; evidence exact excerpt,"For any finite character set S with n characters (n>2), binary trees T1 and T2 represent its Huffman code and fixed-length code, respectively. Which statement is correct?
+A. T1 and T2 have the same number of nodes.
+B. T1 is taller than T2.
+C. Characters of different frequencies occupy different levels in T1.
+D. Characters of different frequencies occupy the same level in T2.",,Answer key: D.,"Distinguish variable-length Huffman and fixed-length code tree properties. Text evidence: For any finite character set S with n characters (n>2), binary trees T1 and T2 represent its Huffman code and fixed-length code, respectively. Which statement is correct?
+A. T1 and T2 have the same number of nodes.
+B. T1 is taller than T2.
+C. Characters of dif","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish variable-length Huffman and fixed-length code tree properties."
+Q408-2022-DSA-006,expand inherited answer key using existing translated option,"For an undirected graph G=(V,E), which statement is correct?
+A. If |V|>|E|, G must be connected.
+B. If |V|<|E|, G must be connected.
+C. If |V|=|E|-1, G must be disconnected.
+D. If |V|>|E|+1, G must be disconnected.",,Answer key: D.,"For an undirected graph G=(V,E), which statement is correct?","Codex provisional adjudication, not human gold. Assessing universal graph implications needs structural counterexample/bound reasoning: retain Analyse."
+Q408-2022-DSA-007,expand inherited answer key using existing translated option; evidence exact excerpt,"Which activity has the greatest time slack in this AOE network with ten activities?
+A. c
+B. g
+C. h
+D. j","Events:1,2,3,4,5,6. Directed activities with durations: a:1->2(2); b:1->3(5); c:2->3(1); d:2->4(3); e:3->4(3); f:3->5(4); g:3->6(1); h:4->5(1); i:4->6(4); j:5->6(1).",Answer key: B.,"Execute earliest/latest event calculations to obtain slack. Text evidence: Which activity has the greatest time slack in this AOE network with ten activities?
+A. c
+B. g
+C. h
+D. j [Context: Events:1,2,3,4,5,6. Directed activities with durations: a:1->2(2); b:1->3(5); c:2->3(1); d:2->4(3); e:3->4(3); f:3->5(4); g:3->6(1); h:4->5(1); i:4->6(4); j:5->]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute earliest/latest event calculations to obtain slack."
+Q408-2022-DSA-008,expand inherited answer key using existing translated option; evidence exact excerpt,"Delete key 260 from the order-5 B-tree T, making any necessary adjustments to obtain T1. Which sequence cannot be the keys in T1's root?
+A. 60,90,280
+B. 60,90,350
+C. 60,85,110,350
+D. 60,90,110,350","Initial root keys: [60,90,260,350]. Its five children, all leaves in left-to-right order, have keys [30,50], [70,80,85], [100,110], [280,300], [400,500].",Answer key: D.,"Delete key 260 from the order-5 B-tree T, making any necessary adjustments to obtain T1. Which sequence cannot be the keys in T1's root?
+Initial root keys: [60,90,260,350]. Its five children, all leaves in left-to-right order, have keys [30,50], [70,80,85], [100,110], [280,300], [400,500].","Codex provisional adjudication, not human gold. Adopt blind proposal: Explore alternative valid B-tree deletion repairs and compare resulting root keys to identify an impossible configuration. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2022-DSA-009,expand inherited answer key using existing translated option,"Which factors affect average search length with hashing?
+I. Load factor
+II. Hash function
+III. Collision-resolution strategy
+A. I and II only
+B. I and III only
+C. II and III only
+D. I, II and III",,Answer key: D.,"Which factors affect average search length with hashing?
+I. Load factor
+II. Hash function
+III. Collision-resolution strategy","Codex provisional adjudication, not human gold. The task lists standard determinants and does not require a causal explanation: Remember is sufficient."
+Q408-2022-DSA-010,expand inherited answer key using existing translated option,"When two-way merge sort sorts an array M of n elements, what is the function of the two-way merge operation?
+A. Combine two sorted lists into a new sorted list.
+B. Divide M into two parts with approximately equal numbers of elements.
+C. Divide M into n parts, each containing one element.
+D. Divide M into two parts such that every value in one part is smaller than every value in the other.",,Answer key: A.,"When two-way merge sort sorts an array M of n elements, what is the function of the two-way merge operation?","Codex provisional adjudication, not human gold. Adopt blind proposal: Recognize the standard definition of a two-way merge operation. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2022-DSA-011,expand inherited answer key using existing translated option,"Why might straight insertion sort be chosen instead of quicksort?
+I. Most elements are already ordered.
+II. There are very few elements to sort.
+III. O(1) space complexity is required.
+IV. Stability is required.
+A. I and II only
+B. III and IV only
+C. I, II and IV only
+D. I, II, III and IV",,Answer key: D.,"Why might straight insertion sort be chosen instead of quicksort?
+I. Most elements are already ordered.
+II. There are very few elements to sort.
+III. O(1) space complexity is required.
+IV. Stability is required.","Codex provisional adjudication, not human gold. Adopt blind proposal: Match familiar insertion-sort properties with near-order, input size, auxiliary space and stability requirements. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2022-COA-014,expand inherited answer key using existing translated option; evidence exact excerpt,"What is the IEEE 754 single-precision representation of -0.4375?
+A. BEE0 0000H
+B. BF60 0000H
+C. BF70 0000H
+D. C0E0 0000H",,Answer key: A.,"Encode a supplied fraction using IEEE 754. Text evidence: What is the IEEE 754 single-precision representation of -0.4375?
+A. BEE0 0000H
+B. BF60 0000H
+C. BF70 0000H
+D. C0E0 0000H","Assistant-proposed reannotation, pending independent human adjudication; not gold. Encode a supplied fraction using IEEE 754."
+Q408-2022-COA-015,expand inherited answer key using existing translated option; evidence exact excerpt,"A computer has 24-bit physical main-memory addresses, paged virtual memory with a 4 GB virtual address space, 4 KB pages and byte addressing. Given the page-table excerpt, what happens when the CPU accesses virtual address 0008 2840H?
+A. Main-memory address 02 4840H is obtained.
+B. Main-memory address 18 0840H is obtained.
+C. Main-memory address 01 8840H is obtained.
+D. A page-fault exception is detected.","Virtual page number | Physical page/frame | Present
+82 | 024H | 0
+129 | 180H | 1
+130 | 018H | 1
+Other rows are omitted in the source excerpt.",Answer key: C.,"Extract VPN/offset and use the supplied presence/mapping table. Text evidence: A computer has 24-bit physical main-memory addresses, paged virtual memory with a 4 GB virtual address space, 4 KB pages and byte addressing. Given the page-table excerpt, what happens when the CPU accesses virtual address 0008 2840H?
+A. Main-memory address 02 [Context: Virtual page number | Physical page/frame | Present
+82 | 024H | 0
+129 | 180H | 1
+130 | 018H | 1
+Other rows are omitted in the source excerpt.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Extract VPN/offset and use the supplied presence/mapping table."
+Q408-2022-COA-016,expand inherited answer key using existing translated option; evidence exact excerpt,"A computer has 32-bit byte-addressed main-memory addresses. Its cache data area is 32 KB, blocks are 64 B, and mapping is eight-way set-associative. How many comparators does the cache have, and how many bits does each compare?
+A. 8,20
+B. 8,23
+C. 64,20
+D. 64,23",,Answer key: A.,"Compute cache tag width and parallel comparator count. Text evidence: A computer has 32-bit byte-addressed main-memory addresses. Its cache data area is 32 KB, blocks are 64 B, and mapping is eight-way set-associative. How many comparators does the cache have, and how many bits does each compare?
+A. 8,20
+B. 8,23
+C. 64,20
+D. 64,2","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute cache tag width and parallel comparator count."
+Q408-2022-COA-017,expand inherited answer key using existing translated option; evidence exact excerpt,"A memory module contains eight 8192 x 8192 x 8-bit DRAM chips, uses byte addressing, supports burst transfers and has a 64-bit memory bus. Each chip has a row buffer. Which statement is incorrect?
+A. The module capacity is 512 MB.
+B. It uses interleaved addressing across multiple modules.
+C. A chip has 26 address pins.
+D. A chip's row buffer holds 8192 x 8 bits.",,Answer key: C.,"Apply DRAM organization and multiplexed address-pin rules. Text evidence: A memory module contains eight 8192 x 8192 x 8-bit DRAM chips, uses byte addressing, supports burst transfers and has a 64-bit memory bus. Each chip has a row buffer. Which statement is incorrect?
+A. The module capacity is 512 MB.
+B. It uses interleaved addres","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply DRAM organization and multiplexed address-pin rules."
+Q408-2022-COA-018,expand inherited answer key using existing translated option; evidence exact excerpt,"Which items are specified by an instruction set architecture (ISA)?
+I. Instruction word formats and instruction types
+II. CPU clock period
+III. Number and width of general-purpose registers
+IV. Adder carry implementation
+A. I and II only
+B. I and III only
+C. II and IV only
+D. I, III and IV only",,Answer key: B.,"Distinguish ISA specification from implementation details. Text evidence: Which items are specified by an instruction set architecture (ISA)?
+I. Instruction word formats and instruction types
+II. CPU clock period
+III. Number and width of general-purpose registers
+IV. Adder carry implementation
+A. I and II only
+B. I and III only
+C. I","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish ISA specification from implementation details."
+Q408-2022-COA-019,expand inherited answer key using existing translated option; evidence exact excerpt,"An instruction set uses fixed 16-bit instruction words, expanding opcodes and 6-bit address fields. It has zero-, one- and two-address formats. If there are 12 two-address and 254 one-address instructions, what is the maximum number of zero-address instructions?
+A. 0
+B. 2
+C. 64
+D. 128",,Answer key: D.,"Allocate expanding-opcode space under fixed field widths. Text evidence: An instruction set uses fixed 16-bit instruction words, expanding opcodes and 6-bit address fields. It has zero-, one- and two-address formats. If there are 12 two-address and 254 one-address instructions, what is the maximum number of zero-address instruction","Assistant-proposed reannotation, pending independent human adjudication; not gold. Allocate expanding-opcode space under fixed field widths."
+Q408-2022-OS-024,expand inherited answer key using existing translated option; evidence exact excerpt,"Which item must be created during operating-system initialization?
+A. Interrupt vector table
+B. File-system root directory
+C. Hard-disk partition table
+D. File-system inode table",,Answer key: A.,"Retrieve the structure established during OS initialization. Text evidence: Which item must be created during operating-system initialization?
+A. Interrupt vector table
+B. File-system root directory
+C. Hard-disk partition table
+D. File-system inode table","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the structure established during OS initialization."
+Q408-2022-OS-025,expand inherited answer key using existing translated option; evidence exact excerpt,"Using preemptive priority-based process scheduling, how many scheduling events occur from 0 ms until all four processes finish?
+A. 4
+B. 5
+C. 6
+D. 7","Lower numeric values mean higher priority.
+Process | Ready-queue arrival | Priority | CPU time
+P0 | 0 ms | 15 | 100 ms
+P1 | 10 ms | 20 | 60 ms
+P2 | 10 ms | 10 | 20 ms
+P3 | 15 ms | 6 | 10 ms",Answer key: C.,"Simulate arrivals and preemptive priority dispatches. Text evidence: Using preemptive priority-based process scheduling, how many scheduling events occur from 0 ms until all four processes finish?
+A. 4
+B. 5
+C. 6
+D. 7 [Context: Lower numeric values mean higher priority.
+Process | Ready-queue arrival | Priority | CPU time
+P0 | 0 ms | 15 | 100 ms
+P1 | 10 ms | 20 | 60 ms
+P2 | 10 ms | 10 |]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Simulate arrivals and preemptive priority dispatches."
+Q408-2022-OS-026,expand inherited answer key using existing translated option; evidence exact excerpt,"Three processes P0,P1,P2 share resource types A,B,C. Given the current allocation, remaining need and available resources, how many safe sequences exist?
+A. 1
+B. 2
+C. 3
+D. 4","Process | Allocated (A,B,C) | Remaining need (A,B,C)
+P0 | (2,0,1) | (0,2,1)
+P1 | (0,2,0) | (1,2,3)
+P2 | (1,0,1) | (0,1,3)
+Available resources (A,B,C)=(1,3,2).",Answer key: B.,"Three processes P0,P1,P2 share resource types A,B,C. Given the current allocation, remaining need and available resources, how many safe sequences exist?
+Process | Allocated (A,B,C) | Remaining need (A,B,C)
+P0 | (2,0,1) | (0,2,1)
+P1 | (0,2,0) | (1,2,3)
+P2 | (1,0,1) | (0,1,3)
+Available resources (A,B,C)=(1,3,2).","Codex provisional adjudication, not human gold. Adopt blind proposal: Enumerate feasible process completions by comparing remaining needs with work and releasing allocations after completion. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2022-OS-027,expand inherited answer key using existing translated option,"Which statement about CPU modes is correct?
+A. In user mode the CPU can execute only privileged instructions.
+B. In kernel mode the CPU can execute only privileged instructions.
+C. In user mode the CPU can execute only nonprivileged instructions.
+D. In kernel mode the CPU can execute only nonprivileged instructions.",,Answer key: C.,Which statement about CPU modes is correct?,"Codex provisional adjudication, not human gold. Adopt blind proposal: Recall the privileged versus nonprivileged instruction restrictions of user and kernel modes. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2022-OS-028,expand inherited answer key using existing translated option; evidence exact excerpt,"Which events or operations can move process P from running to blocked?
+I. P reads a file.
+II. P's time slice expires.
+III. P requests a peripheral.
+IV. P executes a semaphore wait() operation.
+A. I and IV only
+B. II and III only
+C. III and IV only
+D. I, III and IV only",,Answer key: D.,"Map operations to possible process-state changes. Text evidence: Which events or operations can move process P from running to blocked?
+I. P reads a file.
+II. P's time slice expires.
+III. P requests a peripheral.
+IV. P executes a semaphore wait() operation.
+A. I and IV only
+B. II and III only
+C. III and IV only
+D. I, III an","Assistant-proposed reannotation, pending independent human adjudication; not gold. Map operations to possible process-state changes."
+Q408-2022-OS-029,expand inherited answer key using existing translated option; evidence exact excerpt,"A process accesses page b, which is absent from memory, causing a page-fault exception. Which operation is not necessarily included in handling this fault?
+A. Evict a page from memory.
+B. Establish the mapping from page number to frame number.
+C. Read page b from external storage into memory.
+D. Modify page b's present bit in the page table.",,Answer key: A.,"Distinguish essential fault handling from optional page eviction. Text evidence: A process accesses page b, which is absent from memory, causing a page-fault exception. Which operation is not necessarily included in handling this fault?
+A. Evict a page from memory.
+B. Establish the mapping from page number to frame number.
+C. Read page b f","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish essential fault handling from optional page eviction."
+Q408-2022-OS-030,expand inherited answer key using existing translated option; evidence exact excerpt,"Which item does not affect the system's page-fault rate?
+A. Page-replacement algorithm
+B. Working-set size
+C. Number of processes
+D. Length of the page-buffer queue",,Answer key: D.,"Relate fault rate to replacement, working set and system load factors. Text evidence: Which item does not affect the system's page-fault rate?
+A. Page-replacement algorithm
+B. Working-set size
+C. Number of processes
+D. Length of the page-buffer queue","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate fault rate to replacement, working set and system load factors."
+Q408-2022-OS-031,expand inherited answer key using existing translated option; evidence exact excerpt,"System-call execution involves the following operations. Which are performed by the operating system?
+I. Save the return point and program status word.
+II. Save general-purpose register contents.
+III. Execute the system-call service routine.
+IV. Change CPU mode to kernel mode.
+A. I and III only
+B. II and III only
+C. II and IV only
+D. II, III and IV only",,Answer key: B.,"Distinguish hardware trap entry from OS software operations. Text evidence: System-call execution involves the following operations. Which are performed by the operating system?
+I. Save the return point and program status word.
+II. Save general-purpose register contents.
+III. Execute the system-call service routine.
+IV. Change CPU mod","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish hardware trap entry from OS software operations."
+Q408-2022-OS-032,expand inherited answer key using existing translated option; evidence exact excerpt,"Which statement about device drivers is incorrect?
+A. A driver is unrelated to the I/O control method.
+B. Device initialization is controlled by the driver.
+C. A process may become blocked while executing a driver.
+D. Device reads and writes are controlled by the driver.",,Answer key: A.,"Interpret driver responsibilities and dependence on I/O mechanisms. Text evidence: Which statement about device drivers is incorrect?
+A. A driver is unrelated to the I/O control method.
+B. Device initialization is controlled by the driver.
+C. A process may become blocked while executing a driver.
+D. Device reads and writes are controlled by ","Assistant-proposed reannotation, pending independent human adjudication; not gold. Interpret driver responsibilities and dependence on I/O mechanisms."
+Q408-2022-CN-033,expand inherited answer key using existing translated option; evidence exact excerpt,"In the ISO/OSI reference model, which layer provides flow control between adjacent nodes?
+A. Physical
+B. Data link
+C. Network
+D. Transport",,Answer key: B.,"Retrieve the OSI layer responsible for adjacent-node flow control. Text evidence: In the ISO/OSI reference model, which layer provides flow control between adjacent nodes?
+A. Physical
+B. Data link
+C. Network
+D. Transport","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the OSI layer responsible for adjacent-node flow control."
+Q408-2022-CN-035,expand inherited answer key using existing translated option; evidence exact excerpt,"A host has IP address 183.80.72.48 and subnet mask 255.255.192.0. What is its network address?
+A. 183.80.0.0
+B. 183.80.64.0
+C. 183.80.72.0
+D. 183.80.192.0",,Answer key: B.,"Apply the subnet mask to obtain the network address. Text evidence: A host has IP address 183.80.72.48 and subnet mask 255.255.192.0. What is its network address?
+A. 183.80.0.0
+B. 183.80.64.0
+C. 183.80.72.0
+D. 183.80.192.0","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the subnet mask to obtain the network address."
+Q408-2022-CN-036,expand inherited answer key using existing translated option; evidence exact excerpt,"What are host H's subnet mask and default gateway, respectively?
+A. 255.255.255.192,192.168.1.1
+B. 255.255.255.192,192.168.1.62
+C. 255.255.255.224,192.168.1.1
+D. 255.255.255.224,192.168.1.62",Topology: Internet -- router R1 -- router R2 -- Ethernet switch -- H. The R1 interface on the inter-router link is labelled 192.168.1.1/30. R2's LAN interface toward the switch is 192.168.1.62/27. H has IP address 192.168.1.60.,Answer key: D.,"Read the topology and compute valid LAN mask/gateway choices. Text evidence: What are host H's subnet mask and default gateway, respectively?
+A. 255.255.255.192,192.168.1.1
+B. 255.255.255.192,192.168.1.62
+C. 255.255.255.224,192.168.1.1
+D. 255.255.255.224,192.168.1.62 [Context: Topology: Internet -- router R1 -- router R2 -- Ethernet switch -- H. The R1 interface on the inter-router link is labelled 192.168.1.1/30. R2's LAN interface t]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Read the topology and compute valid LAN mask/gateway choices."
+Q408-2022-CN-037,expand inherited answer key using existing translated option; evidence exact excerpt,"In SDN, which interface does the controller use to install flow tables in data-plane SDN switches?
+A. Eastbound
+B. Southbound
+C. Westbound
+D. Northbound",,Answer key: B.,"Retrieve the SDN controller-to-data-plane interface name. Text evidence: In SDN, which interface does the controller use to install flow tables in data-plane SDN switches?
+A. Eastbound
+B. Southbound
+C. Westbound
+D. Northbound","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the SDN controller-to-data-plane interface name."
+Q408-2022-CN-039,expand inherited answer key using existing translated option; evidence exact excerpt,"Client C and server S have an established TCP connection with RTT=50 ms and MSL=800 ms. After data transfer, C actively requests closure. Measured from C's sending FIN to S, what are the minimum times for C and S, respectively, to enter CLOSED?
+A. 850 ms,50 ms
+B. 1650 ms,50 ms
+C. 850 ms,75 ms
+D. 1650 ms,75 ms",,Answer key: D.,"Compute close-handshake and TIME_WAIT timing. Text evidence: Client C and server S have an established TCP connection with RTT=50 ms and MSL=800 ms. After data transfer, C actively requests closure. Measured from C's sending FIN to S, what are the minimum times for C and S, respectively, to enter CLOSED?
+A. 850 ms,50 ms","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute close-handshake and TIME_WAIT timing."
+Q408-2022-CN-040,expand inherited answer key using existing translated option; evidence exact excerpt,"Host H requests Web page news408.html from server S using HTTP/1.1. The page references one image in the same directory. The page size is 1 MSS and the image size is 3 MSS. RTT is 10 ms. Ignore HTTP response-header overhead and TCP-segment transmission delay. DNS resolution is already complete. From H's request to establish the TCP connection until all content is received, what is the minimum time?
+A. 30 ms
+B. 40 ms
+C. 50 ms
+D. 60 ms",,Answer key: B.,Combine TCP establishment and HTTP object-transfer rounds. Text evidence: Host H requests Web page news408.html from server S using HTTP/1.1. The page references one image in the same directory. The page size is 1 MSS and the image size is 3 MSS. RTT is 10 ms. Ignore HTTP response-header overhead and TCP-segment transmission delay. ,"Assistant-proposed reannotation, pending independent human adjudication; not gold. Combine TCP establishment and HTTP object-transfer rounds."
+Q408-2023-DSA-001,expand inherited answer key using existing translated option; evidence exact excerpt,"For a sorted table of length n stored sequentially, which operation has average time complexity O(1)?
+A. Find an element with a specified value.
+B. Insert an element with a specified value.
+C. Delete the ith element (1<=i<=n).
+D. Retrieve the ith element (1<=i<=n).",,Answer key: D.,"Distinguish sequential-array access from insertion, deletion and search costs. Text evidence: For a sorted table of length n stored sequentially, which operation has average time complexity O(1)?
+A. Find an element with a specified value.
+B. Insert an element with a specified value.
+C. Delete the ith element (1<=i<=n).
+D. Retrieve the ith element (1<=i","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish sequential-array access from insertion, deletion and search costs."
+Q408-2023-DSA-002,expand inherited answer key using existing translated option; evidence exact excerpt,"In a nonempty doubly linked list L, insert new node s after the non-tail node p. After executing s->next=p->next; p->next=s;, which additional statement sequence is needed?
+A. s->next->prev=p; s->prev=p;
+B. p->next->prev=s; s->prev=p;
+C. s->prev=s->next->prev; s->next->prev=s;
+D. p->next->prev=s->prev; s->next->prev=p;","Each node has fields prev,data,next; prev points to its immediate predecessor and next to its successor.",Answer key: C.,"Trace predecessor/successor pointer updates. Text evidence: In a nonempty doubly linked list L, insert new node s after the non-tail node p. After executing s->next=p->next; p->next=s;, which additional statement sequence is needed?
+A. s->next->prev=p; s->prev=p;
+B. p->next->prev=s; s->prev=p;
+C. s->prev=s->next->prev; [Context: Each node has fields prev,data,next; prev points to its immediate predecessor and next to its successor.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Trace predecessor/successor pointer updates."
+Q408-2023-DSA-003,expand inherited answer key using existing translated option; evidence exact excerpt,"When sparse matrix M is stored as a table of triples, what data must be stored in addition to that table?
+I. Number of rows of M
+II. Number of rows containing nonzero elements
+III. Number of columns of M
+IV. Number of columns containing nonzero elements
+A. I and III only
+B. I and IV only
+C. II and IV only
+D. I, II, III and IV",,Answer key: A.,"Retrieve dimensions required by sparse-triple storage. Text evidence: When sparse matrix M is stored as a table of triples, what data must be stored in addition to that table?
+I. Number of rows of M
+II. Number of rows containing nonzero elements
+III. Number of columns of M
+IV. Number of columns containing nonzero elements
+A. I a","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve dimensions required by sparse-triple storage."
+Q408-2023-DSA-005,expand inherited answer key using existing translated option; evidence exact excerpt,"A binary tree has the unlabelled shape described below and postorder traversal f,d,b,e,c,a. What is its preorder traversal?
+A. a,e,d,f,b,c
+B. a,c,e,b,d,f
+C. c,a,b,e,f,d
+D. d,f,e,b,a,c",Shape: the root has a left child and a right leaf. The root's left child has two children. Its left child has a right leaf and no left child; its right child is a leaf. All other links are empty. The original shape contains no node labels.,Answer key: A.,"Reconstruct the labeled tree from its shape/postorder and traverse preorder. Text evidence: A binary tree has the unlabelled shape described below and postorder traversal f,d,b,e,c,a. What is its preorder traversal?
+A. a,e,d,f,b,c
+B. a,c,e,b,d,f
+C. c,a,b,e,f,d
+D. d,f,e,b,a,c [Context: Shape: the root has a left child and a right leaf. The root's left child has two children. Its left child has a right leaf and no left child; its right child is]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Reconstruct the labeled tree from its shape/postorder and traverse preorder."
+Q408-2023-DSA-006,expand inherited answer key using existing translated option; evidence exact excerpt,"Every edge in an undirected connected graph G has weight 1. Which algorithms are guaranteed to find shortest paths from a vertex to every other vertex?
+I. Prim
+II. Kruskal
+III. Breadth-first search
+A. I only
+B. III only
+C. I and II only
+D. I, II and III",,Answer key: B.,"Distinguish shortest-path search from spanning-tree construction. Text evidence: Every edge in an undirected connected graph G has weight 1. Which algorithms are guaranteed to find shortest paths from a vertex to every other vertex?
+I. Prim
+II. Kruskal
+III. Breadth-first search
+A. I only
+B. III only
+C. I and II only
+D. I, II and III","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish shortest-path search from spanning-tree construction."
+Q408-2023-DSA-007,expand inherited answer key using existing translated option; evidence exact excerpt,"Which statements about a nonempty B-tree are correct?
+I. Insertion may increase its height.
+II. Deletion necessarily changes a leaf node.
+III. Searching for a key always reaches a leaf.
+IV. A newly inserted key ultimately lies in a leaf.
+A. I only
+B. I and II only
+C. III and IV only
+D. I, II and IV only",,Answer key: B.,"Interpret B-tree insertion, deletion and search invariants. Text evidence: Which statements about a nonempty B-tree are correct?
+I. Insertion may increase its height.
+II. Deletion necessarily changes a leaf node.
+III. Searching for a key always reaches a leaf.
+IV. A newly inserted key ultimately lies in a leaf.
+A. I only
+B. I and II ","Assistant-proposed reannotation, pending independent human adjudication; not gold. Interpret B-tree insertion, deletion and search invariants."
+Q408-2023-DSA-008,expand inherited answer key using existing translated option; evidence exact excerpt,"What is the maximum number of key comparisons in binary search on a sorted sequential table of 600 elements?
+A. 9
+B. 10
+C. 30
+D. 300",,Answer key: B.,"Apply the binary-search comparison bound to 600 elements. Text evidence: What is the maximum number of key comparisons in binary search on a sorted sequential table of 600 elements?
+A. 9
+B. 10
+C. 30
+D. 300","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the binary-search comparison bound to 600 elements."
+Q408-2023-DSA-009,expand inherited answer key using existing translated option; evidence exact excerpt,"An initially empty hash table HT has length 5, H(k)=(k+4)%5 and linear probing. Insert 2022,12,25 in order, then delete key 25. What is the average search length for an unsuccessful search?
+A. 1
+B. 1.6
+C. 1.8
+D. 2.2",,Answer key: C.,"Execute linear probing and unsuccessful-search counting after deletion. Text evidence: An initially empty hash table HT has length 5, H(k)=(k+4)%5 and linear probing. Insert 2022,12,25 in order, then delete key 25. What is the average search length for an unsuccessful search?
+A. 1
+B. 1.6
+C. 1.8
+D. 2.2","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute linear probing and unsuccessful-search counting after deletion."
+Q408-2023-DSA-010,expand inherited answer key using existing translated option; evidence exact excerpt,"Which sorting algorithms are unstable?
+I. Shell sort
+II. Merge sort
+III. Quicksort
+IV. Heapsort
+V. Radix sort
+A. I and II only
+B. II and V only
+C. I, III and IV only
+D. III, IV and V only",,Answer key: C.,"Retrieve stability properties of named standard sorting algorithms. Text evidence: Which sorting algorithms are unstable?
+I. Shell sort
+II. Merge sort
+III. Quicksort
+IV. Heapsort
+V. Radix sort
+A. I and II only
+B. II and V only
+C. I, III and IV only
+D. III, IV and V only","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve stability properties of named standard sorting algorithms."
+Q408-2023-DSA-011,expand inherited answer key using existing translated option,"Quicksort is used for ascending order. After one partition, the sequence is 68,11,70,23,80,77,48,81,93,88. What was that partition's pivot?
+A. 11
+B. 70
+C. 80
+D. 81",,Answer key: D.,"Quicksort is used for ascending order. After one partition, the sequence is 68,11,70,23,80,77,48,81,93,88. What was that partition's pivot?","Codex provisional adjudication, not human gold. Adopt blind proposal: Test each candidate against the partition invariant that all left values are smaller and all right values are larger. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2023-COA-014,expand inherited answer key using existing translated option; evidence exact excerpt,"Float variable x uses IEEE 754 single precision. If its machine representation is 8020 0000H, what is its value?
+A. -2^(-128)
+B. -1.01 x 2^(-127)
+C. -1.01 x 2^(-126)
+D. NaN",,Answer key: A.,"Decode a subnormal IEEE 754 bit pattern. Text evidence: Float variable x uses IEEE 754 single precision. If its machine representation is 8020 0000H, what is its value?
+A. -2^(-128)
+B. -1.01 x 2^(-127)
+C. -1.01 x 2^(-126)
+D. NaN","Assistant-proposed reannotation, pending independent human adjudication; not gold. Decode a subnormal IEEE 754 bit pattern."
+Q408-2023-COA-015,expand inherited answer key using existing translated option; evidence exact excerpt,"A CPU has 30 address lines and uses byte addressing. Main-memory chips fill the entire address space, with RAM:ROM space=3:1. RAM occupies a contiguous low-address region and ROM a contiguous high-address region. What is the ROM address range?
+A. 0000 0000H-0FFF FFFFH
+B. 1000 0000H-2FFF FFFFH
+C. 3000 0000H-3FFF FFFFH
+D. 4000 0000H-4FFF FFFFH",,Answer key: C.,"Partition the address range using the RAM:ROM capacity ratio. Text evidence: A CPU has 30 address lines and uses byte addressing. Main-memory chips fill the entire address space, with RAM:ROM space=3:1. RAM occupies a contiguous low-address region and ROM a contiguous high-address region. What is the ROM address range?
+A. 0000 0000H-0F","Assistant-proposed reannotation, pending independent human adjudication; not gold. Partition the address range using the RAM:ROM capacity ratio."
+Q408-2023-COA-016,expand inherited answer key using existing translated option; evidence exact excerpt,"Variables x,y are int. When x=100,y=200, subtraction x-y sets OF=0 and borrow flag CF=1. When x=10,y=-20, what OF and CF does the same instruction produce?
+A. OF=0,CF=0
+B. OF=0,CF=1
+C. OF=1,CF=0
+D. OF=1,CF=1",,Answer key: B.,"Execute fixed-width subtraction and determine signed/unsigned flags. Text evidence: Variables x,y are int. When x=100,y=200, subtraction x-y sets OF=0 and borrow flag CF=1. When x=10,y=-20, what OF and CF does the same instruction produce?
+A. OF=0,CF=0
+B. OF=0,CF=1
+C. OF=1,CF=0
+D. OF=1,CF=1","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute fixed-width subtraction and determine signed/unsigned flags."
+Q408-2023-COA-017,expand inherited answer key using existing translated option,"An arithmetic instruction has an address field specifying a general-purpose register. That register may hold an operand or an operand address. How does the CPU distinguish them?
+A. Operand addressing mode
+B. Operand encoding
+C. General-register number
+D. General-register contents",,Answer key: A.,An arithmetic instruction has an address field specifying a general-purpose register. That register may hold an operand or an operand address. How does the CPU distinguish them?,"Codex provisional adjudication, not human gold. Adopt blind proposal: Recall that the addressing-mode field specifies whether a register contains the operand or its address. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2023-COA-018,expand inherited answer key using existing translated option; evidence exact excerpt,"A datapath consists of combinational logic (operation components) and sequential logic (state components). Which listed components are operation components?
+I. ALU
+II. PC
+III. GPRs
+IV. Multiplexer (MUX)
+A. I and II only
+B. I and IV only
+C. II and III only
+D. I, II and IV",,Answer key: B.,"Classify state-holding and combinational datapath components. Text evidence: A datapath consists of combinational logic (operation components) and sequential logic (state components). Which listed components are operation components?
+I. ALU
+II. PC
+III. GPRs
+IV. Multiplexer (MUX)
+A. I and II only
+B. I and IV only
+C. II and III only
+D. I","Assistant-proposed reannotation, pending independent human adjudication; not gold. Classify state-holding and combinational datapath components."
+Q408-2023-COA-019,expand inherited answer key using existing translated option; evidence exact excerpt,"A RISC processor has five stages: fetch, decode/operand-read, execute, memory-access, write-back. Forwarding handles data hazards and hardware stalling handles control hazards. During I1-I4, which instructions incur pipeline stalls?
+A. I3 only
+B. I2 and I4 only
+C. I3 and I4 only
+D. I2, I3 and I4 only","Register names S0,S1,S2,S3,t2 denote register numbers.
+I1: add S2,S1,S0 // R[S2]<-R[S1]+R[S0]
+I2: load S3,0(S2) // R[S3]<-M[R[S2]+0]
+I3: beq t2,S3,L1 // if R[t2]=R[S3], jump to L1
+I4: addi t2,t2,20 // R[t2]<-R[t2]+20
+I5: L1: ...",Answer key: C.,"Trace instruction dependencies against forwarding and control timing. Text evidence: A RISC processor has five stages: fetch, decode/operand-read, execute, memory-access, write-back. Forwarding handles data hazards and hardware stalling handles control hazards. During I1-I4, which instructions incur pipeline stalls?
+A. I3 only
+B. I2 and I4 onl [Context: Register names S0,S1,S2,S3,t2 denote register numbers.
+I1: add S2,S1,S0 // R[S2]<-R[S1]+R[S0]
+I2: load S3,0(S2) // R[S3]<-M[R[S2]+0]
+I3: beq t2,S3,L1 // if R[t2]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Trace instruction dependencies against forwarding and control timing."
+Q408-2023-COA-020,expand inherited answer key using existing translated option; evidence exact excerpt,"A 64-bit memory bus has clock rate 1 GHz. Transferring one datum or address takes one clock cycle; burst transfer is unsupported. Main memory takes 6 ns to prepare each 64-bit datum. With 32 B memory blocks, how long does reading one block take?
+A. 8 ns
+B. 11 ns
+C. 26 ns
+D. 32 ns",,Answer key: D.,"Combine repeated bus address, preparation and data cycles. Text evidence: A 64-bit memory bus has clock rate 1 GHz. Transferring one datum or address takes one clock cycle; burst transfer is unsupported. Main memory takes 6 ns to prepare each 64-bit datum. With 32 B memory blocks, how long does reading one block take?
+A. 8 ns
+B. 11 ","Assistant-proposed reannotation, pending independent human adjudication; not gold. Combine repeated bus address, preparation and data cycles."
+Q408-2023-OS-023,expand inherited answer key using existing translated option; evidence exact excerpt,"Compared with a monolithic-kernel OS, which features does a microkernel OS have?
+I. Better performance
+II. Higher reliability
+III. Higher security
+IV. Greater extensibility
+A. II and IV only
+B. I, II and III only
+C. I, III and IV only
+D. II, III and IV only",,Answer key: D.,"Compare microkernel structure with monolithic-kernel properties. Text evidence: Compared with a monolithic-kernel OS, which features does a microkernel OS have?
+I. Better performance
+II. Higher reliability
+III. Higher security
+IV. Greater extensibility
+A. II and IV only
+B. I, II and III only
+C. I, III and IV only
+D. II, III and IV only","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compare microkernel structure with monolithic-kernel properties."
+Q408-2023-OS-024,remove standalone boilerplate; format existing inline choices as A-D; expand inherited answer key using existing translated option; evidence exact excerpt,"Which data structure is most suitable for an interrupt vector table: array, queue, singly linked list or doubly linked list?",No additional shared context is required; the question is interpreted as a standalone assessment item.,"Official answer key from the 2023 408 answer/explanation PDF, Question 24: A.","Relate vector-indexed interrupt lookup to array access. Text evidence: Which data structure is most suitable for an interrupt vector table: array, queue, singly linked list or doubly linked list? [Context: No additional shared context is required; the question is interpreted as a standalone assessment item.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate vector-indexed interrupt lookup to array access."
+Q408-2023-OS-026,expand inherited answer key using existing translated option; evidence exact excerpt,"Completion of which operation causes the CPU to switch from kernel mode to user mode?
+A. Blocking a process
+B. Performing CPU scheduling
+C. Waking a process
+D. Executing a system call",,"Answer key only (provided 2023 answer PDF, Question 026): D.","Identify the operation boundary returning from kernel to user execution. Text evidence: Completion of which operation causes the CPU to switch from kernel mode to user mode?
+A. Blocking a process
+B. Performing CPU scheduling
+C. Waking a process
+D. Executing a system call","Assistant-proposed reannotation, pending independent human adjudication; not gold. Identify the operation boundary returning from kernel to user execution."
+Q408-2023-OS-027,expand inherited answer key using existing translated option; evidence exact excerpt,"Which event caused by, or operation performed by, the current thread may change that thread from the running state to the ready state?
+A. Keyboard input
+B. A page-fault exception
+C. Voluntarily yielding the CPU
+D. Executing a semaphore wait() operation",,"Answer key only (provided 2023 answer PDF, Question 027): C.","Distinguish voluntary yield from blocking events. Text evidence: Which event caused by, or operation performed by, the current thread may change that thread from the running state to the ready state?
+A. Keyboard input
+B. A page-fault exception
+C. Voluntarily yielding the CPU
+D. Executing a semaphore wait() operation","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish voluntary yield from blocking events."
+Q408-2023-OS-028,expand inherited answer key using existing translated option; evidence exact excerpt,"For a system using virtual memory management, which statement about a process's virtual address space is incorrect?
+A. Each process has its own independent virtual address space.
+B. The malloc() function in C returns a virtual address.
+C. A process may have different access permissions for its data segment and code segment.
+D. The size of the virtual address space is determined by the sizes of memory and disk.",,"Answer key only (provided 2023 answer PDF, Question 028): D.","Distinguish virtual address-space size from physical/backing capacity. Text evidence: For a system using virtual memory management, which statement about a process's virtual address space is incorrect?
+A. Each process has its own independent virtual address space.
+B. The malloc() function in C returns a virtual address.
+C. A process may have di","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish virtual address-space size from physical/backing capacity."
+Q408-2023-OS-029,expand inherited answer key using existing translated option; evidence exact excerpt,"Processes P1, P2 and P3 enter the ready queue at the times listed below. A larger priority value means a higher priority. The system uses preemptive priority-based CPU scheduling. Scheduling starts at 0 ms. What is the average turnaround time of P1, P2 and P3?
+A. 60 ms
+B. 61 ms
+C. 70 ms
+D. 71 ms","Process | Ready-queue arrival time | Priority | CPU execution time
+P1 | 0 ms | 1 | 60 ms
+P2 | 20 ms | 10 | 42 ms
+P3 | 30 ms | 100 | 13 ms","Answer key only (provided 2023 answer PDF, Question 029): B.","Simulate preemptive dispatches and average turnaround times. Text evidence: Processes P1, P2 and P3 enter the ready queue at the times listed below. A larger priority value means a higher priority. The system uses preemptive priority-based CPU scheduling. Scheduling starts at 0 ms. What is the average turnaround time of P1, P2 and P3? [Context: Process | Ready-queue arrival time | Priority | CPU execution time
+P1 | 0 ms | 1 | 60 ms
+P2 | 20 ms | 10 | 42 ms
+P3 | 30 ms | 100 | 13 ms]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Simulate preemptive dispatches and average turnaround times."
+Q408-2023-OS-030,expand inherited answer key using existing translated option; evidence exact excerpt,"Processes R and S share data named data. The page numbers containing data in R and S are p1 and p2, respectively, and the corresponding page-frame numbers are f1 and f2. Which statement is correct?
+A. p1 and p2 must be equal, and f1 and f2 must be equal.
+B. p1 and p2 must be equal, but f1 and f2 need not be equal.
+C. p1 and p2 need not be equal, but f1 and f2 must be equal.
+D. Neither p1 and p2 nor f1 and f2 must be equal.",,"Answer key only (provided 2023 answer PDF, Question 030): C.","Distinguish per-process virtual mappings from shared physical frames. Text evidence: Processes R and S share data named data. The page numbers containing data in R and S are p1 and p2, respectively, and the corresponding page-frame numbers are f1 and f2. Which statement is correct?
+A. p1 and p2 must be equal, and f1 and f2 must be equal.
+B. p1","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish per-process virtual mappings from shared physical frames."
+Q408-2023-OS-031,expand inherited answer key using existing translated option; evidence exact excerpt,"File F is opened and accessed only by process P. When P closes F, which operation must the file system perform?
+A. Delete the directory entry for F from the directory.
+B. Release the memory space occupied by F's inode.
+C. Release the external-storage space occupied by F's inode.
+D. Decrease the link count in F's on-disk inode by 1.",,"Answer key only (provided 2023 answer PDF, Question 031): B.","Distinguish closing the last open file from unlinking its persistent inode. Text evidence: File F is opened and accessed only by process P. When P closes F, which operation must the file system perform?
+A. Delete the directory entry for F from the directory.
+B. Release the memory space occupied by F's inode.
+C. Release the external-storage space occ","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish closing the last open file from unlinking its persistent inode."
+Q408-2023-OS-032,expand inherited answer key using existing translated option; evidence exact excerpt,"Which factors must be considered in device allocation?
+I. Device type
+II. Device access permissions
+III. Device occupancy state
+IV. The mapping between logical and physical devices
+A. I and II only
+B. II and III only
+C. III and IV only
+D. I, II, III and IV",,"Answer key only (provided 2023 answer PDF, Question 032): D.","Retrieve factors considered in device allocation. Text evidence: Which factors must be considered in device allocation?
+I. Device type
+II. Device access permissions
+III. Device occupancy state
+IV. The mapping between logical and physical devices
+A. I and II only
+B. II and III only
+C. III and IV only
+D. I, II, III and IV","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve factors considered in device allocation."
+Q408-2023-CN-033,expand inherited answer key using existing translated option; evidence exact excerpt,"In the packet-switched network below, H1 sends H2 a file of size 1 MB using packets of length 1000 B. Both links have bandwidth 100 Mbps and a delay-bandwidth product of 1000 bits (one-way propagation delay multiplied by bandwidth). From the instant H1 starts transmitting to the instant H2 receives all file data, what is the minimum time required? Here M = 10^6.
+A. 80.02 ms
+B. 80.08 ms
+C. 80.09 ms
+D. 80.10 ms",Topology: H1 -- link L1 -- router R -- link L2 -- H2. Both links have the bandwidth and delay-bandwidth product specified in the question.,"Answer key only (provided 2023 answer PDF, Question 033): D.","Calculate store-and-forward pipeline timing and propagation delay. Text evidence: In the packet-switched network below, H1 sends H2 a file of size 1 MB using packets of length 1000 B. Both links have bandwidth 100 Mbps and a delay-bandwidth product of 1000 bits (one-way propagation delay multiplied by bandwidth). From the instant H1 starts  [Context: Topology: H1 -- link L1 -- router R -- link L2 -- H2. Both links have the bandwidth and delay-bandwidth product specified in the question.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Calculate store-and-forward pipeline timing and propagation delay."
+Q408-2023-CN-034,expand inherited answer key using existing translated option; evidence exact excerpt,"An ideal noiseless channel has bandwidth 4 MHz and uses QAM. If its maximum data rate is 48 Mbps, which modulation scheme is used?
+A. QAM-16
+B. QAM-32
+C. QAM-64
+D. QAM-128",,Answer key: C.,"Apply the noiseless-channel formula to infer modulation alphabet size. Text evidence: An ideal noiseless channel has bandwidth 4 MHz and uses QAM. If its maximum data rate is 48 Mbps, which modulation scheme is used?
+A. QAM-16
+B. QAM-32
+C. QAM-64
+D. QAM-128","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the noiseless-channel formula to infer modulation alphabet size."
+Q408-2023-CN-035,expand inherited answer key using existing translated option; evidence exact excerpt,"The same channel carries data using stop-and-wait, GBN, and SR (with equal send and receive windows), respectively. Frame lengths are equal, ACK length is ignored, and sequence numbers use 3 bits. If their maximum sender channel utilizations are U1,U2,U3, which relation holds?
+A. U1<=U2<=U3
+B. U1<=U3<=U2
+C. U2<=U3<=U1
+D. U3<=U2<=U1",,Answer key: B.,"Compare feasible window limits and their utilization bounds. Text evidence: The same channel carries data using stop-and-wait, GBN, and SR (with equal send and receive windows), respectively. Frame lengths are equal, ACK length is ignored, and sequence numbers use 3 bits. If their maximum sender channel utilizations are U1,U2,U3, whic","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compare feasible window limits and their utilization bounds."
+Q408-2023-CN-036,expand inherited answer key using existing translated option; evidence exact excerpt,"The contention slot time of a 10BaseT Ethernet is 51.2 microseconds. A network adapter experiences four consecutive collisions while transmitting a frame. Under binary exponential backoff, what is the longest time it may wait before attempting to retransmit the frame?
+A. 51.2 microseconds
+B. 204.8 microseconds
+C. 768 microseconds
+D. 819.2 microseconds",,"Answer key only (provided 2023 answer PDF, Question 036): C.","Apply the collision-count exponential-backoff limit. Text evidence: The contention slot time of a 10BaseT Ethernet is 51.2 microseconds. A network adapter experiences four consecutive collisions while transmitting a frame. Under binary exponential backoff, what is the longest time it may wait before attempting to retransmit th","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the collision-count exponential-backoff limit."
+Q408-2023-CN-037,expand inherited answer key using existing translated option; evidence exact excerpt,"A sends data to B using CRC with generator G(x)=x^4+x+1 (binary 10011). Which received bit string passes the CRC check as having no detected transmission error?
+A. 1 0111 0000
+B. 1 0111 0100
+C. 1 0111 1000
+D. 1 0111 1100",,Answer key: D.,"Execute polynomial remainder checks on candidate CRC words. Text evidence: A sends data to B using CRC with generator G(x)=x^4+x+1 (binary 10011). Which received bit string passes the CRC check as having no detected transmission error?
+A. 1 0111 0000
+B. 1 0111 0100
+C. 1 0111 1000
+D. 1 0111 1100","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute polynomial remainder checks on candidate CRC words."
+Q408-2023-CN-038,expand inherited answer key using existing translated option; evidence exact excerpt,"Router R2 performs NAT. If H sends an IP packet to the Internet, what is its source IP after R2 forwards it?
+A. 195.123.0.33
+B. 195.123.0.35
+C. 192.168.0.1
+D. 192.168.0.3",Topology: Internet--R1--R2--H. R1's interface toward R2 is 195.123.0.34/30. R2's LAN interface is 192.168.0.1. H has IP 192.168.0.3. R2 is marked NAT.,Answer key: A.,"Determine the translated source address from NAT topology. Text evidence: Router R2 performs NAT. If H sends an IP packet to the Internet, what is its source IP after R2 forwards it?
+A. 195.123.0.33
+B. 195.123.0.35
+C. 192.168.0.1
+D. 192.168.0.3 [Context: Topology: Internet--R1--R2--H. R1's interface toward R2 is 195.123.0.34/30. R2's LAN interface is 192.168.0.1. H has IP 192.168.0.3. R2 is marked NAT.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Determine the translated source address from NAT topology."
+Q408-2023-CN-039,expand inherited answer key using existing translated option; evidence exact excerpt,"For the subnet containing host 168.16.84.24/20, what are the smallest and largest assignable IP addresses?
+A. 168.16.80.1,168.16.84.254
+B. 168.16.80.1,168.16.95.254
+C. 168.16.84.1,168.16.84.254
+D. 168.16.84.1,168.16.95.254",,Answer key: B.,"Compute subnet host-range boundaries. Text evidence: For the subnet containing host 168.16.84.24/20, what are the smallest and largest assignable IP addresses?
+A. 168.16.80.1,168.16.84.254
+B. 168.16.80.1,168.16.95.254
+C. 168.16.84.1,168.16.84.254
+D. 168.16.84.1,168.16.95.254","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute subnet host-range boundaries."
+Q408-2023-CN-040,expand inherited answer key using existing translated option; evidence exact excerpt,"Which statements about IPv4 and IPv6 are correct?
+I. IPv6's address space is 96 times IPv4's.
+II. IPv4 headers and IPv6 basic headers both have variable lengths.
+III. Dual-stack and tunnelling can support the IPv4-to-IPv6 transition.
+IV. IPv6 Hop-Limit is equivalent to IPv4 TTL.
+A. I and II only
+B. I and IV only
+C. II and III only
+D. III and IV only",,Answer key: D.,"Distinguish address-space cardinality, headers and transition mechanisms. Text evidence: Which statements about IPv4 and IPv6 are correct?
+I. IPv6's address space is 96 times IPv4's.
+II. IPv4 headers and IPv6 basic headers both have variable lengths.
+III. Dual-stack and tunnelling can support the IPv4-to-IPv6 transition.
+IV. IPv6 Hop-Limit is equi","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish address-space cardinality, headers and transition mechanisms."
+Q408-2021-DSA-041a,evidence exact excerpt,Explain the basic design idea for IsExistEL(MGraph G).,"G is an undirected connected graph with vertex set V and edge set E, |E|>0. If the number of odd-degree vertices is even and no greater than 2, G has a path containing all edges with length |E| (an EL path). G uses this adjacency-matrix type:
+typedef struct {
+ int numVertices, numEdges; // actual vertex and edge counts
+ char VerticesList[MAXV]; // vertex table; MAXV is predefined
+ int Edge[MAXV][MAXV]; // adjacency matrix
+} MGraph;
+Design int IsExistEL(MGraph G), returning 1 if an EL path exists and 0 otherwise.","Summary of the supplied solution: For every vertex, count the nonzero entries in its adjacency-matrix row (or column) to obtain its degree. Count the odd-degree vertices. Return 1 if that count is 0 or 2, and 0 otherwise.","Construct a graph-degree procedure satisfying the EL-path predicate. Text evidence: Explain the basic design idea for IsExistEL(MGraph G). [Context: G is an undirected connected graph with vertex set V and edge set E, |E|>0. If the number of odd-degree vertices is even and no greater than 2, G has a path con]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Construct a graph-degree procedure satisfying the EL-path predicate."
+Q408-2021-DSA-041b,evidence exact excerpt,"Describe IsExistEL(MGraph G) in C or C++ based on your design, with comments at key points.","G is an undirected connected graph with vertex set V and edge set E, |E|>0. If the number of odd-degree vertices is even and no greater than 2, G has a path containing all edges with length |E| (an EL path). G uses this adjacency-matrix type:
+typedef struct {
+ int numVertices, numEdges; // actual vertex and edge counts
+ char VerticesList[MAXV]; // vertex table; MAXV is predefined
+ int Edge[MAXV][MAXV]; // adjacency matrix
+} MGraph;
+Design int IsExistEL(MGraph G), returning 1 if an EL path exists and 0 otherwise.","Transcription of the supplied implementation (comments translated):
+int IsExistEL(MGraph G) {
+ int degree,i,j,count=0;
+ for(i=0;i<G.numVertices;i++) {
+  degree=0;
+  for(j=0;j<G.numVertices;j++) degree+=G.Edge[i][j]; // vertex degree
+  if(degree%2!=0) count++; // count odd-degree vertices
+ }
+ if(count==0 || count==2) return 1; // EL path exists
+ else return 0;
+}","Produce a complete C/C++ implementation using the given graph type. Text evidence: Describe IsExistEL(MGraph G) in C or C++ based on your design, with comments at key points. [Context: G is an undirected connected graph with vertex set V and edge set E, |E|>0. If the number of odd-degree vertices is even and no greater than 2, G has a path con]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Produce a complete C/C++ implementation using the given graph type."
+Q408-2021-DSA-041c,evidence exact excerpt,State the time and auxiliary-space complexities of your IsExistEL algorithm.,"G is an undirected connected graph with vertex set V and edge set E, |E|>0. If the number of odd-degree vertices is even and no greater than 2, G has a path containing all edges with length |E| (an EL path). G uses this adjacency-matrix type:
+typedef struct {
+ int numVertices, numEdges; // actual vertex and edge counts
+ char VerticesList[MAXV]; // vertex table; MAXV is predefined
+ int Edge[MAXV][MAXV]; // adjacency matrix
+} MGraph;
+Design int IsExistEL(MGraph G), returning 1 if an EL path exists and 0 otherwise.","Summary of the supplied solution: Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1).","Count matrix traversal work and auxiliary state in the chosen procedure. Text evidence: State the time and auxiliary-space complexities of your IsExistEL algorithm. [Context: G is an undirected connected graph with vertex set V and edge set E, |E|>0. If the number of odd-degree vertices is even and no greater than 2, G has a path con]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Count matrix traversal work and auxiliary state in the chosen procedure."
+Q408-2021-DSA-042a,evidence exact excerpt,"Given int a[]={25,-10,25,10,11,19}, b[6]; what does b contain after cmpCountSort(a,b,6)?","The sorting algorithm is:
+void cmpCountSort(int a[],int b[],int n) {
+ int i,j,*count;
+ count=(int *)malloc(sizeof(int)*n);
+ // C++ alternative printed in source: count=new int[n];
+ for(i=0;i<n;i++) count[i]=0;
+ for(i=0;i<n-1;i++)
+  for(j=i+1;j<n;j++)
+   if(a[i]<a[j]) count[j]++;
+   else count[i]++;
+ for(i=0;i<n;i++) b[count[i]]=a[i];
+ free(count);
+ // C++ alternative printed in source: delete count;
+}
+The C version is transcribed as printed; the C++ deletion comment is not silently corrected.","The supplied answer gives b[6]={-10,10,11,19,25,25}.","Execute the supplied comparison-count sorting code on six values. Text evidence: Given int a[]={25,-10,25,10,11,19}, b[6]; what does b contain after cmpCountSort(a,b,6)? [Context: The sorting algorithm is:
+void cmpCountSort(int a[],int b[],int n) {
+ int i,j,*count;
+ count=(int *)malloc(sizeof(int)*n);
+ // C++ alternative printed in source]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute the supplied comparison-count sorting code on six values."
+Q408-2021-DSA-042b,evidence exact excerpt,"If a contains n elements, how many element-to-element comparisons are performed during this algorithm?","The sorting algorithm is:
+void cmpCountSort(int a[],int b[],int n) {
+ int i,j,*count;
+ count=(int *)malloc(sizeof(int)*n);
+ // C++ alternative printed in source: count=new int[n];
+ for(i=0;i<n;i++) count[i]=0;
+ for(i=0;i<n-1;i++)
+  for(j=i+1;j<n;j++)
+   if(a[i]<a[j]) count[j]++;
+   else count[i]++;
+ for(i=0;i<n;i++) b[count[i]]=a[i];
+ free(count);
+ // C++ alternative printed in source: delete count;
+}
+The C version is transcribed as printed; the C++ deletion comment is not silently corrected.","The supplied solution sums (n-1)+(n-2)+...+1, giving n(n-1)/2 comparisons.","Derive comparison count by summing nested-loop iterations. Text evidence: If a contains n elements, how many element-to-element comparisons are performed during this algorithm? [Context: The sorting algorithm is:
+void cmpCountSort(int a[],int b[],int n) {
+ int i,j,*count;
+ count=(int *)malloc(sizeof(int)*n);
+ // C++ alternative printed in source]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Derive comparison count by summing nested-loop iterations."
+Q408-2021-DSA-042c,evidence exact excerpt,"Is the algorithm stable? If yes, explain why; otherwise modify it to become stable.","The sorting algorithm is:
+void cmpCountSort(int a[],int b[],int n) {
+ int i,j,*count;
+ count=(int *)malloc(sizeof(int)*n);
+ // C++ alternative printed in source: count=new int[n];
+ for(i=0;i<n;i++) count[i]=0;
+ for(i=0;i<n-1;i++)
+  for(j=i+1;j<n;j++)
+   if(a[i]<a[j]) count[j]++;
+   else count[i]++;
+ for(i=0;i<n;i++) b[count[i]]=a[i];
+ free(count);
+ // C++ alternative printed in source: delete count;
+}
+The C version is transcribed as printed; the C++ deletion comment is not silently corrected.","The supplied solution states that it is not stable. Replace if(a[i]<a[j]) with if(a[i]<=a[j]), retaining count[j]++ in the true branch and count[i]++ otherwise. With strict <, equal elements cause the earlier element's count to increase, putting it after the later element. Using <= preserves their original relative order.","Judge stability using preservation of equal-key order and repair the comparator. Text evidence: Is the algorithm stable? If yes, explain why; otherwise modify it to become stable. [Context: The sorting algorithm is:
+void cmpCountSort(int a[],int b[],int n) {
+ int i,j,*count;
+ count=(int *)malloc(sizeof(int)*n);
+ // C++ alternative printed in source]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Judge stability using preservation of equal-key order and repair the comparator."
+Q408-2021-COA-043a,evidence exact excerpt,"What is the ALU width? How many bytes of main memory can be addressed? How many bits should the instruction register, MAR and MDR have, respectively?","Computer M has a 16-bit word, byte addressing, a 20-bit system address bus and an 8-bit data bus. Instructions have fixed length 16 bits.
+Formats, from most to least significant bits:
+R: 000000 (6 bits) | rs (2) | rt (2) | rd (2) | op1 (4); operation R[rd] <- R[rs] op1 R[rt].
+I: op2 (6) | rs (2) | rt (2) | imm (6); includes ALU, conditional-branch and memory-access instructions.
+J: op3 (6) | target (10); operation PC's low 10 bits <- target.
+op1,op2,op3 are operation codes; rs,rt,rd are general-register numbers; R[] denotes register contents; imm is an immediate; target is a branch-target address field.",Summary of the supplied solution: ALU=16 bits; addressable memory=2^20 bytes (1 MB); instruction register=16 bits; MAR=20 bits; MDR=8 bits.,"Derive component widths and addressable capacity from the architecture. Text evidence: What is the ALU width? How many bytes of main memory can be addressed? How many bits should the instruction register, MAR and MDR have, respectively? [Context: Computer M has a 16-bit word, byte addressing, a 20-bit system address bus and an 8-bit data bus. Instructions have fixed length 16 bits.
+Formats, from most to ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Derive component widths and addressable capacity from the architecture."
+Q408-2021-COA-043b,evidence exact excerpt,How many operations can the R format define at most? How many can the I and J formats define in total? What is the maximum number of general-purpose registers?,"Computer M has a 16-bit word, byte addressing, a 20-bit system address bus and an 8-bit data bus. Instructions have fixed length 16 bits.
+Formats, from most to least significant bits:
+R: 000000 (6 bits) | rs (2) | rt (2) | rd (2) | op1 (4); operation R[rd] <- R[rs] op1 R[rt].
+I: op2 (6) | rs (2) | rt (2) | imm (6); includes ALU, conditional-branch and memory-access instructions.
+J: op3 (6) | target (10); operation PC's low 10 bits <- target.
+op1,op2,op3 are operation codes; rs,rt,rd are general-register numbers; R[] denotes register contents; imm is an immediate; target is a branch-target address field.","Summary of the supplied solution: R has 2^4=16 operations. I and J share the six-bit opcode space, excluding prefix 000000 reserved for R, so together they allow 2^6-1=63 operations. Two-bit register numbers allow four general-purpose registers.","Allocate opcode space and decode register-index widths. Text evidence: How many operations can the R format define at most? How many can the I and J formats define in total? What is the maximum number of general-purpose registers? [Context: Computer M has a 16-bit word, byte addressing, a 20-bit system address bus and an 8-bit data bus. Instructions have fixed length 16 bits.
+Formats, from most to ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Allocate opcode space and decode register-index widths."
+Q408-2021-COA-043d,evidence exact excerpt,"For an I-format memory-access instruction whose imm displacement is signed, should imm be zero-extended or sign-extended for address calculation?","Computer M has a 16-bit word, byte addressing, a 20-bit system address bus and an 8-bit data bus. Instructions have fixed length 16 bits.
+Formats, from most to least significant bits:
+R: 000000 (6 bits) | rs (2) | rt (2) | rd (2) | op1 (4); operation R[rd] <- R[rs] op1 R[rt].
+I: op2 (6) | rs (2) | rt (2) | imm (6); includes ALU, conditional-branch and memory-access instructions.
+J: op3 (6) | target (10); operation PC's low 10 bits <- target.
+op1,op2,op3 are operation codes; rs,rt,rd are general-register numbers; R[] denotes register contents; imm is an immediate; target is a branch-target address field.","Summary of the supplied solution: Sign-extend imm, because the displacement is a signed integer.","Relate signed displacement semantics to sign extension. Text evidence: For an I-format memory-access instruction whose imm displacement is signed, should imm be zero-extended or sign-extended for address calculation? [Context: Computer M has a 16-bit word, byte addressing, a 20-bit system address bus and an 8-bit data bus. Instructions have fixed length 16 bits.
+Formats, from most to ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate signed displacement semantics to sign extension."
+Q408-2021-COA-043e,evidence exact excerpt,Which of the given formats can be used for an unconditional branch instruction?,"Computer M has a 16-bit word, byte addressing, a 20-bit system address bus and an 8-bit data bus. Instructions have fixed length 16 bits.
+Formats, from most to least significant bits:
+R: 000000 (6 bits) | rs (2) | rt (2) | rd (2) | op1 (4); operation R[rd] <- R[rs] op1 R[rt].
+I: op2 (6) | rs (2) | rt (2) | imm (6); includes ALU, conditional-branch and memory-access instructions.
+J: op3 (6) | target (10); operation PC's low 10 bits <- target.
+op1,op2,op3 are operation codes; rs,rt,rd are general-register numbers; R[] denotes register contents; imm is an immediate; target is a branch-target address field.","Summary of the supplied solution: Use J format, writing target into the low 10 bits of PC.","Identify the instruction format whose defined behavior writes PC. Text evidence: Which of the given formats can be used for an unconditional branch instruction? [Context: Computer M has a 16-bit word, byte addressing, a 20-bit system address bus and an 8-bit data bus. Instructions have fixed length 16 bits.
+Formats, from most to ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Identify the instruction format whose defined behavior writes PC."
+Q408-2021-COA-044a,evidence exact excerpt,Which virtual-address bits represent the virtual page number and which represent the page offset?,"Computer M has a 24-bit physical main-memory address, byte addressing, 30-bit virtual addresses and 4 KB pages. The TLB is 2-way set associative, has 8 sets and uses LRU replacement.",Official reference-answer translation/summary: A 4 KB page has a 12-bit offset. Thus virtual-address bits A29–A12 are the 18-bit virtual page number and A11–A0 are the page offset.,"Compute page offset width and assign the virtual-address bit fields. Text evidence: Which virtual-address bits represent the virtual page number and which represent the page offset? [Context: Computer M has a 24-bit physical main-memory address, byte addressing, 30-bit virtual addresses and 4 KB pages. The TLB is 2-way set associative, has 8 sets and]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute page offset width and assign the virtual-address bit fields."
+Q408-2021-COA-044b,evidence exact excerpt,"When accessing the TLB, the high part of the virtual page number is the tag and the low part is the TLB set index. Which bits of M's virtual address form the tag and which form the set index?","M has 24-bit byte-addressed physical addresses and 30-bit virtual addresses, with 4 KB pages. The TLB is two-way set-associative, has eight sets and uses LRU replacement. For TLB access, the high part of the VPN is explicitly used as the tag and the low part as the set index.","Summary of the supplied solution: The high 15 virtual-address bits form the TLB tag. The following 3 bits form the set index (equivalently, the low 3 bits of the 18-bit VPN); the remaining low 12 bits are the page offset.","Compute TLB set-index and tag widths. Text evidence: When accessing the TLB, the high part of the virtual page number is the tag and the low part is the TLB set index. Which bits of M's virtual address form the tag and which form the set index? [Context: M has 24-bit byte-addressed physical addresses and 30-bit virtual addresses, with 4 KB pages. The TLB is two-way set-associative, has eight sets and uses LRU re]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute TLB set-index and tag widths."
+Q408-2021-COA-044c,evidence exact excerpt,"Starting with an empty TLB, the virtual-page-number access sequence is 10, 12, 16, 7, 26, 4, 12, 20. Which page's TLB entry is evicted? Explain using LRU.","Computer M has a 24-bit physical main-memory address, byte addressing, 30-bit virtual addresses and 4 KB pages. The TLB is 2-way set associative, has 8 sets and uses LRU replacement.","Official reference-answer translation/summary: The entry for virtual page 4 is evicted. The set index is VPN mod 8; set 4 receives pages 12, 4, 12 and 20. Under 2-way LRU, page 4 is least recently used when page 20 is inserted.","Execute two-way set-associative LRU on the reference stream. Text evidence: Starting with an empty TLB, the virtual-page-number access sequence is 10, 12, 16, 7, 26, 4, 12, 20. Which page's TLB entry is evicted? Explain using LRU. [Context: Computer M has a 24-bit physical main-memory address, byte addressing, 30-bit virtual addresses and 4 KB pages. The TLB is 2-way set associative, has 8 sets and]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute two-way set-associative LRU on the reference stream."
+Q408-2021-OS-045a,evidence exact excerpt,Why must accesses to semaphore S inside wait() and signal() execute mutually exclusively?,An integer semaphore S is operated on by wait(S) and signal(S). The source paper shows two proposed implementations using interrupt-disable/enable instructions to protect access to S.,Official reference-answer translation/summary: S is a shared variable that may be read and written by multiple processes. Mutual exclusion prevents concurrent operations from corrupting its value or violating semaphore semantics.,Explain the causal need for atomic access to shared semaphore state. Text evidence: Why must accesses to semaphore S inside wait() and signal() execute mutually exclusively? [Context: An integer semaphore S is operated on by wait(S) and signal(S). The source paper shows two proposed implementations using interrupt-disable/enable instructions ],"Assistant-proposed reannotation, pending independent human adjudication; not gold. Explain the causal need for atomic access to shared semaphore state."
+Q408-2021-OS-045c,evidence exact excerpt,Can user programs use interrupt-disable/enable instructions to implement mutual exclusion for a critical section? Why?,An integer semaphore S is operated on by wait(S) and signal(S). The source paper shows two proposed implementations using interrupt-disable/enable instructions to protect access to S.,"Official reference-answer translation/summary: No. Enabling and disabling interrupts are privileged instructions and can only be executed in kernel mode, not user mode.",Relate user privilege restrictions to interrupt-control instructions. Text evidence: Can user programs use interrupt-disable/enable instructions to implement mutual exclusion for a critical section? Why? [Context: An integer semaphore S is operated on by wait(S) and signal(S). The source paper shows two proposed implementations using interrupt-disable/enable instructions ],"Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate user privilege restrictions to interrupt-control instructions."
+Q408-2021-CN-047b,evidence exact excerpt,"If S's switching table entries have the form <MAC address, port>, what are its contents at t1?","Ethernet switch S connects to router R and the Internet. Connections and addresses:
+S port 1: local DNS server, IP 192.168.1.126/25, MAC 00-11-22-33-44-bb.
+S port 2: R's LAN interface, IP 192.168.1.1/25, MAC 00-11-22-33-44-aa.
+S port 3: H2, IP 192.168.1.3/25, MAC 00-11-22-33-44-dd.
+S port 4: H1, IP 192.168.1.2/25, MAC 00-11-22-33-44-cc.
+The Web server www.abc.com is on the Internet beyond R. At t0, H1's ARP table and S's switching table are empty. H1 uses its browser to visit www.abc.com by domain name. At t1 (t1>t0), S first receives an Ethernet frame encapsulating an HTTP request. No traffic unrelated to this Web visit occurs from t0 to t1.","The supplied solution gives three entries:
+<00-11-22-33-44-cc,4>
+<00-11-22-33-44-bb,1>
+<00-11-22-33-44-aa,2>
+H2 sends no traffic in this exchange, so its MAC is not learned.","Infer which devices transmit before t1 and hence which MACs are learned. Text evidence: If S's switching table entries have the form <MAC address, port>, what are its contents at t1? [Context: Ethernet switch S connects to router R and the Internet. Connections and addresses:
+S port 1: local DNS server, IP 192.168.1.126/25, MAC 00-11-22-33-44-bb.
+S po]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Infer which devices transmit before t1 and hence which MACs are learned."
+Q408-2021-CN-047c,evidence exact excerpt,"From t0 to t1, what is the minimum number of frames related to this Web visit that H2 receives? What type are they and what is their destination MAC address?","Ethernet switch S connects to router R and the Internet. Connections and addresses:
+S port 1: local DNS server, IP 192.168.1.126/25, MAC 00-11-22-33-44-bb.
+S port 2: R's LAN interface, IP 192.168.1.1/25, MAC 00-11-22-33-44-aa.
+S port 3: H2, IP 192.168.1.3/25, MAC 00-11-22-33-44-dd.
+S port 4: H1, IP 192.168.1.2/25, MAC 00-11-22-33-44-cc.
+The Web server www.abc.com is on the Internet beyond R. At t0, H1's ARP table and S's switching table are empty. H1 uses its browser to visit www.abc.com by domain name. At t1 (t1>t0), S first receives an Ethernet frame encapsulating an HTTP request. No traffic unrelated to this Web visit occurs from t0 to t1.",The supplied solution gives at least two Ethernet frames encapsulating ARP queries: one to resolve the local DNS server's MAC and one to resolve the router's MAC. Both have destination FF-FF-FF-FF-FF-FF.,"Infer broadcasts received by an otherwise idle switch port. Text evidence: From t0 to t1, what is the minimum number of frames related to this Web visit that H2 receives? What type are they and what is their destination MAC address? [Context: Ethernet switch S connects to router R and the Internet. Connections and addresses:
+S port 1: local DNS server, IP 192.168.1.126/25, MAC 00-11-22-33-44-bb.
+S po]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Infer broadcasts received by an otherwise idle switch port."
+Q408-2022-DSA-041a,evidence exact excerpt,Give the basic design idea for an efficient algorithm that returns true if T is a BST and false otherwise.,A non-empty binary tree T contains positive integer node values and is stored sequentially in an array SqBiTNode. The root is at index 0; the left child of index i is at 2i+1 and the right child at 2i+2; absent nodes are represented by -1. Determine whether T is a binary search tree (BST).,"Official reference-answer translation/summary: The official solution 1 uses inorder traversal: a BST's inorder sequence is strictly increasing. Keep the previously visited value; if the current value is less than or equal to it, return false; otherwise update the previous value. The official answer also presents an alternative bottom-up min/max-subtree method.",Construct an efficient BST-validity algorithm for an array-stored tree. Text evidence: Give the basic design idea for an efficient algorithm that returns true if T is a BST and false otherwise. [Context: A non-empty binary tree T contains positive integer node values and is stored sequentially in an array SqBiTNode. The root is at index 0; the left child of inde],"Assistant-proposed reannotation, pending independent human adjudication; not gold. Construct an efficient BST-validity algorithm for an array-stored tree."
+Q408-2022-DSA-041b,evidence exact excerpt,"Describe the algorithm in C or C++, with comments at key points.","T is a nonempty binary tree whose node values are positive integers, stored sequentially:
+typedef struct {
+ int SqBiTNode[MAX_SIZE]; // MAX_SIZE is predefined
+ int ElemNum; // number of occupied array positions
+} SqBiTree;
+Absent nodes are represented by -1. Root index is 0; the examples show children at 2i+1 and 2i+2.
+Example T1: root40; left25 (right child30, whose left child27); right60 (right child80). T1.SqBiTNode={40,25,60,-1,30,-1,80,-1,-1,27}, T1.ElemNum=10.
+Example T2: root40; left50 (right child30, whose right child35); right60. T2.SqBiTNode={40,50,60,-1,30,-1,-1,-1,-1,-1,35}, T2.ElemNum=11.
+Design an efficient algorithm returning true if a tree stored this way is a binary search tree, and false otherwise.","Transcription of answer 2 in the supplied booklet (comments translated):
+#define false 0
+#define true 1
+typedef int bool;
+bool judgeBST(SqBiTree bt) {
+ int k,m,*pmin,*pmax;
+ pmin=(int *)malloc(sizeof(int)*(bt.ElemNum));
+ pmax=(int *)malloc(sizeof(int)*(bt.ElemNum));
+ for(k=0;k<bt.ElemNum;k++) pmin[k]=pmax[k]=bt.SqBiTNode[k];
+ for(k=bt.ElemNum-1;k>0;k--) { // move from the last leaf toward root
+  if(bt.SqBiTNode[k]!=-1) {
+   m=(k-1)/2; // parent
+   if(k%2==1 && bt.SqBiTNode[m]>pmax[k]) pmin[m]=pmin[k];
+   else if(k%2==0 && bt.SqBiTNode[m]<pmin[k]) pmax[m]=pmax[k];
+   else return false;
+  }
+ }
+ return true;
+}
+This is the supplied implementation, not a newly tested project module; the booklet does not show deallocation of its allocated arrays.","Implement the BST-validity procedure under the supplied representation. Text evidence: Describe the algorithm in C or C++, with comments at key points. [Context: T is a nonempty binary tree whose node values are positive integers, stored sequentially:
+typedef struct {
+ int SqBiTNode[MAX_SIZE]; // MAX_SIZE is predefined
+ ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Implement the BST-validity procedure under the supplied representation."
+Q408-2022-DSA-042a,evidence exact excerpt,"Design an algorithm for finding the smallest 10 values, aiming to minimize the average number of comparisons. Explain the idea; code is not required.","An array M stores n integers, where n is greater than 100,000. The task is to find the smallest 10 values with as few average comparisons as possible.",Official reference-answer translation/summary: The official answer gives two methods: maintain a sorted array of 10 current smallest values and insert a new value only if it is smaller than the largest retained value; or maintain a max-heap of size 10 and replace its root when a smaller value arrives.,"Construct a smallest-10 selection procedure with efficient comparisons. Text evidence: Design an algorithm for finding the smallest 10 values, aiming to minimize the average number of comparisons. Explain the idea; code is not required. [Context: An array M stores n integers, where n is greater than 100,000. The task is to find the smallest 10 values with as few average comparisons as possible.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Construct a smallest-10 selection procedure with efficient comparisons."
+Q408-2022-DSA-042b,evidence exact excerpt,State the average-case time and space complexities of the algorithm you designed.,"An array M stores n integers, where n is greater than 100,000. The task is to find the smallest 10 values with as few average comparisons as possible.","Official reference-answer translation/summary: For the max-heap method, the official answer gives O(n) average time for fixed heap size 10 and O(1) auxiliary space; the sorted-array method also uses constant space with a fixed-size retained set.","Analyze complexity with the retained-set size fixed at ten. Text evidence: State the average-case time and space complexities of the algorithm you designed. [Context: An array M stores n integers, where n is greater than 100,000. The task is to find the smallest 10 values with as few average comparisons as possible.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Analyze complexity with the retained-set size fixed at ten."
+Q408-2022-COA-043a,evidence exact excerpt,"Express SF in terms of the sign bits As, Bs and Fs. Give the overflow-flag expressions for addition A+B and subtraction A−B, using only As, Bs and Fs.","The diagram in the original question shows a single-bus CPU datapath with GPRs (general-purpose registers), ALU, flag register FR, temporary registers Y and Z, PC, MAR, MDR and IR. The ALU inputs are A and B and output F; SF is the sign flag and OF the overflow flag.","Official reference-answer translation/summary: SF = Fs. For addition, overflow occurs when As=Bs and Fs differs from As: OF = (¬As∧¬Bs∧Fs) ∨ (As∧Bs∧¬Fs). For subtraction, overflow occurs when As differs from Bs and Fs differs from As: OF = (¬As∧Bs∧Fs) ∨ (As∧¬Bs∧¬Fs).","Apply signed overflow cases to express Boolean flag functions. Text evidence: Express SF in terms of the sign bits As, Bs and Fs. Give the overflow-flag expressions for addition A+B and subtraction A−B, using only As, Bs and Fs. [Context: The diagram in the original question shows a single-bus CPU datapath with GPRs (general-purpose registers), ALU, flag register FR, temporary registers Y and Z, ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply signed overflow cases to express Boolean flag functions."
+Q408-2022-COA-043b,evidence exact excerpt,Why are temporary registers Y and Z necessary?,"CPU datapath: a single internal bus links PC, MAR, MDR, IR and GPRs. MAR takes the internal-bus value under MARin and supplies the system-bus memory address. MDR connects bidirectionally to memory through the system bus, takes internal-bus data under MDRin and drives the internal bus under MDRout. PC takes the internal bus under PCin and drives it under PCout. IR takes the bus under IRin and sends instruction information to CU/other components. The internal bus feeds Y under Yin; Y feeds the 16-bit ALU input A, while the bus directly feeds 16-bit input B. ALU operation is selected by ALUop. Its 16-bit output F goes to Z and flag register FR (including SF,OF); Z drives the bus under Zout. GPRs take bus data under GPRin and drive the bus under GPRout. GPR input rd is a 4-bit write-register number and rs a 4-bit read-register number. Read and Write denote memory commands. Arrows in the original figure show these data and control directions.","Summary of the supplied solution: Only one data value can occupy the single bus at a time. Y holds one ALU input while the other is transferred over the bus. The bus is then occupied, so Z holds the ALU output until it can be transferred.","Explain why a single bus requires operand/result temporary registers. Text evidence: Why are temporary registers Y and Z necessary? [Context: CPU datapath: a single internal bus links PC, MAR, MDR, IR and GPRs. MAR takes the internal-bus value under MARin and supplies the system-bus memory address. MD]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Explain why a single bus requires operand/result temporary registers."
+Q408-2022-COA-043c,evidence exact excerpt,"If GPRs inputs rs and rd identify the register to read and write, respectively, how many general-purpose registers can GPRs contain at most? From which register do rs and rd originate? GPRs contain an address decoder and a multiplexer: which should rd connect to?","CPU datapath: a single internal bus links PC, MAR, MDR, IR and GPRs. MAR takes the internal-bus value under MARin and supplies the system-bus memory address. MDR connects bidirectionally to memory through the system bus, takes internal-bus data under MDRin and drives the internal bus under MDRout. PC takes the internal bus under PCin and drives it under PCout. IR takes the bus under IRin and sends instruction information to CU/other components. The internal bus feeds Y under Yin; Y feeds the 16-bit ALU input A, while the bus directly feeds 16-bit input B. ALU operation is selected by ALUop. Its 16-bit output F goes to Z and flag register FR (including SF,OF); Z drives the bus under Zout. GPRs take bus data under GPRin and drive the bus under GPRout. GPR input rd is a 4-bit write-register number and rs a 4-bit read-register number. Read and Write denote memory commands. Arrows in the original figure show these data and control directions.",Summary of the supplied solution: The four-bit register numbers allow 16 registers. rs and rd originate in IR. rd selects the write register and connects to the address decoder.,"Decode register-index capacity and relate control fields to write selection. Text evidence: If GPRs inputs rs and rd identify the register to read and write, respectively, how many general-purpose registers can GPRs contain at most? From which register do rs and rd originate? GPRs contain an address decoder and a multiplexer: which should rd connect  [Context: CPU datapath: a single internal bus links PC, MAR, MDR, IR and GPRs. MAR takes the internal-bus value under MARin and supplies the system-bus memory address. MD]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Decode register-index capacity and relate control fields to write selection."
+Q408-2022-COA-043e,evidence exact excerpt,Which component generates the control signals? Which registers shown in the figure send output signals to that component's inputs?,"CPU datapath: a single internal bus links PC, MAR, MDR, IR and GPRs. MAR takes the internal-bus value under MARin and supplies the system-bus memory address. MDR connects bidirectionally to memory through the system bus, takes internal-bus data under MDRin and drives the internal bus under MDRout. PC takes the internal bus under PCin and drives it under PCout. IR takes the bus under IRin and sends instruction information to CU/other components. The internal bus feeds Y under Yin; Y feeds the 16-bit ALU input A, while the bus directly feeds 16-bit input B. ALU operation is selected by ALUop. Its 16-bit output F goes to Z and flag register FR (including SF,OF); Z drives the bus under Zout. GPRs take bus data under GPRin and drive the bus under GPRout. GPR input rd is a 4-bit write-register number and rs a 4-bit read-register number. Read and Write denote memory commands. Arrows in the original figure show these data and control directions.",Summary of the supplied solution: The control unit CU generates the control signals. IR and FR provide inputs to CU.,"Relate CU signal generation to instruction and flag inputs. Text evidence: Which component generates the control signals? Which registers shown in the figure send output signals to that component's inputs? [Context: CPU datapath: a single internal bus links PC, MAR, MDR, IR and GPRs. MAR takes the internal-bus value under MARin and supplies the system-bus memory address. MD]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate CU signal generation to instruction and flag inputs."
+Q408-2022-COA-044a,evidence exact excerpt,Name the three fields in a sector address and determine the minimum number of bits required for each field.,"A disk drive has four double-sided platters, 20,000 tracks per surface, 500 sectors per track, 512 bytes per sector, 7200 RPM and an average seek time of 5 ms.","Official reference-answer translation/summary: The fields are cylinder number, head (surface) number and sector number. There are 20,000 cylinders: 15 bits; 8 surfaces: 3 bits; 500 sectors per track: 9 bits.","Compute address field widths from physical disk geometry. Text evidence: Name the three fields in a sector address and determine the minimum number of bits required for each field. [Context: A disk drive has four double-sided platters, 20,000 tracks per surface, 500 sectors per track, 512 bytes per sector, 7200 RPM and an average seek time of 5 ms.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute address field widths from physical disk geometry."
+Q408-2022-COA-044c,evidence exact excerpt,"With cycle-stealing DMA and a 64-bit controller buffer, how many bus requests are made during one sector transfer? If the CPU also needs memory when a DMA request is detected, can DMA obtain the bus? Explain.","A disk drive has four double-sided platters, 20,000 tracks per surface, 500 sectors per track, 512 bytes per sector, 7200 RPM and an average seek time of 5 ms.",Official reference-answer translation/summary: A 512-byte sector contains 4096 bits; divided into 64-bit transfers gives 64 bus requests. In cycle-stealing mode DMA can obtain the bus because timely disk transfer is required to avoid loss of buffered data.,"Calculate DMA transfers and apply cycle-stealing arbitration. Text evidence: With cycle-stealing DMA and a 64-bit controller buffer, how many bus requests are made during one sector transfer? If the CPU also needs memory when a DMA request is detected, can DMA obtain the bus? Explain. [Context: A disk drive has four double-sided platters, 20,000 tracks per surface, 500 sectors per track, 512 bytes per sector, 7200 RPM and an average seek time of 5 ms.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Calculate DMA transfers and apply cycle-stealing arbitration."
+Q408-2022-OS-045b,evidence exact excerpt,"What is the value of x, the disk block occupied by file doc?","Disk blocks are 4 KB. A directory entry consists of a file name and inode number. Each inode occupies 256 B, containing ten direct pointers plus one single-, one double- and one triple-indirect pointer. Each pointer occupies 4 B.
+Directory tree: stu contains subdirectory course and file doc; course contains files course1 and course2 (the final character in course1 is digit 1).
+Name | Inode | Data block
+stu | 1 | 10
+course | 2 | 20
+course1 | 10 | 30
+course2 | 100 | 40
+doc | 10 | x",The supplied answer gives x=30. doc and course1 share inode 10 and therefore refer to the same file data.,"Infer the shared-file relation from equal inode numbers. Text evidence: What is the value of x, the disk block occupied by file doc? [Context: Disk blocks are 4 KB. A directory entry consists of a file name and inode number. Each inode occupies 256 B, containing ten direct pointers plus one single-, on]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Infer the shared-file relation from equal inode numbers."
+Q408-2022-OS-045c,evidence exact excerpt,"If directory file course is already in memory, how many disk blocks must be read to open course1 and read it into memory? Explain.","Disk blocks are 4 KB. A directory entry consists of a file name and inode number. Each inode occupies 256 B, containing ten direct pointers plus one single-, one double- and one triple-indirect pointer. Each pointer occupies 4 B.
+Directory tree: stu contains subdirectory course and file doc; course contains files course1 and course2 (the final character in course1 is digit 1).
+Name | Inode | Data block
+stu | 1 | 10
+course | 2 | 20
+course1 | 10 | 30
+course2 | 100 | 40
+doc | 10 | x","Summary of the supplied solution: Read two blocks: the block containing course1's inode, then its data block 30. Its directory entry is already available because course is in memory.","Execute the directory/inode/data access path and count block reads. Text evidence: If directory file course is already in memory, how many disk blocks must be read to open course1 and read it into memory? Explain. [Context: Disk blocks are 4 KB. A directory entry consists of a file name and inode number. Each inode occupies 256 B, containing ten direct pointers plus one single-, on]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute the directory/inode/data access path and count block reads."
+Q408-2022-OS-045d,evidence exact excerpt,"If course2 grows to 6 MB, which levels of indirect addressing are required? Explain.","The file system uses 4 KB disk blocks. A directory entry contains a filename and inode number. Each inode is 256 bytes and contains 10 direct block pointers plus one single-, double- and triple-indirect pointer. Each pointer occupies 4 bytes. The stu directory contains course and doc; course contains coursel and course2. The original diagram supplies inode numbers and data-block mappings.",Official reference-answer translation/summary: 6 MB / 4 KB = 1536 blocks. Ten direct pointers and 1024 single-indirect pointers are insufficient; the file therefore needs both single- and double-indirect addressing.,"Calculate direct and indirect pointer coverage for the file size. Text evidence: If course2 grows to 6 MB, which levels of indirect addressing are required? Explain. [Context: The file system uses 4 KB disk blocks. A directory entry contains a filename and inode number. Each inode is 256 bytes and contains 10 direct block pointers plu]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Calculate direct and indirect pointer coverage for the file size."
+Q408-2022-OS-046a,evidence exact excerpt,Use semaphore wait() and signal() operations to enforce the required synchronization between T1 and T2. State the purpose and initial value of each semaphore.,"Two concurrent threads T1 and T2 perform operations A, B, C, D, E and F. T1 performs A, E, F; T2 performs B, C, D. The constraints are C after both A and B, and E after C. The diagram in the original question shows the required partial order.","Official reference-answer translation/summary: The official solution uses two semaphores: one signals completion of A to allow C (initial value 0), and the other signals completion of C to allow E (initial value 0). T1: A; signal(S_AC); wait(S_CA); E; F. T2: B; wait(S_AC); C; signal(S_CA); D. (The first synchronization must also ensure B has completed before C; the official diagram/solution encodes the A/C and C/E dependencies.)","Construct a semaphore protocol satisfying both precedence constraints. Text evidence: Use semaphore wait() and signal() operations to enforce the required synchronization between T1 and T2. State the purpose and initial value of each semaphore. [Context: Two concurrent threads T1 and T2 perform operations A, B, C, D, E and F. T1 performs A, E, F; T2 performs B, C, D. The constraints are C after both A and B, and]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Construct a semaphore protocol satisfying both precedence constraints."
+Q408-2022-CN-047a,evidence exact excerpt,"Which device types should be selected for Device1 and Device2, respectively?","R is a router, S an Ethernet switch, AP an 802.11 access point. Topology: Internet--R; R's E0--S; S--DHCP server and S--AP. Another R interface--Device1. Device1--H1 and Device1--Device2. Device2--H2 and Device2--H3. H4 and H5 associate wirelessly with AP.
+R E0:192.168.0.1/25, MAC00-11-11-11-11-A1.
+DHCP:192.168.0.2/25, MAC00-11-11-11-11-B1.
+AP MAC00-11-11-11-11-C1.
+H4:192.168.0.3/25, MAC00-11-11-11-11-D1.
+H5:192.168.0.4/25, MAC00-11-11-11-11-E1.
+H1 and H2 share a broadcast domain but not a collision domain. H2 and H3 share a collision domain. H4 and H5 are connected and have obtained IP addresses by DHCP. Available device types are routers, 100BaseT Ethernet switches and 100BaseT hubs.",Summary of the supplied solution: Device1 is a 100BaseT Ethernet switch; Device2 is a 100BaseT hub. A switch separates collision domains without separating the broadcast domain; a hub separates neither.,"Infer device roles from simultaneous broadcast/collision-domain constraints. Text evidence: Which device types should be selected for Device1 and Device2, respectively? [Context: R is a router, S an Ethernet switch, AP an 802.11 access point. Topology: Internet--R; R's E0--S; S--DHCP server and S--AP. Another R interface--Device1. Device]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Infer device roles from simultaneous broadcast/collision-domain constraints."
+Q408-2022-CN-047c,evidence exact excerpt,"During H4's DHCP address acquisition, H4 first sends DHCP message M. What type of DHCP message is M? Can R's E0 receive the Ethernet frame encapsulating M? What is the destination MAC of the frame S forwards toward the DHCP server?","R is a router, S an Ethernet switch, AP an 802.11 access point. Topology: Internet--R; R's E0--S; S--DHCP server and S--AP. Another R interface--Device1. Device1--H1 and Device1--Device2. Device2--H2 and Device2--H3. H4 and H5 associate wirelessly with AP.
+R E0:192.168.0.1/25, MAC00-11-11-11-11-A1.
+DHCP:192.168.0.2/25, MAC00-11-11-11-11-B1.
+AP MAC00-11-11-11-11-C1.
+H4:192.168.0.3/25, MAC00-11-11-11-11-D1.
+H5:192.168.0.4/25, MAC00-11-11-11-11-E1.
+H1 and H2 share a broadcast domain but not a collision domain. H2 and H3 share a collision domain. H4 and H5 are connected and have obtained IP addresses by DHCP. Available device types are routers, 100BaseT Ethernet switches and 100BaseT hubs.",Summary of the supplied solution: M is DHCPDISCOVER. E0 can receive its broadcast Ethernet frame. The destination MAC of the forwarded frame is FF-FF-FF-FF-FF-FF.,"Apply DHCP broadcast behavior to the given topology. Text evidence: During H4's DHCP address acquisition, H4 first sends DHCP message M. What type of DHCP message is M? Can R's E0 receive the Ethernet frame encapsulating M? What is the destination MAC of the frame S forwards toward the DHCP server? [Context: R is a router, S an Ethernet switch, AP an 802.11 access point. Topology: Internet--R; R's E0--S; S--DHCP server and S--AP. Another R interface--Device1. Device]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply DHCP broadcast behavior to the given topology."
+Q408-2022-CN-047d,evidence exact excerpt,"If H4 sends IP packet P to H5, what are address1, address2 and address3 in the 802.11 frame received by H5?","R is a router, S an Ethernet switch, AP an 802.11 access point. Topology: Internet--R; R's E0--S; S--DHCP server and S--AP. Another R interface--Device1. Device1--H1 and Device1--Device2. Device2--H2 and Device2--H3. H4 and H5 associate wirelessly with AP.
+R E0:192.168.0.1/25, MAC00-11-11-11-11-A1.
+DHCP:192.168.0.2/25, MAC00-11-11-11-11-B1.
+AP MAC00-11-11-11-11-C1.
+H4:192.168.0.3/25, MAC00-11-11-11-11-D1.
+H5:192.168.0.4/25, MAC00-11-11-11-11-E1.
+H1 and H2 share a broadcast domain but not a collision domain. H2 and H3 share a collision domain. H4 and H5 are connected and have obtained IP addresses by DHCP. Available device types are routers, 100BaseT Ethernet switches and 100BaseT hubs.","The supplied solution gives address1=00-11-11-11-11-E1 (H5), address2=00-11-11-11-11-C1 (AP), address3=00-11-11-11-11-D1 (H4).","Map the wireless forwarding scenario to the three address fields. Text evidence: If H4 sends IP packet P to H5, what are address1, address2 and address3 in the 802.11 frame received by H5? [Context: R is a router, S an Ethernet switch, AP an 802.11 access point. Topology: Internet--R; R's E0--S; S--DHCP server and S--AP. Another R interface--Device1. Device]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Map the wireless forwarding scenario to the three address fields."
+Q408-2023-DSA-042a,evidence exact excerpt,"For m=4, determine how many initial runs are generated and list the records in each run.","An external sort uses replacement selection to generate initial sorted runs. The work area can hold m records. The input sequence contains 19 keys: 51, 94, 37, 92, 14, 63, 15, 99, 48, 56, 23, 60, 31, 17, 43, 8, 90, 166, 100. In part (1), m=4.","Official reference-answer translation/summary: The official solution produces three initial runs: Run 1 = 37, 51, 63, 92, 94, 99; Run 2 = 14, 15, 23, 31, 48, 56, 60, 90, 166; Run 3 = 8, 17, 43, 100.","Execute replacement selection with the supplied work-area size. Text evidence: For m=4, determine how many initial runs are generated and list the records in each run. [Context: An external sort uses replacement selection to generate initial sorted runs. The work area can hold m records. The input sequence contains 19 keys: 51, 94, 37, ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute replacement selection with the supplied work-area size."
+Q408-2023-DSA-042b,evidence exact excerpt,"For arbitrary m with n >> m > 0, what are the maximum and minimum possible lengths, respectively, of the first initial sorted run generated by replacement selection?",A file has n records (n>0) and is externally sorted. Replacement selection creates initial sorted runs using a working area holding m records. This subquestion concerns arbitrary n and m with n >> m > 0; the preceding 19-record example is not its fixed input.,"The supplied booklet gives maximum n and minimum m. Its stated argument for the minimum reverses the required size relation and is not retained as correct reasoning. Independent audit explanation, not an official derivation: ascending input can keep every replacement eligible, yielding n; if each newly read record is smaller than the last output, it freezes for the next run, so the first run can end after the initial m records.","Derive extreme initial-run lengths by constructing eligible/frozen-input cases. Text evidence: For arbitrary m with n >> m > 0, what are the maximum and minimum possible lengths, respectively, of the first initial sorted run generated by replacement selection? [Context: A file has n records (n>0) and is externally sorted. Replacement selection creates initial sorted runs using a working area holding m records. This subquestion ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Derive extreme initial-run lengths by constructing eligible/frozen-input cases."
+Q408-2023-COA-044a,evidence exact excerpt,What is the virtual address of instruction 20?,"M has 32-bit words, byte addressing, 32-bit virtual addresses, demand paging with 4 KB pages, and a four-way set-associative data cache of 8 KB with 32 B blocks. The question prints:
+int a[24][24];
+...
+for(i=0;i<24;i++)
+ for(j=0;j<64;j++) a[i][j]=10;
+The array is row-major, allocated at virtual address 0042 2000H, sizeof(int)=4. It is initially absent from memory; no page replacement occurs during the program. The declaration's 24 columns conflict with the loop bound 64 and the supplied solution's 24x64 assumption. Both are preserved literally, without silently changing the declaration.
+Partial machine listing (instruction number | virtual address | bytes | assembly):
+1 |00401072|C7 45 F8 00 00 00 00|mov [ebp-8],0
+2 |00401079|EB 09|jmp 00401084h
+3 |0040107B|8B 55 F8|mov eax,[ebp-8]
+... omitted lines as in the source ...
+7 |00401088|7D 32|jge 004010bch
+8 |0040108A|C7 45 FC 00 00 00 00|mov [ebp-4],0
+... omitted lines as in the source ...
+19|004010AE|C7 84 82 00 20 42 00 0A 00 00 00|mov [ecx+edx*4+00422000h],0Ah
+20|address and bytes not printed|...
+The source table displays byte 55 at instruction 3 with assembly eax; this unrelated source discrepancy is preserved, not silently fixed.","Summary of the supplied solution: Instruction 19 starts at 0040 10AEH and occupies 11 bytes, so instruction 20 is at 0040 10AEH+0BH=0040 10B9H.","Count instruction bytes and add to the starting virtual address. Text evidence: What is the virtual address of instruction 20? [Context: M has 32-bit words, byte addressing, 32-bit virtual addresses, demand paging with 4 KB pages, and a four-way set-associative data cache of 8 KB with 32 B blocks]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Count instruction bytes and add to the starting virtual address."
+Q408-2023-COA-044b,evidence exact excerpt,Instructions 2 (jmp) and 7 (jge) have opcodes EBH and 7DH and targets 0040 1084H and 0040 10BCH. Which addressing mode do they use? Show how instruction 2's target is calculated.,"M has 32-bit words, byte addressing, 32-bit virtual addresses, demand paging with 4 KB pages, and a four-way set-associative data cache of 8 KB with 32 B blocks. The question prints:
+int a[24][24];
+...
+for(i=0;i<24;i++)
+ for(j=0;j<64;j++) a[i][j]=10;
+The array is row-major, allocated at virtual address 0042 2000H, sizeof(int)=4. It is initially absent from memory; no page replacement occurs during the program. The declaration's 24 columns conflict with the loop bound 64 and the supplied solution's 24x64 assumption. Both are preserved literally, without silently changing the declaration.
+Partial machine listing (instruction number | virtual address | bytes | assembly):
+1 |00401072|C7 45 F8 00 00 00 00|mov [ebp-8],0
+2 |00401079|EB 09|jmp 00401084h
+3 |0040107B|8B 55 F8|mov eax,[ebp-8]
+... omitted lines as in the source ...
+7 |00401088|7D 32|jge 004010bch
+8 |0040108A|C7 45 FC 00 00 00 00|mov [ebp-4],0
+... omitted lines as in the source ...
+19|004010AE|C7 84 82 00 20 42 00 0A 00 00 00|mov [ecx+edx*4+00422000h],0Ah
+20|address and bytes not printed|...
+The source table displays byte 55 at instruction 3 with assembly eax; this unrelated source discrepancy is preserved, not silently fixed.",Summary of the supplied solution: Both use relative addressing. Instruction 2's next address is 0040 107BH; adding signed displacement 09H gives 0040 1084H.,"Decode relative addressing and calculate target from next-PC/displacement. Text evidence: Instructions 2 (jmp) and 7 (jge) have opcodes EBH and 7DH and targets 0040 1084H and 0040 10BCH. Which addressing mode do they use? Show how instruction 2's target is calculated. [Context: M has 32-bit words, byte addressing, 32-bit virtual addresses, demand paging with 4 KB pages, and a four-way set-associative data cache of 8 KB with 32 B blocks]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Decode relative addressing and calculate target from next-PC/displacement."
+Q408-2023-COA-044d,evidence exact excerpt,"When instruction 19 is executed for the first time, will its instruction fetch cause a page fault? Why?","M has 32-bit words, byte addressing, 32-bit virtual addresses, demand paging with 4 KB pages, and a four-way set-associative data cache of 8 KB with 32 B blocks. The question prints:
+int a[24][24];
+...
+for(i=0;i<24;i++)
+ for(j=0;j<64;j++) a[i][j]=10;
+The array is row-major, allocated at virtual address 0042 2000H, sizeof(int)=4. It is initially absent from memory; no page replacement occurs during the program. The declaration's 24 columns conflict with the loop bound 64 and the supplied solution's 24x64 assumption. Both are preserved literally, without silently changing the declaration.
+Partial machine listing (instruction number | virtual address | bytes | assembly):
+1 |00401072|C7 45 F8 00 00 00 00|mov [ebp-8],0
+2 |00401079|EB 09|jmp 00401084h
+3 |0040107B|8B 55 F8|mov eax,[ebp-8]
+... omitted lines as in the source ...
+7 |00401088|7D 32|jge 004010bch
+8 |0040108A|C7 45 FC 00 00 00 00|mov [ebp-4],0
+... omitted lines as in the source ...
+19|004010AE|C7 84 82 00 20 42 00 0A 00 00 00|mov [ecx+edx*4+00422000h],0Ah
+20|address and bytes not printed|...
+The source table displays byte 55 at instruction 3 with assembly eax; this unrelated source discrepancy is preserved, not silently fixed.","Summary of the supplied solution: No. Instruction 19's virtual address is 0040 10AEH, in virtual page 00401H, which has already been loaded while earlier instructions on that page execute. The question states that no page replacement occurs.","Relate instruction-page residency to earlier execution and no replacement. Text evidence: When instruction 19 is executed for the first time, will its instruction fetch cause a page fault? Why? [Context: M has 32-bit words, byte addressing, 32-bit virtual addresses, demand paging with 4 KB pages, and a four-way set-associative data cache of 8 KB with 32 B blocks]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate instruction-page residency to earlier execution and no replacement."
+Q408-2023-OS-045b,evidence exact excerpt,"Can function call newSwap(&key,&lock) replace instruction ""swap key,lock"" to implement critical-section mutual exclusion? Why?","lock is a thread-shared Boolean: TRUE means entry forbidden, FALSE permits entry. The student code in figure (a) is:
+bool lock=FALSE; // shared
+...
+bool key=TRUE;
+if(key==TRUE)
+ swap key,lock; // exchange their values
+// critical section
+lock=TRUE; // exit section
+...
+Figure (b):
+void newSwap(bool *a,bool *b) {
+ bool temp=*a;
+ *a=*b;
+ *b=temp;
+}",Summary of the supplied solution: No. newSwap is not atomic; a thread switch between its statements can prevent correct mutual exclusion.,"Assess substitutability against the required atomicity criterion. Text evidence: Can function call newSwap(&key,&lock) replace instruction ""swap key,lock"" to implement critical-section mutual exclusion? Why? [Context: lock is a thread-shared Boolean: TRUE means entry forbidden, FALSE permits entry. The student code in figure (a) is:
+bool lock=FALSE; // shared
+...
+bool key=TRU]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Assess substitutability against the required atomicity criterion."
+Q408-2023-OS-046a,evidence exact excerpt,"In the correct operation order, which operations immediately precede and follow operation 1? Which operation immediately follows operation 6?","P uses a system call to receive one keyboard character. Related operations, whose numbers are labels rather than execution order:
+1. Insert P into the ready queue.
+2. Insert P into the blocked queue.
+3. Read the character from the keyboard controller into a system buffer.
+4. Start the keyboard-interrupt handler.
+5. P returns from the system call.
+6. The user enters a character on the keyboard.","Summary of the supplied solution: The order is 2,6,4,3,1,5. Thus operation 1 is preceded by 3 and followed by 5; operation 6 is followed by 4.","Trace the system-call and keyboard-event execution sequence. Text evidence: In the correct operation order, which operations immediately precede and follow operation 1? Which operation immediately follows operation 6? [Context: P uses a system call to receive one keyboard character. Related operations, whose numbers are labels rather than execution order:
+1. Insert P into the ready que]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Trace the system-call and keyboard-event execution sequence."
+Q408-2023-OS-046b,evidence exact excerpt,After which operation must the CPU switch away from P? After which operation can the scheduler select P to run again?,Process P receives one character from the keyboard through a system call. The operations are: (1) insert P into the ready queue; (2) insert P into the blocked queue; (3) copy the character from the keyboard controller into the system buffer; (4) start the keyboard interrupt handler; (5) return P from the system call; (6) the user presses a key. The numbering is only for reference.,"Official reference-answer translation/summary: After P is inserted into the blocked queue (operation 2), the CPU must run another process. P can be selected again after it has been moved to the ready queue (operation 1).",Relate blocking/readiness events to scheduling eligibility. Text evidence: After which operation must the CPU switch away from P? After which operation can the scheduler select P to run again? [Context: Process P receives one character from the keyboard through a system call. The operations are: (1) insert P into the ready queue; (2) insert P into the blocked q],"Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate blocking/readiness events to scheduling eligibility."
+Q408-2023-OS-046c,evidence exact excerpt,Which operation is performed by code belonging to the keyboard device driver?,Process P receives one character from the keyboard through a system call. The operations are: (1) insert P into the ready queue; (2) insert P into the blocked queue; (3) copy the character from the keyboard controller into the system buffer; (4) start the keyboard interrupt handler; (5) return P from the system call; (6) the user presses a key. The numbering is only for reference.,Official reference-answer translation/summary: Copying the character from the keyboard controller into the system buffer (operation 3) is performed by the keyboard driver/interrupt-handling path.,Identify the driver's role within the keyboard I/O path. Text evidence: Which operation is performed by code belonging to the keyboard device driver? [Context: Process P receives one character from the keyboard through a system call. The operations are: (1) insert P into the ready queue; (2) insert P into the blocked q],"Assistant-proposed reannotation, pending independent human adjudication; not gold. Identify the driver's role within the keyboard I/O path."
+Q408-2023-OS-046d,evidence exact excerpt,"While the keyboard interrupt handler executes, what is the state of P, and is the CPU in kernel mode or user mode?",Process P receives one character from the keyboard through a system call. The operations are: (1) insert P into the ready queue; (2) insert P into the blocked queue; (3) copy the character from the keyboard controller into the system buffer; (4) start the keyboard interrupt handler; (5) return P from the system call; (6) the user presses a key. The numbering is only for reference.,Official reference-answer translation/summary: P is in the blocked state while waiting for input; the CPU executes the interrupt handler in kernel mode.,"Distinguish process waiting state from CPU privilege during interrupts. Text evidence: While the keyboard interrupt handler executes, what is the state of P, and is the CPU in kernel mode or user mode? [Context: Process P receives one character from the keyboard through a system call. The operations are: (1) insert P into the ready queue; (2) insert P into the blocked q]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish process waiting state from CPU privilege during interrupts."
+Q408-2023-CN-047a,evidence exact excerpt,"Is FTP's control connection persistent or nonpersistent? Is its data connection persistent or nonpersistent? When H logs in, is the established TCP connection a control or data connection?","Topology: H--Ethernet switch--router--Internet--FTP server. After logging in, H uploads an 18000 B file F. For the data connection H selects initial sequence number 100. MSS=1000 B, initial congestion-control threshold=4 MSS (not initial congestion window), RTT=10 ms. Ignore TCP transmission delay. H always sends data in MSS-sized segments; no errors, loss or reordering occur.","Summary of the supplied solution: The control connection is persistent, the data connection nonpersistent, and login establishes the control connection.","Retrieve FTP control/data connection persistence and login role. Text evidence: Is FTP's control connection persistent or nonpersistent? Is its data connection persistent or nonpersistent? When H logs in, is the established TCP connection a control or data connection? [Context: Topology: H--Ethernet switch--router--Internet--FTP server. After logging in, H uploads an 18000 B file F. For the data connection H selects initial sequence nu]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve FTP control/data connection persistence and login role."
+Q408-2023-CN-047b,evidence exact excerpt,"When H sends F on the data connection, what is F's first byte sequence number? During data-connection closure, what acknowledgement number is in the server's second-handshake ACK?","Topology: H--Ethernet switch--router--Internet--FTP server. After logging in, H uploads an 18000 B file F. For the data connection H selects initial sequence number 100. MSS=1000 B, initial congestion-control threshold=4 MSS (not initial congestion window), RTT=10 ms. Ignore TCP transmission delay. H always sends data in MSS-sized segments; no errors, loss or reordering occur.","Summary of the supplied solution: The first data byte is numbered 101 because SYN consumes one sequence number. After 18000 data bytes, FIN uses 18101; the server acknowledges it with 18102.","Apply sequence-number consumption by SYN, data and FIN. Text evidence: When H sends F on the data connection, what is F's first byte sequence number? During data-connection closure, what acknowledgement number is in the server's second-handshake ACK? [Context: Topology: H--Ethernet switch--router--Internet--FTP server. After logging in, H uploads an 18000 B file F. For the data connection H selects initial sequence nu]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply sequence-number consumption by SYN, data and FIN."
+Q408-2023-CN-047c,evidence exact excerpt,"During transmission of F, to what value is H's congestion window adjusted when ACK 2101 arrives? What is it when ACK 7101 arrives?","Topology: H--Ethernet switch--router--Internet--FTP server. After logging in, H uploads an 18000 B file F. For the data connection H selects initial sequence number 100. MSS=1000 B, initial congestion-control threshold=4 MSS (not initial congestion window), RTT=10 ms. Ignore TCP transmission delay. H always sends data in MSS-sized segments; no errors, loss or reordering occur.","Summary of the supplied solution: 3 MSS after ACK 2101 and 5 MSS after ACK 7101, under the booklet's slow-start/congestion-avoidance progression with threshold 4 MSS.","Trace congestion-window updates at the two specified ACK values. Text evidence: During transmission of F, to what value is H's congestion window adjusted when ACK 2101 arrives? What is it when ACK 7101 arrives? [Context: Topology: H--Ethernet switch--router--Internet--FTP server. After logging in, H uploads an 18000 B file F. For the data connection H selects initial sequence nu]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Trace congestion-window updates at the two specified ACK values."
+Q408-2023-CN-047d,evidence exact excerpt,"From requesting the data connection until H confirms that the server has received all of F, what is the minimum elapsed time? What is the average application-data sending rate during that interval?","Topology: H--Ethernet switch--router--Internet--FTP server. After logging in, H uploads an 18000 B file F. For the data connection H selects initial sequence number 100. MSS=1000 B, initial congestion-control threshold=4 MSS (not initial congestion window), RTT=10 ms. Ignore TCP transmission delay. H always sends data in MSS-sized segments; no errors, loss or reordering occur.","Summary of the supplied solution: 6 RTT=60 ms; average application-data rate=18000 B /60 ms=2.4 Mbps. The booklet describes establishment followed by groups of 1,2,4,5,6 data segments over successive rounds; the final measurement endpoint is H's confirmation of complete reception, as stated in the question.","Combine congestion rounds with establishment and calculate average rate. Text evidence: From requesting the data connection until H confirms that the server has received all of F, what is the minimum elapsed time? What is the average application-data sending rate during that interval? [Context: Topology: H--Ethernet switch--router--Internet--FTP server. After logging in, H uploads an 18000 B file F. For the data connection H selects initial sequence nu]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Combine congestion rounds with establishment and calculate average rate."
+Q408-2018-DSA-001,expand inherited answer key using existing translated option; evidence exact excerpt,"After F() has been called three times, what integer is at the top of S1?
+A. -15
+B. 15
+C. -20
+D. 20","S1 is an integer stack and S2 is an operator stack. One call to F() performs: (1) pop a and then b from S1; (2) pop operator op from S2; (3) compute b op a; (4) push the result onto S1. Initially S1, from bottom to top, is 5, 8, 3, 2, and S2, from bottom to top, is *, -, +.",Answer key: B.,"Execute the specified stack-based arithmetic routine three times. Text evidence: After F() has been called three times, what integer is at the top of S1?
+A. -15
+B. 15
+C. -20
+D. 20 [Context: S1 is an integer stack and S2 is an operator stack. One call to F() performs: (1) pop a and then b from S1; (2) pop operator op from S2; (3) compute b op a; (4)]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute the specified stack-based arithmetic routine three times."
+Q408-2018-DSA-003,expand inherited answer key using existing translated option; evidence exact excerpt,"A 12 x 12 symmetric matrix M is stored by placing its upper-triangular elements m[i,j] (1 <= i <= j <= 12), in row-major order, into a one-dimensional C array N. What is the array index of m[6,6]?
+A. 50
+B. 51
+C. 55
+D. 66",,Answer key: A.,"Apply packed upper-triangle row indexing. Text evidence: A 12 x 12 symmetric matrix M is stored by placing its upper-triangular elements m[i,j] (1 <= i <= j <= 12), in row-major order, into a one-dimensional C array N. What is the array index of m[6,6]?
+A. 50
+B. 51
+C. 55
+D. 66","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply packed upper-triangle row indexing."
+Q408-2018-DSA-009,expand inherited answer key using existing translated option; evidence exact excerpt,"An initially empty hash table HT has length 7 and hash function H(k) = k % 7. Collisions are resolved by linear probing. After inserting 22, 43 and 15 in this order, what is the average search length for a successful search?
+A. 1.5
+B. 1.6
+C. 2
+D. 3",,Answer key: C.,"Execute linear probing and average successful-search comparisons. Text evidence: An initially empty hash table HT has length 7 and hash function H(k) = k % 7. Collisions are resolved by linear probing. After inserting 22, 43 and 15 in this order, what is the average search length for a successful search?
+A. 1.5
+B. 1.6
+C. 2
+D. 3","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute linear probing and average successful-search comparisons."
+Q408-2018-DSA-010,expand inherited answer key using existing translated option; evidence exact excerpt,"Which pair gives the gaps used in the first and second passes of Shell sort, respectively?
+A. 3, 1
+B. 3, 2
+C. 5, 2
+D. 5, 3","Initial sequence: (8,3,9,11,2,1,4,7,5,10,6).
+After the first pass: (1,3,7,5,2,6,4,9,11,10,8).
+After the second pass: (1,2,6,4,3,7,5,8,11,10,9).",Answer key: D.,"Infer Shell gaps from the supplied intermediate pass states. Text evidence: Which pair gives the gaps used in the first and second passes of Shell sort, respectively?
+A. 3, 1
+B. 3, 2
+C. 5, 2
+D. 5, 3 [Context: Initial sequence: (8,3,9,11,2,1,4,7,5,10,6).
+After the first pass: (1,3,7,5,2,6,4,9,11,10,8).
+After the second pass: (1,2,6,4,3,7,5,8,11,10,9).]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Infer Shell gaps from the supplied intermediate pass states."
+Q408-2018-COA-014,expand inherited answer key using existing translated option; evidence exact excerpt,"What is the smallest positive normalized number representable in IEEE 754 single precision?
+A. 1.0 x 2^(-126)
+B. 1.0 x 2^(-127)
+C. 1.0 x 2^(-128)
+D. 1.0 x 2^(-149)",,Answer key: A.,"Retrieve the smallest positive normalized single-precision value. Text evidence: What is the smallest positive normalized number representable in IEEE 754 single precision?
+A. 1.0 x 2^(-126)
+B. 1.0 x 2^(-127)
+C. 1.0 x 2^(-128)
+D. 1.0 x 2^(-149)","Assistant-proposed reannotation, pending independent human adjudication; not gold. Retrieve the smallest positive normalized single-precision value."
+Q408-2018-COA-015,expand inherited answer key using existing translated option; evidence exact excerpt,"On a 32-bit, byte-addressable, little-endian computer, the machine code for int i = 0; is C7 45 FC 00 00 00 00. What is the machine code for int i = -64;?
+A. C7 45 FC C0 FF FF FF
+B. C7 45 FC 0C FF FF FF
+C. C7 45 FC FF FF FF C0
+D. C7 45 FC FF FF FF 0C",,Answer key: A.,"Encode a negative immediate using two's complement and little-endian order. Text evidence: On a 32-bit, byte-addressable, little-endian computer, the machine code for int i = 0; is C7 45 FC 00 00 00 00. What is the machine code for int i = -64;?
+A. C7 45 FC C0 FF FF FF
+B. C7 45 FC 0C FF FF FF
+C. C7 45 FC FF FF FF C0
+D. C7 45 FC FF FF FF 0C","Assistant-proposed reannotation, pending independent human adjudication; not gold. Encode a negative immediate using two's complement and little-endian order."
+Q408-2018-OS-026,expand inherited answer key using existing translated option,"A system has four identical resources shared by processes P1, P2 and P3. Their total resource requirements are 4, 3 and 1, respectively, and they currently hold 2, 1 and 0 resources. What does the safety algorithm determine?
+A. There is no safe sequence; the system is unsafe.
+B. There are multiple safe sequences; the system is safe.
+C. The only safe sequence is P3, P1, P2; the system is safe.
+D. The only safe sequence is P3, P2, P1; the system is safe.",,Answer key: A.,"A system has four identical resources shared by processes P1, P2 and P3. Their total resource requirements are 4, 3 and 1, respectively, and they currently hold 2, 1 and 0 resources. What does the safety algorithm determine?
+A. There is no safe sequence; the system is unsafe.
+B. There are multiple safe sequences; the system is safe.
+C. The only safe sequence is P3, P1, P2; the system is safe.
+D. The only safe sequence is P3, P2, P1; the system is safe.","Codex provisional adjudication, not human gold. Adopt blind proposal: Calculate remaining needs and available resources and run the safety algorithm over feasible completion sequences. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2019-DSA-002,expand inherited answer key using existing translated option; evidence exact excerpt,"A tree T is converted to its corresponding binary tree BT. Which traversal of BT produces the same sequence as the postorder traversal of T?
+A. Preorder
+B. Inorder
+C. Postorder
+D. Level-order",,Answer key: B.,"Relate general-tree postorder to left-child/right-sibling binary traversal. Text evidence: A tree T is converted to its corresponding binary tree BT. Which traversal of BT produces the same sequence as the postorder traversal of T?
+A. Preorder
+B. Inorder
+C. Postorder
+D. Level-order","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate general-tree postorder to left-child/right-sibling binary traversal."
+Q408-2019-DSA-005,expand inherited answer key using existing translated option; evidence exact excerpt,"An activity-on-edge (AOE) network represents a project with eight activities. What are the earliest and latest start times of activity d, respectively?
+A. 3 and 7
+B. 12 and 12
+C. 12 and 14
+D. 15 and 15","Events: 1, 2, 3, 4, 5, 6. Directed activities (start -> end, duration): a: 1 -> 2, 3; b: 3 -> 2, 4; c: 1 -> 3, 8; d: 2 -> 4, 7; e: 2 -> 5, 6; f: 3 -> 5, 10; g: 4 -> 6, 6; h: 5 -> 6, 9.",Answer key: C.,"Execute AOE earliest/latest time calculations. Text evidence: An activity-on-edge (AOE) network represents a project with eight activities. What are the earliest and latest start times of activity d, respectively?
+A. 3 and 7
+B. 12 and 12
+C. 12 and 14
+D. 15 and 15 [Context: Events: 1, 2, 3, 4, 5, 6. Directed activities (start -> end, duration): a: 1 -> 2, 3; b: 3 -> 2, 4; c: 1 -> 3, 8; d: 2 -> 4, 7; e: 2 -> 5, 6; f: 3 -> 5, 10; g: ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute AOE earliest/latest time calculations."
+Q408-2019-DSA-009,expand inherited answer key using existing translated option; evidence exact excerpt,"Using KMP to match pattern S = ""abaabc"" against text T = ""abaabaabcabaabc"", how many individual character comparisons are made up to the first successful match?
+A. 9
+B. 10
+C. 12
+D. 15",,Answer key: B.,"Execute KMP fallback and count character comparisons. Text evidence: Using KMP to match pattern S = ""abaabc"" against text T = ""abaabaabcabaabc"", how many individual character comparisons are made up to the first successful match?
+A. 9
+B. 10
+C. 12
+D. 15","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute KMP fallback and count character comparisons."
+Q408-2019-DSA-011,expand inherited answer key using existing translated option; evidence exact excerpt,"There are 120 initial sorted runs on external storage. For an optimal 12-way merge, how many dummy runs must be added?
+A. 1
+B. 2
+C. 3
+D. 4",,Answer key: B.,"Apply the optimal multiway-merge padding condition. Text evidence: There are 120 initial sorted runs on external storage. For an optimal 12-way merge, how many dummy runs must be added?
+A. 1
+B. 2
+C. 3
+D. 4","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply the optimal multiway-merge padding condition."
+Q408-2019-OS-027,expand inherited answer key using existing translated option; evidence exact excerpt,"What is the average waiting time of P1 and P2 under the following two-level feedback-queue scheduling scheme?
+A. 25 ms
+B. 20 ms
+C. 15 ms
+D. 10 ms","Ready queue Q1 uses round-robin scheduling with a 10 ms time slice. Q2 uses shortest-process-first scheduling. Q1 has priority; Q2 is scheduled only when Q1 is empty. A newly created process first enters Q1. A process that has not finished after one Q1 time slice moves to Q2. Initially both queues are empty. P1 and then P2 are created, after which scheduling starts immediately. Their required CPU times are 30 ms and 20 ms, respectively.",Answer key: C.,"Simulate the supplied two-level feedback schedule and waiting times. Text evidence: What is the average waiting time of P1 and P2 under the following two-level feedback-queue scheduling scheme?
+A. 25 ms
+B. 20 ms
+C. 15 ms
+D. 10 ms [Context: Ready queue Q1 uses round-robin scheduling with a 10 ms time slice. Q2 uses shortest-process-first scheduling. Q1 has priority; Q2 is scheduled only when Q1 is ]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Simulate the supplied two-level feedback schedule and waiting times."
+Q408-2019-CN-035,expand inherited answer key using existing translated option; evidence exact excerpt,"In a sliding-window protocol, packet sequence numbers use 3 bits and the send-window size is 5. What is the maximum receive-window size?
+A. 2
+B. 3
+C. 4
+D. 5",,Answer key: B.,"Apply send/receive window constraints within the sequence-number space. Text evidence: In a sliding-window protocol, packet sequence numbers use 3 bits and the send-window size is 5. What is the maximum receive-window size?
+A. 2
+B. 3
+C. 4
+D. 5","Assistant-proposed reannotation, pending independent human adjudication; not gold. Apply send/receive window constraints within the sequence-number space."
+Q408-2020-DSA-004,expand inherited answer key using existing translated option; evidence exact excerpt,"A forest F corresponds to a binary tree T. The preorder traversal of F is a, b, c, d, e, f and its inorder traversal is b, a, d, f, e, c. What is the postorder traversal of T?
+A. b, a, d, f, e, c
+B. b, d, f, e, c, a
+C. b, f, e, d, c, a
+D. f, e, d, c, b, a",,Answer key: C.,"Reconstruct/traverse the corresponding forest and binary tree. Text evidence: A forest F corresponds to a binary tree T. The preorder traversal of F is a, b, c, d, e, f and its inorder traversal is b, a, d, f, e, c. What is the postorder traversal of T?
+A. b, a, d, f, e, c
+B. b, d, f, e, c, a
+C. b, f, e, d, c, a
+D. f, e, d, c, b, a","Assistant-proposed reannotation, pending independent human adjudication; not gold. Reconstruct/traverse the corresponding forest and binary tree."
+Q408-2020-DSA-007,expand inherited answer key using existing translated option; evidence exact excerpt,"Using Kruskal's algorithm on the undirected weighted graph G, in which order are edges added to the minimum spanning tree?
+A. (b,f), (b,d), (a,e), (c,e), (b,e)
+B. (b,f), (b,d), (b,e), (a,e), (c,e)
+C. (a,e), (b,e), (c,e), (b,d), (b,f)
+D. (a,e), (c,e), (b,e), (b,f), (b,d)","Vertices: a, b, c, d, e, f. Undirected edges with weights: (a,b):20; (a,c):12; (a,e):9; (b,e):11; (b,d):6; (b,f):5; (c,e):10; (c,d):18; (d,e):14; (d,f):7.",Answer key: A.,"Execute Kruskal edge selection with cycle rejection. Text evidence: Using Kruskal's algorithm on the undirected weighted graph G, in which order are edges added to the minimum spanning tree?
+A. (b,f), (b,d), (a,e), (c,e), (b,e)
+B. (b,f), (b,d), (b,e), (a,e), (c,e)
+C. (a,e), (b,e), (c,e), (b,d), (b,f)
+D. (a,e), (c,e), (b,e), (b [Context: Vertices: a, b, c, d, e, f. Undirected edges with weights: (a,b):20; (a,c):12; (a,e):9; (b,e):11; (b,d):6; (b,f):5; (c,e):10; (c,d):18; (d,e):14; (d,f):7.]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute Kruskal edge selection with cycle rejection."
+Q408-2020-DSA-008,expand inherited answer key using existing translated option; evidence exact excerpt,"When an AOE network is used to estimate a project's schedule, which statement is correct?
+A. A critical path is a path from the source to the sink with the most edges.
+B. A critical path is a longest path from the source to the sink.
+C. Increasing the duration of any critical activity will not extend the project duration.
+D. Shortening the duration of any critical activity will shorten the project duration.",,Answer key: B.,"Distinguish longest-duration critical paths from edge-count and local shortening claims. Text evidence: When an AOE network is used to estimate a project's schedule, which statement is correct?
+A. A critical path is a path from the source to the sink with the most edges.
+B. A critical path is a longest path from the source to the sink.
+C. Increasing the duration","Assistant-proposed reannotation, pending independent human adjudication; not gold. Distinguish longest-duration critical paths from edge-count and local shortening claims."
+Q408-2020-COA-015,expand inherited answer key using existing translated option,"Which statement about the TLB and cache is incorrect?
+A. Both hit rates are related to program locality.
+B. Both require main-memory access after a miss.
+C. Miss handling for both can be implemented in hardware.
+D. Both are composed of DRAM.",,Answer key: D.,"Which statement about the TLB and cache is incorrect?
+A. Both hit rates are related to program locality.
+B. Both require main-memory access after a miss.
+C. Miss handling for both can be implemented in hardware.
+D. Both are composed of DRAM.","Codex provisional adjudication, not human gold. Adopt blind proposal: Recognize standard storage-technology and miss-handling properties of TLBs and caches. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2020-COA-022,expand inherited answer key using existing translated option; evidence exact excerpt,"A device uses cycle-stealing DMA for input and output. Each DMA data block contains 512 bytes, and the I/O interface has one 32-bit data buffer register. Which statement about input is incorrect?
+A. Whenever 32 bits of data are ready, the DMA controller issues a bus request.
+B. The DMA controller has higher priority than the CPU for bus ownership.
+C. The CPU cannot access main memory throughout the transfer of the entire data block.
+D. An interrupt request indicating DMA-transfer completion is generated when the data block transfer ends.",,Answer key: C.,"Relate cycle stealing to CPU memory access between individual DMA transfers. Text evidence: A device uses cycle-stealing DMA for input and output. Each DMA data block contains 512 bytes, and the I/O interface has one 32-bit data buffer register. Which statement about input is incorrect?
+A. Whenever 32 bits of data are ready, the DMA controller issues","Assistant-proposed reannotation, pending independent human adjudication; not gold. Relate cycle stealing to CPU memory access between individual DMA transfers."
+Q408-2020-OS-027,expand inherited answer key using existing translated option,"A system has six units each of resource types A and B. At time t, allocation and total requirements are as below. What is the result of the safety check?
+A. P1, P2, P3 is a safe sequence.
+B. P2, P1, P3 is a safe sequence.
+C. P2, P3, P1 is a safe sequence.
+D. No safe sequence exists.","Process | Allocated A | Allocated B | Total required A | Total required B
+P1 | 2 | 3 | 4 | 4
+P2 | 2 | 1 | 3 | 1
+P3 | 1 | 2 | 3 | 4",Answer key: B.,"A system has six units each of resource types A and B. At time t, allocation and total requirements are as below. What is the result of the safety check?
+A. P1, P2, P3 is a safe sequence.
+B. P2, P1, P3 is a safe sequence.
+C. P2, P3, P1 is a safe sequence.
+D. No safe sequence exists.","Codex provisional adjudication, not human gold. Adopt blind proposal: Calculate available and remaining resource vectors and execute the standard safety check. This operational interpretation is sufficient without raising the category for difficulty alone."
+Q408-2020-CN-033,expand inherited answer key using existing translated option; evidence exact excerpt,"Which protocol element(s) does the message-exchange diagram describe?
+I. Syntax
+II. Semantics
+III. Timing
+A. I only
+B. II only
+C. III only
+D. I, II and III","The diagram has two vertical time axes, sender on the left and receiver on the right, with time increasing downward. First, an arrow goes from the sender to the receiver. At its arrival, an arrow returns from the receiver to the sender. At that return arrow's arrival, another arrow leaves the sender toward the receiver (its drawn tip is between the axes). The arrows carry no message-content labels.",Answer key: C.,"Interpret unlabeled exchange arrows as timing rather than message syntax. Text evidence: Which protocol element(s) does the message-exchange diagram describe?
+I. Syntax
+II. Semantics
+III. Timing
+A. I only
+B. II only
+C. III only
+D. I, II and III [Context: The diagram has two vertical time axes, sender on the left and receiver on the right, with time increasing downward. First, an arrow goes from the sender to the]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Interpret unlabeled exchange arrows as timing rather than message syntax."
+Q408-2024-DSA-006,expand inherited answer key using existing translated option; evidence exact excerpt,"KMP uses the modified next array for pattern matching. For pattern S=""aabaab"", when a text character mismatches a character of S, what is the greatest distance S can slide to the right?
+A. 5
+B. 4
+C. 3
+D. 2",,Answer key: A.,"Construct modified KMP failure information and compute maximum shift. Text evidence: KMP uses the modified next array for pattern matching. For pattern S=""aabaab"", when a text character mismatches a character of S, what is the greatest distance S can slide to the right?
+A. 5
+B. 4
+C. 3
+D. 2","Assistant-proposed reannotation, pending independent human adjudication; not gold. Construct modified KMP failure information and compute maximum shift."
+Q408-2024-COA-020,expand inherited answer key using existing translated option; evidence exact excerpt,"A memory bus has clock rate 420 MHz and width 64 bits, transferring data twice per clock cycle. Bus transactions support bursts of at most eight data transfers: the address and read/write command are sent in cycle 1, and eight data transfers occur consecutively in cycles 4 through 7. What is the bus's total bandwidth (maximum data rate)?
+A. 3.84 GB/s
+B. 6.72 GB/s
+C. 30.72 GB/s
+D. 53.76 GB/s",,Answer key: B.,"Compute peak bus bandwidth from width, rate and transfers per cycle. Text evidence: A memory bus has clock rate 420 MHz and width 64 bits, transferring data twice per clock cycle. Bus transactions support bursts of at most eight data transfers: the address and read/write command are sent in cycle 1, and eight data transfers occur consecutivel","Assistant-proposed reannotation, pending independent human adjudication; not gold. Compute peak bus bandwidth from width, rate and transfers per cycle."
+Q408-2024-CN-033,expand inherited answer key using existing translated option; evidence exact excerpt,"Given the packet-switched network and link bandwidths below, approximately what is the maximum throughput from H1 to H2?
+A. 1 Mb/s
+B. 10 Mb/s
+C. 100 Mb/s
+D. 1000 Mb/s",H1--left router:10 Mb/s; right router--H2:10 Mb/s. Between the left and right routers are three paths: a direct 1 Mb/s link; a path via a top router with 1000 Mb/s on each of its two links; and a path via a bottom router with 100 Mb/s on each of its two links. No other links are shown.,Answer key: B.,"Identify end-to-end bottlenecks across alternative paths and host links. Text evidence: Given the packet-switched network and link bandwidths below, approximately what is the maximum throughput from H1 to H2?
+A. 1 Mb/s
+B. 10 Mb/s
+C. 100 Mb/s
+D. 1000 Mb/s [Context: H1--left router:10 Mb/s; right router--H2:10 Mb/s. Between the left and right routers are three paths: a direct 1 Mb/s link; a path via a top router with 1000 M]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Identify end-to-end bottlenecks across alternative paths and host links."
+Q408-2024-CN-038,expand inherited answer key using existing translated option; evidence exact excerpt,"Host H sends a 3000 B message to a server over TCP. RTT=10 ms, MSL=30 s, MSS=1000 B. Ignore TCP-segment transmission delay. After the message is sent, H is the first to request connection closure. From H's request to establish the TCP connection until H enters CLOSED, what is the minimum time?
+A. 30.03 s
+B. 30.04 s
+C. 60.03 s
+D. 60.04 s",,Answer key: D.,"Combine connection setup, message rounds, teardown and TIME_WAIT. Text evidence: Host H sends a 3000 B message to a server over TCP. RTT=10 ms, MSL=30 s, MSS=1000 B. Ignore TCP-segment transmission delay. After the message is sent, H is the first to request connection closure. From H's request to establish the TCP connection until H enters","Assistant-proposed reannotation, pending independent human adjudication; not gold. Combine connection setup, message rounds, teardown and TIME_WAIT."
+Q408-2024-DSA-041,evidence exact excerpt,"Design int uniquely(MGraph G) to determine whether directed graph G has a unique topological ordering. Return 1 if it does, and 0 otherwise.
+(1) Explain the basic design idea.
+(2) Describe the algorithm in C or C++, with comments at key points.","On 26 October 2023, the Shenzhou-17 crewed spacecraft was successfully launched. A crewed spaceflight project contains many subprojects; identifying prerequisites helps coordinate their implementation. This can be abstracted as a directed-graph topological-ordering problem. G uses an adjacency matrix and the following type:
+typedef struct {
+    int numVertices, numEdges; // numbers of vertices and directed edges
+    char VerticesList[MAXV]; // vertex table; MAXV is a predefined constant
+    int Edge[MAXV][MAXV]; // adjacency matrix
+} MGraph;","Summary of the supplied solution: Build an indegree array degree[] for G. Repeatedly select an indegree-zero vertex v and decrease the indegrees of all its outgoing neighbours. A unique topological ordering exists if and only if exactly one indegree-zero vertex is available at every step and G.numVertices vertices are processed. Return 1 in that case; return 0 if no topological ordering exists or more than one is possible. This is a solution summary, not a full transcription of the C implementation.","Construct and implement unique-topological-order detection with indegree choices. Text evidence: Design int uniquely(MGraph G) to determine whether directed graph G has a unique topological ordering. Return 1 if it does, and 0 otherwise.
+(1) Explain the basic design idea.
+(2) Describe the algorithm in C or C++, with comments at key points. [Context: On 26 October 2023, the Shenzhou-17 crewed spacecraft was successfully launched. A crewed spaceflight project contains many subprojects; identifying prerequisit]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Construct and implement unique-topological-order detection with indegree choices."
+Q408-2025-DSA-001,expand inherited answer key using existing translated option; evidence exact excerpt,"What is the time complexity of the following nested-loop fragment?
+A. O(log n)
+B. O(n)
+C. O(n log n)
+D. O(n^2)","Let i and j be integer loop variables and count initially 0. Source pseudocode, with only the malformed declaration and printed comparator =< normalized for readability:
+for(i=1;i*i<=n;i++)
+ for(j=1;j<=i;j++) count++;
+The paper prints the declaration as int count=0; i,j; and the inner test as j=<i. The initial values 1 and the inclusive bounds are retained, not replaced with the answer booklet's zero-based strict-bound variant.",Answer key: B.,"Derive the nested-loop sum up to square-root n. Text evidence: What is the time complexity of the following nested-loop fragment?
+A. O(log n)
+B. O(n)
+C. O(n log n)
+D. O(n^2) [Context: Let i and j be integer loop variables and count initially 0. Source pseudocode, with only the malformed declaration and printed comparator =< normalized for rea]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Derive the nested-loop sum up to square-root n."
+Q408-2025-COA-014,expand inherited answer key using existing translated option; evidence exact excerpt,"On an 8-bit-word computer, signed integers x and y have two's-complement representations [x] = A3H and [y] = 75H. What are the value of x - y produced by the two's-complement adder/subtractor and the overflow flag OF, respectively?
+A. 24, 0
+B. 24, 1
+C. 46, 0
+D. 46, 1",,Answer key: D.,"Execute 8-bit subtraction with wraparound and signed-overflow detection. Text evidence: On an 8-bit-word computer, signed integers x and y have two's-complement representations [x] = A3H and [y] = 75H. What are the value of x - y produced by the two's-complement adder/subtractor and the overflow flag OF, respectively?
+A. 24, 0
+B. 24, 1
+C. 46, 0
+D","Assistant-proposed reannotation, pending independent human adjudication; not gold. Execute 8-bit subtraction with wraparound and signed-overflow detection."
+Q408-2025-DSA-042,evidence exact excerpt,"A project contains twelve activities represented by the AOE network below; edge labels specify activity and duration. Use activity names in your answers.
+(1) What is the minimum project duration, and which activities are critical?
+(2) To complete the project in minimum time, which activities could run concurrently with e?
+(3) Which activity has the greatest time slack, and what is it?
+(4) The project starts at time 0, but b starts at time 6. With all other durations unchanged, what is the largest duration b may have without delaying the project? If b's duration is unchanged, which activity can instead be shortened to avoid delay?","Events:1,2,3,4,5,6,7. Directed activities (start->end,duration):
+a:1->3,2
+b:1->2,5
+c:3->6,1
+d:1->4,3
+e:3->4,3
+f:4->2,4
+g:4->6,1
+j:4->5,1
+k:2->5,2
+l:6->7,1
+m:4->7,4
+n:7->5,3
+These are all twelve source edges. The original uses l on 6->7; the answer booklet's redrawn diagram calls that edge h.","Summary of the supplied answers: (1) Minimum duration 12; critical activities a,e,m,n. (2) b,c,d can run concurrently with e. (3) j has greatest slack, 6. (4) b must be shortened to duration 4; otherwise shorten k to duration 1.","Combine AOE timing, concurrent activities, slack and delayed-start constraints. Text evidence: A project contains twelve activities represented by the AOE network below; edge labels specify activity and duration. Use activity names in your answers.
+(1) What is the minimum project duration, and which activities are critical?
+(2) To complete the project i [Context: Events:1,2,3,4,5,6,7. Directed activities (start->end,duration):
+a:1->3,2
+b:1->2,5
+c:3->6,1
+d:1->4,3
+e:3->4,3
+f:4->2,4
+g:4->6,1
+j:4->5,1
+k:2->5,2
+l:6->7,1
+m:4->]","Assistant-proposed reannotation, pending independent human adjudication; not gold. Combine AOE timing, concurrent activities, slack and delayed-start constraints."
+Q408-2012-CN-040,candidate Bloom revised,"The diagram shows email transmission and reception between user 1 and user 2: user 1→(1)→user 1's mail server→(2)→user 2's mail server→(3)→user 2. Which application-layer protocols can be used in stages 1, 2 and 3 respectively?
+A. SMTP, SMTP, SMTP
+B. POP3, SMTP, POP3
+C. POP3, SMTP, SMTP
+D. SMTP, SMTP, POP3",,"D. SMTP, SMTP, POP3","The diagram shows email transmission and reception between user 1 and user 2: user 1→(1)→user 1's mail server→(2)→user 2's mail server→(3)→user 2. Which application-layer protocols can be used in stages 1, 2 and 3 respectively?",Map email transmission stages to application-layer protocols.
+Q408-2014-DSA-001,candidate Bloom revised,"What is the time complexity of the following code? count=0; for(k=1;k<=n;k*=2) for(j=1;j<=n;j++) count++;
+A. O(log₂n)
+B. O(n)
+C. O(nlog₂n)
+D. O(n²)",,C. O(nlog₂n),What is the time complexity of the following code? count=0; for(k=1;k<=n;k*=2) for(j=1;j<=n;j++) count++;,Determine the combined iteration counts of the two loops.
+Q408-2015-OS-026,candidate Bloom revised,"System S1 uses deadlock avoidance and S2 uses deadlock detection. Which statements are correct? I. S1 restricts the order in which users request resources, while S2 does not. II. S1 requires information on the total resources needed by a process, while S2 does not. III. S1 will not allocate resources to a process if doing so may cause deadlock, while S2 will.
+A. I and II only
+B. II and III only
+C. I and III only
+D. I, II and III",,B. II and III only,"System S1 uses deadlock avoidance and S2 uses deadlock detection. Which statements are correct? I. S1 restricts the order in which users request resources, while S2 does not. II. S1 requires information on the total resources needed by a process, while S2 does not. III. S1 will not allocate resources to a process if doing so may cause deadlock, while S2 will.",Compare resource information and allocation behaviour of two deadlock strategies.
+Q408-2016-DSA-007,candidate Bloom revised,"If a directed graph with n vertices and e arcs is stored using adjacency lists, what is the time complexity of topological sorting?
+A. O(n)
+B. O(n+e)
+C. O(n²)
+D. O(ne)",,B. O(n+e),"If a directed graph with n vertices and e arcs is stored using adjacency lists, what is the time complexity of topological sorting?",Relate adjacency-list storage to complexity of topological sorting.
+Q408-2016-CN-039,candidate Bloom revised,"If H1 and H2 have default gateway 192.168.3.1 and subnet mask 255.255.255.128, while H3 and H4 both have default gateway 192.168.3.254 and subnet mask 255.255.255.128, which of the following may occur?
+A. H1 cannot communicate normally with H2 via IP
+B. Neither H2 nor H4 can access the Internet
+C. H1 cannot communicate normally with H3 via IP
+D. H3 cannot communicate normally with H4 via IP","Shared topology for Q33–41: routers R1, R2 and R3 are interconnected in a triangle. R1 connects to the Internet (web server S: 130.18.10.1); its address on the R1–R2 link is 201.1.3.9. R2 port L0 connects to R1 and is marked NAT; L1 connects to R3 (R3-side address 201.1.3.1). E0 connects to 201.1.1.0/24, with DNS server 201.1.1.1; network 201.1.2.0/25 is shown next to R3. R2 E1 (192.168.3.254) connects to a 100Base-T switch, which directly connects H1 (192.168.3.2), H2 (192.168.3.3) and a 100Base-T hub. The hub connects H3 (192.168.3.251) and H4 (192.168.3.252). All four hosts have default DNS server 201.1.1.1.",C. H1 cannot communicate normally with H3 via IP,"If H1 and H2 have default gateway 192.168.3.1 and subnet mask 255.255.255.128, while H3 and H4 both have default gateway 192.168.3.254 and subnet mask 255.255.255.128, which of the following may occur?",Determine reachability under the given subnet masks and gateway addresses.

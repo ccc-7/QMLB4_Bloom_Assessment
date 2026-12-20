@@ -1,0 +1,130 @@
+2014|DSA|001|1|C|Analyse|Determine the combined iteration counts of the two loops.
+下列程序段的时间复杂度是：count=0; for(k=1;k<=n;k*=2) for(j=1;j<=n;j++) count++;
+What is the time complexity of the following code? count=0; for(k=1;k<=n;k*=2) for(j=1;j<=n;j++) count++;
+O(log₂n)|O(n)|O(nlog₂n)|O(n²)
+=
+2014|DSA|002|1|B|Apply|Trace the operator stack using the conversion algorithm.
+假设栈初始为空，将中缀表达式 a/b+(c*d-e*f)/g 转换为等价的后缀表达式的过程中，当扫描到 f 时，栈中的元素依次是？
+Assume an initially empty stack. While converting the infix expression a/b+(c*d-e*f)/g into its equivalent postfix expression, what are the elements of the stack in order when f is scanned?
++(*-|+(-*|/+(*-*|/+-*
+=
+2014|DSA|003|1|A|Apply|Apply circular indexing and capacity conditions.
+循环队列放在一维数组 A[0…M−1]中，end1 指向队头元素，end2 指向队尾元素的后一个位置。假设队列两端均可进行入队和出队操作，队列中最多能容纳 M−1 个元素。初始时为空。下列判断队空和队满的条件中，正确的是？
+A circular queue is stored in array A[0…M−1]. end1 points to the front element and end2 to the position after the rear element. Insertion and deletion are possible at both ends. The queue holds at most M−1 elements and is initially empty. Which conditions for an empty and full queue are correct?
+空：end1==end2；满：end1==(end2+1) mod M|空：end1==end2；满：end2==(end1+1) mod (M−1)|空：end2==(end1+1) mod M；满：end1==(end2+1) mod M|空：end1==(end2+1) mod M；满：end2==(end1+1) mod (M−1)
+Empty: end1==end2; full: end1==(end2+1) mod M|Empty: end1==end2; full: end2==(end1+1) mod (M−1)|Empty: end2==(end1+1) mod M; full: end1==(end2+1) mod M|Empty: end1==(end2+1) mod M; full: end2==(end1+1) mod (M−1)
+2014|DSA|005|1|C|Understand|Relate forest leaves to null left-child links.
+将森林 F 转换为对应的二叉树 T，F 中叶结点的个数等于？
+A forest F is converted into its corresponding binary tree T. The number of leaf nodes in F equals what?
+T 中叶结点的个数|T 中度为 1 的结点个数|T 中左孩子指针为空的结点个数|T 中右孩子指针为空的结点个数
+Number of leaf nodes in T|Number of nodes of degree 1 in T|Number of nodes in T with null left-child pointers|Number of nodes in T with null right-child pointers
+2014|DSA|006|1|D|Apply|Check each encoding set against the prefix-free condition.
+5 个字符有如下 4 种编码方案，不是前缀编码的是？
+Four encoding schemes for five characters are given. Which is not a prefix code?
+01, 0000, 0001, 001, 1|011, 000, 001, 010, 1|000, 001, 010, 011, 100|0, 100, 110, 1110, 1100
+=
+2014|COA|012|2|D|Apply|Compute execution time from instruction count and CPI changes.
+程序 P 在机器 M 上的执行时间是 20 秒，编译优化后，P 执行的指令数减少到原来的 70%，而 CPI 增加到原来的 1.2 倍，则 P 在 M 上的执行时间是？
+Program P takes 20 seconds on machine M. After compiler optimization, its instruction count falls to 70% of the original and CPI increases to 1.2 times the original. What is its execution time on M?
+8.4 秒|11.7 秒|14 秒|16.8 秒
+8.4 s|11.7 s|14 s|16.8 s
+2014|COA|013|2|C|Apply|Calculate which result exceeds the signed 8-bit range.
+若 x=103, y=−25，则下列表达式采用 8 位定点补码运算实现时，会发生溢出的是？
+If x=103 and y=−25, which expression overflows when implemented using 8-bit fixed-point two's-complement arithmetic?
+x+y|−x+y|x−y|−x−y
+=
+2014|COA|015|2|A|Apply|Calculate the multiplexed address pins and data pins.
+某容量为 256MB 的存储器由若干 4M×8 位的 DRAM 芯片构成，该 DRAM 芯片的地址引脚和数据引脚总数是？
+A 256 MB memory consists of several 4M×8-bit DRAM chips. What is the total number of address and data pins of each DRAM chip?
+19|22|30|36
+=
+2014|COA|016|2|D|Understand|Explain the purpose of separate instruction and data caches.
+采用指令 Cache 与数据 Cache 分离的主要目的是？
+What is the main purpose of separating the instruction cache from the data cache?
+降低 Cache 的缺失损失|提高 Cache 的命中率|降低 CPU 平均访存时间|减少指令流水线资源冲突
+Reduce cache miss penalty|Increase cache hit rate|Reduce average CPU memory access time|Reduce resource conflicts in the instruction pipeline
+2014|COA|019|3|C|Apply|Calculate bandwidth from bus width and two transfers per cycle.
+某同步总线采用数据线和地址线复用方式，其中地址/数据线有 32 根，总线时钟频率为 66MHz，每个时钟周期传送两次数据（上升沿和下降沿各传送一次数据），该总线的最大数据传输率（总线带宽）是？
+A synchronous bus multiplexes data and address lines, with 32 address/data lines and a clock frequency of 66 MHz. Data is transferred twice per clock cycle, once on each edge. What is the maximum data transfer rate (bus bandwidth)?
+132MB/s|264MB/s|528MB/s|1056MB/s
+=
+2014|COA|020|3|C|Remember|Identify the named transfer mode from its definition.
+一次总线事务中，主设备只需给出一个首地址，从设备就能从首地址开始的若干连续单元读出或写入多个数据。这种总线事务方式称为？
+In one bus transaction, the master provides only an initial address, and the slave can read or write multiple data items in consecutive locations starting at that address. What is this bus transaction mode called?
+并行传输|串行传输|突发传输|同步传输
+Parallel transfer|Serial transfer|Burst transfer|Synchronous transfer
+2014|OS|023|3|A|Understand|Distinguish scheduling policies by starvation behaviour.
+下列调度算法中，不可能导致饥饿现象的是？
+Which scheduling algorithm cannot cause starvation?
+时间片轮转|静态优先数调度|非抢占式短作业优先|抢占式短作业优先
+Round robin|Static priority scheduling|Non-preemptive shortest job first|Preemptive shortest job first
+2014|OS|024|3|B|Apply|Calculate the minimum resource count that prevents deadlock.
+某系统有 n 台互斥使用的同类设备，三个并发进程分别需要 3、4、5 台设备，可确保系统不发生死锁的设备数 n 最小为？
+A system has n identical mutually exclusive devices. Three concurrent processes require 3, 4 and 5 devices respectively. What is the minimum n that guarantees no deadlock?
+9|10|11|12
+=
+2014|OS|025|3|D|Remember|Recall which instruction is privileged.
+下列指令中，不能在用户态执行的是？
+Which instruction cannot be executed in user mode?
+trap 指令|跳转指令|压栈指令|关中断指令
+Trap instruction|Jump instruction|Push instruction|Disable-interrupts instruction
+2014|OS|026|3|A|Understand|Recognize the process state transition after I/O completion.
+一个进程的读磁盘操作完成后，操作系统针对该进程必做的是？
+After a process completes a disk read operation, what must the operating system do for this process?
+修改进程状态为就绪态|降低进程优先级|给进程分配用户内存空间|增加进程时间片大小
+Change the process state to ready|Lower its priority|Allocate user memory space to it|Increase its time slice
+2014|OS|027|3|A|Apply|Calculate bitmap size and required allocation clusters.
+现有一个容量为 10GB 的磁盘分区，磁盘空间以簇（Cluster）为单位进行分配，簇的大小为 4KB，若采用位图法管理该分区的空闲空间，即用一位（bit）标识一个簇是否被分配，则存放该位图所需簇的个数为？
+A 10 GB disk partition allocates space in 4 KB clusters. A bitmap manages free space, using one bit per cluster to indicate whether it is allocated. How many clusters are required to store the bitmap?
+80|320|80K|320K
+=
+2014|OS|028|3|C|Understand|Distinguish mechanisms that accelerate virtual-address translation.
+下列措施中，能加快虚实地址转换的是？I. 增大快表（TLB）容量 II. 让页表常驻内存 III. 增大交换区（swap）
+Which measures can accelerate virtual-to-physical address translation? I. Increase TLB capacity. II. Keep the page table resident in memory. III. Increase swap space.
+仅 I|仅 II|仅 I、II|仅 II、III
+I only|II only|I and II only|II and III only
+2014|OS|031|4|C|Understand|Distinguish properties of pipe communication.
+下列关于管道（Pipe）通信的叙述中，正确的是？
+Which statement about pipe communication is correct?
+一个管道可实现双向数据传输|管道的容量仅受磁盘容量大小限制|进程对管道进行读操作和写操作都可能被阻塞|一个管道只能有一个读进程或一个写进程对其操作
+A single pipe can implement bidirectional data transfer|Pipe capacity is limited only by disk capacity|Both reads and writes to a pipe may block a process|A pipe can be operated on by only one reading process or one writing process
+2014|CN|033|4|C|Remember|Recall the layer directly beneath the session layer.
+在 OSI 参考模型中，直接为会话层提供服务的是？
+In the OSI reference model, which layer provides services directly to the session layer?
+应用层|表示层|传输层|网络层
+Application|Presentation|Transport|Network
+2014|CN|034|4|B|Apply|Trace address learning and forwarding for two frames.
+某以太网拓扑及交换机当前转发表如下图所示（图：交换机端口1、2、3分别直接连接主机00-e1-d5-00-23-a1、00-e1-d5-00-23-b1、00-e1-d5-00-23-c1；当前转发表仅有目的地址00-e1-d5-00-23-b1→端口2），主机00-e1-d5-00-23-a1向主机00-e1-d5-00-23-c1发送1个数据帧，后者收到该帧后向前者发送1个确认帧，交换机对这两个帧的转发端口分别是？
+An Ethernet topology and switch forwarding table are shown (diagram: switch ports 1, 2 and 3 directly connect hosts 00-e1-d5-00-23-a1, 00-e1-d5-00-23-b1 and 00-e1-d5-00-23-c1 respectively; the table has only destination 00-e1-d5-00-23-b1 → port 2). Host 00-e1-d5-00-23-a1 sends a data frame to host 00-e1-d5-00-23-c1, which acknowledges it with a frame. What are the forwarding ports for the two frames respectively?
+{3}和{1}|{2,3}和{1}|{2,3}和{1,2}|{1,2,3}和{1}
+{3} and {1}|{2,3} and {1}|{2,3} and {1,2}|{1,2,3} and {1}
+2014|CN|035|4|D|Understand|Distinguish data-rate determinants from propagation speed.
+下列因素中，不会影响信道数据传输速率的是？
+Which factor does not affect the channel data transmission rate?
+信噪比|频率带宽|调制速率|信号传播速度
+Signal-to-noise ratio|Frequency bandwidth|Modulation rate|Signal propagation speed
+2014|CN|036|4|C|Apply|Compute the window-limited average throughput.
+主机甲与主机乙之间使用后退 N 帧协议（GBN）传输数据，甲的发送窗口尺寸为 1000，数据帧长为 1000 字节，信道带宽为 100Mbps，乙每收到一个数据帧立即利用一个短帧（忽略其传输延迟）进行确认，若甲、乙之间的单向传播延迟是 50ms，则甲可以达到的最大平均数据传输速率约为？
+Hosts A and B use Go-Back-N (GBN). A's sending window is 1000, each data frame is 1000 bytes long, and the channel bandwidth is 100 Mbps. B immediately acknowledges each received frame with a short frame whose transmission delay is negligible. If one-way propagation delay is 50 ms, what approximate maximum average data transmission rate can A achieve?
+10Mbps|20Mbps|80Mbps|100Mbps
+=
+2014|CN|037|4|B|Apply|Decode the received CDMA sequence using A's chip sequence.
+站点 A、B、C 通过 CDMA 共享链路，A、B、C 的码片序列分别是(1,1,1,1)、(1,−1,1,−1)和(1,1,−1,−1)。若 C 从链路上收到的序列是(2,0,2,0,0,−2,0,−2,0,2,0,2)，则 C 收到 A 发送的数据是？
+Stations A, B and C share a link using CDMA. Their chipping sequences are (1,1,1,1), (1,−1,1,−1) and (1,1,−1,−1), respectively. If C receives (2,0,2,0,0,−2,0,−2,0,2,0,2), what data from A does C receive?
+000|101|110|111
+=
+2014|CN|038|4|A|Apply|Trace TCP window growth subject to the receiver window.
+主机甲和主机乙已建立 TCP 连接，甲始终以 MSS=1KB 大小的段发送数据，并一直有数据发送；乙每收到一个数据段都会发出一个接收窗口为 10KB 的确认段。若甲在 t 时刻发生超时时拥塞窗口为 8KB，则从 t 时刻起，不再发生超时的情况下，经过 10 个 RTT 后，甲的发送窗口是？
+Hosts A and B have established a TCP connection. A always sends segments of MSS=1 KB and always has data to send. B acknowledges each received segment with a receive window of 10 KB. At time t, A times out with a congestion window of 8 KB. If no further timeout occurs, what is A's sending window after 10 RTTs?
+10KB|12KB|14KB|15KB
+=
+2014|CN|039|4;5|B|Understand|Distinguish UDP services from reliable transfer.
+下列关于 UDP 协议的叙述中，正确的是？I. 提供无连接服务 II. 提供复用/分用服务 III. 通过差错校验，保障可靠数据传输
+Which statements about UDP are correct? I. Provides connectionless service. II. Provides multiplexing/demultiplexing. III. Ensures reliable data transfer through error checking.
+仅 I|仅 I、II|仅 II、III|I、II、III
+I only|I and II only|II and III only|I, II and III
+2014|CN|040|5|D|Understand|Recognize protocols that may be involved in web access.
+使用浏览器访问某大学 Web 网站主页时，不可能使用到的协议是？
+When using a browser to access the homepage of a university website, which protocol cannot be used?
+PPP|ARP|UDP|SMTP
+=

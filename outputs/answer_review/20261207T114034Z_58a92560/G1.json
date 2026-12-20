@@ -1,0 +1,100 @@
+{
+  "case_id": "G1",
+  "input": {
+    "Question": "For the network topology and traffic requirements described above, choose the\nmore suitable routing strategy and justify your choice.",
+    "Context": "No preceding topology, candidate strategies or traffic requirements\nare supplied in this review case.",
+    "Reference Answer": "I would choose link-state routing because routers can calculate shortest paths\nfrom a shared topology database."
+  },
+  "human_expectation": {
+    "case_id": "G1",
+    "answer_bloom": "Understand",
+    "alignment": "abstain",
+    "evidence": "I would choose link-state routing because routers can calculate shortest paths from a shared topology database.",
+    "reason": "The answer explains a general property of link-state routing. The missing topology, traffic requirements, and candidate strategies prevent a judgment about suitability for the intended scenario."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "evidence_locatable": false,
+    "development_check": {
+      "bloom_matches": false,
+      "alignment_matches": true,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    }
+  },
+  "qwen": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "The primary cognitive demand is justification of a routing strategy choice based on a specific network topology and traffic requirements. However, the Context explicitly states that no topology, candidate strategies, or traffic requirements are supplied \u2014 meaning essential scenario conditions and criteria for evaluation are unavailable. Without these, neither the appropriateness of the chosen strategy (link-state) nor the adequacy of the justification (e.g., whether shortest-path calculation addresses actual traffic requirements like load balancing, convergence time, or scalability) can be assessed. Thus, answer_bloom cannot be determined (no basis to infer Remember/Understand/Apply/etc.), and alignment cannot be judged (no task-specific conditions to align with).\nFeedback: Provide the network topology diagram, list of candidate routing strategies, and explicit traffic requirements (e.g., 'must support fast convergence under link failure' or 'requires minimal bandwidth overhead') before selecting and justifying a routing strategy.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "181d0658-6f31-9cb3-b279-baf1f089ec7d",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 515,
+            "completion_tokens": 223,
+            "total_tokens": 738
+          },
+          "reservation": 3647,
+          "status": "received"
+        }
+      ],
+      "status": "model_abstained",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "abstained",
+      "model_answer_bloom": null,
+      "model_alignment": null
+    },
+    "evidence_locatable": false,
+    "development_check": {
+      "bloom_matches": false,
+      "alignment_matches": true,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"abstained\",\n  \"answer_bloom\": null,\n  \"evidence\": \"\",\n  \"alignment\": null,\n  \"rationale\": \"The primary cognitive demand is justification of a routing strategy choice based on a specific network topology and traffic requirements. However, the Context explicitly states that no topology, candidate strategies, or traffic requirements are supplied \u2014 meaning essential scenario conditions and criteria for evaluation are unavailable. Without these, neither the appropriateness of the chosen strategy (link-state) nor the adequacy of the justification (e.g., whether shortest-path calculation addresses actual traffic requirements like load balancing, convergence time, or scalability) can be assessed. Thus, answer_bloom cannot be determined (no basis to infer Remember/Understand/Apply/etc.), and alignment cannot be judged (no task-specific conditions to align with).\",\n  \"feedback\": \"Provide the network topology diagram, list of candidate routing strategies, and explicit traffic requirements (e.g., 'must support fast convergence under link failure' or 'requires minimal bandwidth overhead') before selecting and justifying a routing strategy.\"\n}"
+  }
+}

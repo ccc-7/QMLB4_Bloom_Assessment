@@ -1,0 +1,116 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID
+Q408-2015-DSA-002,DSA,"2015 408 question paper, Question 002; original_language=zh; English translation/normalization","How many different binary trees have the preorder sequence a,b,c,d?
+A. 13
+B. 14
+C. 15
+D. 16",,Apply,"How many different binary trees have the preorder sequence a,b,c,d?",Calculate the number of binary trees with a fixed preorder.,B. 14,,,,,G408-2015-002
+Q408-2015-DSA-003,DSA,"2015 408 question paper, Question 003; original_language=zh; English translation/normalization","Which pair of weight sequences along paths from the root to two leaf nodes can belong to the same Huffman tree?
+A. 24,10,5 and 24,10,7
+B. 24,10,5 and 24,12,7
+C. 24,10,10 and 24,14,11
+D. 24,10,5 and 24,14,6",,Analyse,Which pair of weight sequences along paths from the root to two leaf nodes can belong to the same Huffman tree?,Check whether two weight paths can coexist in a Huffman tree.,"D. 24,10,5 and 24,14,6",,,,,G408-2015-003
+Q408-2015-DSA-005,DSA,"2015 408 question paper, Question 005; original_language=zh; English translation/normalization","Let a directed graph G=(V,E) have vertices V={v₀,v₁,v₂,v₃} and edges E={<v₀,v₁>,<v₀,v₂>,<v₀,v₃>,<v₁,v₃>}. How many different depth-first traversal sequences are possible starting from v₀?
+A. 2
+B. 3
+C. 4
+D. 5",,Apply,"Let a directed graph G=(V,E) have vertices V={v₀,v₁,v₂,v₃} and edges E={<v₀,v₁>,<v₀,v₂>,<v₀,v₃>,<v₁,v₃>}. How many different depth-first traversal sequences are possible starting from v₀?",Enumerate possible depth-first traversals of a given graph.,D. 5,,,,,G408-2015-005
+Q408-2015-DSA-010,DSA,"2015 408 question paper, Question 010; original_language=zh; English translation/normalization","Given a min-heap 8,15,10,21,34,16,12, the heap must be rebuilt after deleting key 8. How many comparisons between keys are made during this process?
+A. 1
+B. 2
+C. 3
+D. 4",,Apply,"Given a min-heap 8,15,10,21,34,16,12, the heap must be rebuilt after deleting key 8. How many comparisons between keys are made during this process?",Trace comparisons during heap reconstruction.,C. 3,,,,,G408-2015-010
+Q408-2015-COA-012,COA,"2015 408 question paper, Question 012; original_language=zh; English translation/normalization","Which can computer hardware execute directly? I. Machine-language program. II. Assembly-language program. III. Hardware description language program.
+A. I only
+B. I and II only
+C. I and III only
+D. I, II and III",,Remember,Which can computer hardware execute directly? I. Machine-language program. II. Assembly-language program. III. Hardware description language program.,Recall which program representation hardware directly executes.,A. I only,,,,,G408-2015-012
+Q408-2015-COA-013,COA,"2015 408 question paper, Question 013; original_language=zh; English translation/normalization","What is the smallest integer representable by an 8-bit binary two's-complement number consisting of three 1s and five 0s?
+A. −126
+B. −125
+C. −32
+D. −3",,Apply,What is the smallest integer representable by an 8-bit binary two's-complement number consisting of three 1s and five 0s?,Construct the minimum signed two's-complement value with three ones.,B. −125,,,,,G408-2015-013
+Q408-2015-COA-014,COA,"2015 408 question paper, Question 014; original_language=zh; English translation/normalization","Which statements about floating-point addition and subtraction are correct? I. Exponent alignment does not cause exponent overflow or underflow. II. Right normalization and mantissa rounding can cause exponent overflow. III. Left normalization can cause exponent underflow. IV. Mantissa overflow does not necessarily mean result overflow.
+A. II and III only
+B. I, II and IV only
+C. I, III and IV only
+D. I, II, III and IV",,Understand,Which statements about floating-point addition and subtraction are correct? I. Exponent alignment does not cause exponent overflow or underflow. II. Right normalization and mantissa rounding can cause exponent overflow. III. Left normalization can cause exponent underflow. IV. Mantissa overflow does not necessarily mean result overflow.,Distinguish exponent and mantissa overflow conditions.,"D. I, II, III and IV",,,,,G408-2015-014
+Q408-2015-COA-017,COA,"2015 408 question paper, Question 017; original_language=zh; English translation/normalization","Which memory requires periodic refresh during operation?
+A. SRAM
+B. SDRAM
+C. ROM
+D. FLASH",,Remember,Which memory requires periodic refresh during operation?,Recall which memory technology requires refresh.,B. SDRAM,,,,,G408-2015-017
+Q408-2015-COA-018,COA,"2015 408 question paper, Question 018; original_language=zh; English translation/normalization","A computer uses four-bank interleaved memory. The main-memory address sequence (decimal) on the memory bus is 8005,8006,8007,8008,8001,8002,8003,8004,8000. Which pair of addresses may cause a memory-access conflict?
+A. 8004 and 8008
+B. 8002 and 8007
+C. 8001 and 8008
+D. 8000 and 8004",,Apply,"A computer uses four-bank interleaved memory. The main-memory address sequence (decimal) on the memory bus is 8005,8006,8007,8008,8001,8002,8003,8004,8000. Which pair of addresses may cause a memory-access conflict?",Identify consecutive accesses mapped to the same memory bank.,D. 8000 and 8004,,,,,G408-2015-018
+Q408-2015-COA-020,COA,"2015 408 question paper, Question 020; original_language=zh; English translation/normalization","A disk rotates at 7200 rpm, has an average seek time of 8 ms, and contains 1000 sectors per track. What is the approximate average access time for one sector?
+A. 8.1ms
+B. 12.2ms
+C. 16.3ms
+D. 20.5ms",,Apply,"A disk rotates at 7200 rpm, has an average seek time of 8 ms, and contains 1000 sectors per track. What is the approximate average access time for one sector?","Calculate access time from seek, rotational latency and transfer time.",B. 12.2ms,,,,,G408-2015-020
+Q408-2015-OS-023,OS,"2015 408 question paper, Question 023; original_language=zh; English translation/normalization","When handling an external interrupt, what should be saved by the operating system?
+A. Contents of the program counter (PC)
+B. Contents of general-purpose registers
+C. Contents of the TLB
+D. Contents of the cache",,Remember,"When handling an external interrupt, what should be saved by the operating system?",Recall which register contents are saved by the OS during an interrupt.,B. Contents of general-purpose registers,,,,,G408-2015-023
+Q408-2015-OS-024,OS,"2015 408 question paper, Question 024; original_language=zh; English translation/normalization","Assume the following instructions are already loaded into the instruction register. Which cannot cause the CPU to switch from user mode to kernel (system) mode during execution?
+A. DIV R0,R1; (R0)/(R1)→R0
+B. INT n; generate a software interrupt
+C. NOT R0; negate the bits of R0
+D. MOV R0,addr; load memory data at addr into R0",,Understand,Assume the following instructions are already loaded into the instruction register. Which cannot cause the CPU to switch from user mode to kernel (system) mode during execution?,Distinguish instructions that can cause a transition to kernel mode.,C. NOT R0; negate the bits of R0,,,,,G408-2015-024
+Q408-2015-OS-025,OS,"2015 408 question paper, Question 025; original_language=zh; English translation/normalization","Which event causes a process to move from running to ready state?
+A. Execute P(wait)
+B. Memory allocation fails
+C. Start an I/O device
+D. Be preempted by a higher-priority process",,Understand,Which event causes a process to move from running to ready state?,Identify the event causing a running-to-ready transition.,D. Be preempted by a higher-priority process,,,,,G408-2015-025
+Q408-2015-OS-026,OS,"2015 408 question paper, Question 026; original_language=zh; English translation/normalization","System S1 uses deadlock avoidance and S2 uses deadlock detection. Which statements are correct? I. S1 restricts the order in which users request resources, while S2 does not. II. S1 requires information on the total resources needed by a process, while S2 does not. III. S1 will not allocate resources to a process if doing so may cause deadlock, while S2 will.
+A. I and II only
+B. II and III only
+C. I and III only
+D. I, II and III",,Analyse,"System S1 uses deadlock avoidance and S2 uses deadlock detection. Which statements are correct? I. S1 restricts the order in which users request resources, while S2 does not. II. S1 requires information on the total resources needed by a process, while S2 does not. III. S1 will not allocate resources to a process if doing so may cause deadlock, while S2 will.",Compare resource information and allocation behaviour of two deadlock strategies.,B. II and III only,,,,,G408-2015-026
+Q408-2015-OS-027,OS,"2015 408 question paper, Question 027; original_language=zh; English translation/normalization","A process has four page frames and has referenced pages 2,0,2,9,3,4,2,8,2,4,8,4,5. If the next page is 7, which page should be evicted using LRU?
+A. 2
+B. 3
+C. 4
+D. 8",,Apply,"A process has four page frames and has referenced pages 2,0,2,9,3,4,2,8,2,4,8,4,5. If the next page is 7, which page should be evicted using LRU?",Trace recent page accesses to identify the LRU victim.,A. 2,,,,,G408-2015-027
+Q408-2015-OS-028,OS,"2015 408 question paper, Question 028; original_language=zh; English translation/normalization","What is the main purpose of maintaining a disk buffer in system memory?
+A. Reduce the number of disk I/O operations
+B. Reduce average seek time
+C. Improve disk data reliability
+D. Achieve device independence",,Understand,What is the main purpose of maintaining a disk buffer in system memory?,Recognize why a disk buffer is maintained in memory.,A. Reduce the number of disk I/O operations,,,,,G408-2015-028
+Q408-2015-CN-033,CN,"2015 408 question paper, Question 033; original_language=zh; English translation/normalization","Which type of transport-layer service is used when receiving mail via POP3?
+A. Connectionless unreliable data transfer
+B. Connectionless reliable data transfer
+C. Connection-oriented unreliable data transfer
+D. Connection-oriented reliable data transfer",,Remember,Which type of transport-layer service is used when receiving mail via POP3?,Recall the transport service used by POP3.,D. Connection-oriented reliable data transfer,,,,,G408-2015-033
+Q408-2015-CN-034,CN,"2015 408 question paper, Question 034; original_language=zh; English translation/normalization","The results of encoding bit stream 01100111 using two schemes are shown (diagram: encoding 1 has levels low, high, high, low, low, high, high, high; encoding 2 uses the following first/second half-bit levels: LH, HL, HL, LH, LH, HL, HL, HL, where L is low and H is high). What are encoding 1 and encoding 2 respectively?
+A. NRZ and Manchester
+B. NRZ and differential Manchester
+C. NRZI and Manchester
+D. NRZI and differential Manchester",,Understand,"The results of encoding bit stream 01100111 using two schemes are shown (diagram: encoding 1 has levels low, high, high, low, low, high, high, high; encoding 2 uses the following first/second half-bit levels: LH, HL, HL, LH, LH, HL, HL, HL, where L is low and H is high). What are encoding 1 and encoding 2 respectively?",Identify the encoding schemes from the bit-level waveforms.,A. NRZ and Manchester,,,,,G408-2015-034
+Q408-2015-CN-035,CN,"2015 408 question paper, Question 035; original_language=zh; English translation/normalization","Host A sends data to host B over a 128 kbps satellite link using a sliding-window protocol. One-way propagation delay is 250 ms and frame length is 1000 bytes. Ignoring acknowledgment frame overhead, what is the minimum number of frame sequence-number bits needed for at least 80% link utilization?
+A. 3
+B. 4
+C. 7
+D. 8",,Apply,"Host A sends data to host B over a 128 kbps satellite link using a sliding-window protocol. One-way propagation delay is 250 ms and frame length is 1000 bytes. Ignoring acknowledgment frame overhead, what is the minimum number of frame sequence-number bits needed for at least 80% link utilization?",Calculate required window and sequence-number bits.,B. 4,,,,,G408-2015-035
+Q408-2015-CN-036,CN,"2015 408 question paper, Question 036; original_language=zh; English translation/normalization","Which statement about CSMA/CD is incorrect?
+A. Detect collisions while transmitting a data frame
+B. Suitable for wireless networks to share wireless links
+C. Minimum frame length must be constrained by network span and data rate
+D. As signal propagation delay approaches zero, channel utilization approaches 100%",,Understand,Which statement about CSMA/CD is incorrect?,Distinguish CSMA/CD properties from wireless access.,B. Suitable for wireless networks to share wireless links,,,,,G408-2015-036
+Q408-2015-CN-037,CN,"2015 408 question paper, Question 037; original_language=zh; English translation/normalization","Which statement about switches is correct?
+A. An Ethernet switch is essentially a multiport bridge
+B. Workstations interconnected via a switch form one collision domain
+C. The network connected to each switch port forms an independent broadcast domain
+D. An Ethernet switch can interconnect networks using different network-layer protocols",,Understand,Which statement about switches is correct?,Distinguish switch properties from collision and broadcast domains.,A. An Ethernet switch is essentially a multiport bridge,,,,,G408-2015-037
+Q408-2015-CN-039,CN,"2015 408 question paper, Question 039; original_language=zh; English translation/normalization","Hosts A and B establish a new TCP connection. A's initial congestion-control threshold is 32 KB. A always sends segments of MSS=1 KB to B and always has data available. B allocates a 16 KB receive buffer and acknowledges each segment; ignore segment transmission delay. If all received data remains in B's buffer and is not removed, and no timeout occurs, what is A's sending window four RTTs after connection establishment?
+A. 1KB
+B. 8KB
+C. 16KB
+D. 32KB",,Apply,"Hosts A and B establish a new TCP connection. A's initial congestion-control threshold is 32 KB. A always sends segments of MSS=1 KB to B and always has data available. B allocates a 16 KB receive buffer and acknowledges each segment; ignore segment transmission delay. If all received data remains in B's buffer and is not removed, and no timeout occurs, what is A's sending window four RTTs after connection establishment?",Trace the send window as the receive buffer fills.,A. 1KB,,,,,G408-2015-039
+Q408-2015-CN-040,CN,"2015 408 question paper, Question 040; original_language=zh; English translation/normalization","A browser sends this HTTP request: GET /index.html HTTP/1.1; Host: www.test.edu.cn; Connection: Close; Cookie: 123456. Which statement is incorrect?
+A. The browser requests index.html
+B. Index.html is stored on www.test.edu.cn
+C. The browser requests a persistent connection
+D. The browser has previously visited www.test.edu.cn",,Understand,A browser sends this HTTP request: GET /index.html HTTP/1.1; Host: www.test.edu.cn; Connection: Close; Cookie: 123456. Which statement is incorrect?,Interpret the HTTP request fields and connection directive.,C. The browser requests a persistent connection,,,,,G408-2015-040

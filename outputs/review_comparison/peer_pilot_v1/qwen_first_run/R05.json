@@ -1,0 +1,53 @@
+{
+  "case_id": "R05",
+  "input": {
+    "Question": "Define cache coherence for multiple cached copies of one memory location. Distinguish its scope from ordering accesses to different locations.",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "Cache coherence requires compatible views of writes to a single location: writes to that location are serialized consistently, and copies obey the coherence protocol so a processor does not retain a permanently conflicting value. It does not by itself specify the ordering of all accesses to different locations. Such cross-location ordering belongs to the memory-consistency model."
+  },
+  "qwen": {
+    "demonstrated_bloom": "Understand",
+    "evidence": "Cache coherence requires compatible views of writes to a single location: writes to that location are serialized consistently, and copies obey the coherence protocol so a processor does not retain a permanently conflicting value. It does not by itself specify the ordering of all accesses to different locations. Such cross-location ordering belongs to the memory-consistency model.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is to define cache coherence *and* distinguish its scope from ordering across different memory locations \u2014 i.e., to clarify conceptual boundaries, requiring comprehension (not just recall) of both what coherence *is* and what it *excludes*. The Reference Answer demonstrates this by first characterizing coherence in terms of serialization and protocol compliance for *one* location, then explicitly stating its non-role in ordering *different* locations, and correctly assigning that responsibility to the broader memory-consistency model. This constitutes understanding: it interprets and differentiates two related but distinct concepts using precise, criterion-based language. No reasoning links are missing; the answer directly satisfies both parts of the question with conceptual accuracy and boundary clarity.\nFeedback: State the definition and distinction in your own words, then verify that your version preserves the key ideas: serialization for one location, no guarantee for ordering across locations, and correct attribution to memory-consistency models.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "5bf0a43a-f1eb-93d9-881a-97ca2012e43b",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 549,
+            "completion_tokens": 295,
+            "total_tokens": 844
+          },
+          "reservation": 3848,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Understand",
+      "model_alignment": "demonstrates"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Understand\",\n  \"evidence\": \"Cache coherence requires compatible views of writes to a single location: writes to that location are serialized consistently, and copies obey the coherence protocol so a processor does not retain a permanently conflicting value. It does not by itself specify the ordering of all accesses to different locations. Such cross-location ordering belongs to the memory-consistency model.\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is to define cache coherence *and* distinguish its scope from ordering across different memory locations \u2014 i.e., to clarify conceptual boundaries, requiring comprehension (not just recall) of both what coherence *is* and what it *excludes*. The Reference Answer demonstrates this by first characterizing coherence in terms of serialization and protocol compliance for *one* location, then explicitly stating its non-role in ordering *different* locations, and correctly assigning that responsibility to the broader memory-consistency model. This constitutes understanding: it interprets and differentiates two related but distinct concepts using precise, criterion-based language. No reasoning links are missing; the answer directly satisfies both parts of the question with conceptual accuracy and boundary clarity.\",\n  \"feedback\": \"State the definition and distinction in your own words, then verify that your version preserves the key ideas: serialization for one location, no guarantee for ordering across locations, and correct attribution to memory-consistency models.\"\n}"
+  }
+}

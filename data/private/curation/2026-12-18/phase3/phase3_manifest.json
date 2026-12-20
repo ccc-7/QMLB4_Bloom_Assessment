@@ -1,0 +1,98 @@
+{
+  "total": 400,
+  "by_course": {
+    "DSA": 100,
+    "COA": 100,
+    "OS": 100,
+    "CN": 100
+  },
+  "by_cohort": {
+    "phase2_2009_2017": 200,
+    "phase3_supplement": 26,
+    "legacy_2018_2025": 174
+  },
+  "by_bloom": {
+    "Analyse": 42,
+    "Remember": 50,
+    "Apply": 189,
+    "Evaluate": 4,
+    "Understand": 100,
+    "Create": 15
+  },
+  "course_bloom": {
+    "DSA": {
+      "Analyse": 22,
+      "Remember": 8,
+      "Apply": 45,
+      "Evaluate": 2,
+      "Understand": 13,
+      "Create": 10
+    },
+    "COA": {
+      "Remember": 10,
+      "Apply": 55,
+      "Understand": 25,
+      "Analyse": 9,
+      "Evaluate": 1
+    },
+    "OS": {
+      "Remember": 12,
+      "Apply": 28,
+      "Understand": 51,
+      "Create": 5,
+      "Analyse": 3,
+      "Evaluate": 1
+    },
+    "CN": {
+      "Remember": 20,
+      "Apply": 61,
+      "Understand": 11,
+      "Analyse": 8
+    }
+  },
+  "by_year": {
+    "2009": 24,
+    "2010": 22,
+    "2011": 24,
+    "2012": 21,
+    "2013": 22,
+    "2014": 31,
+    "2015": 24,
+    "2016": 30,
+    "2017": 28,
+    "2018": 7,
+    "2019": 6,
+    "2020": 7,
+    "2021": 47,
+    "2022": 50,
+    "2023": 49,
+    "2024": 5,
+    "2025": 3
+  },
+  "mcq": 316,
+  "constructed_response": 84,
+  "groups": 338,
+  "merged_group_families": 7,
+  "train_only": 188,
+  "unassigned_other": 212,
+  "split_200_80_120_group_feasible": true,
+  "split_frozen": false,
+  "cross_split_leakage": "not applicable until formal split; no actual assignments",
+  "mcq_answer_key_expansions": 118,
+  "bloom_revisions": 6,
+  "old_source_holds_selected": 0,
+  "new_pilot_retained": 12,
+  "source_rights": "unverified; private only",
+  "owner_review": "pending",
+  "human_gold_labels_added": 0,
+  "input_master_sha256": "53a31bff8c2ff29458294d87974a39a2ee23fe52309e72a112cb7ef3fe7350f2",
+  "phase2_candidate_sha256": "b87b94fc752e9b62e95a1943e8f0637d6eb79eaf34b216fff07080af882c22c0",
+  "phase2_manifest_sha256": "993252026dfed8783bc35992cc816265a95b506092d3d3d04d3ad3ac87cab7e3",
+  "source_pdf_hashes_verified_2009_2017": 18,
+  "legacy_pdf_hashes": "inherited prior inventory; no fresh hash check this phase",
+  "source_reverification_ledger_sha256": "fed23ece20926a511f61ba78805525e8e9e272dca7acad4942512a31f93e155b",
+  "legacy_audit_sha256": "cadceb818ad7d149e5a7a944b3abe9a31ea4c63823ceaf8e0e562614bf609ef3",
+  "exact_normalized_question_context_duplicates": 0,
+  "similarity_pairs_reviewed": 32,
+  "phase2_flagged_pairs_revisited": 29
+}

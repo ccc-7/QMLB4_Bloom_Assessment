@@ -1,0 +1,100 @@
+{
+  "case_id": "N3",
+  "input": {
+    "Question": "An application stores completed orders in a table. Its only query is\n`SELECT * FROM orders WHERE customer_id = ? ORDER BY created_at DESC LIMIT 20`.\nThere are millions of rows and the query must avoid scanning all orders for a customer.\nChoose a B-tree index and justify its column order for this query. Assume the database supports\nmixed sort directions in composite indexes and can scan this index in query order.",
+    "Context": null,
+    "Reference Answer": "I would use a composite B-tree index on `(customer_id, created_at DESC)`. The equality condition\non the leading customer_id column locates that customer's contiguous index range. Within that\nrange, entries are ordered by created_at descending, matching the ORDER BY clause. The database\ncan therefore start with the newest entries and stop after 20 rather than scan the customer's\nentire order history and sort it. SELECT * may still require table lookups for the returned\nrows, so this proposal does not claim that the index covers every selected column."
+  },
+  "human_expectation": {
+    "case_id": "N3",
+    "answer_bloom": "Evaluate",
+    "alignment": "demonstrates",
+    "evidence": "The equality condition on the leading customer_id column locates that customer's contiguous index range. Within that range, entries are ordered by created_at descending, matching the ORDER BY clause. The database can therefore start with the newest entries and stop after 20 rather than scan the customer's entire order history and sort it.",
+    "reason": "The answer justifies the proposed order using a performance criterion, connecting the customer filter and descending time order to early termination and avoiding an extra sort."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "evidence_locatable": false,
+    "development_check": {
+      "bloom_matches": false,
+      "alignment_matches": false,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    }
+  },
+  "qwen": {
+    "demonstrated_bloom": "Analyse",
+    "evidence": "I would use a composite B-tree index on `(customer_id, created_at DESC)`. The equality condition\non the leading customer_id column locates that customer's contiguous index range. Within that\nrange, entries are ordered by created_at descending, matching the ORDER BY clause. The database\ncan therefore start with the newest entries and stop after 20 rather than scan the customer's\nentire order history and sort it.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is justification of a specific index design (column order and sort direction) for a given query pattern \u2014 requiring analysis of how B-tree index structure interacts with WHERE, ORDER BY, and LIMIT clauses. The reference answer explicitly links each part of the query to the index design: (1) `customer_id = ?` (equality predicate) justifies placing `customer_id` first to enable efficient range seek; (2) `ORDER BY created_at DESC` justifies `created_at DESC` as the second column to match sort order and allow index-scan termination after 20 rows; (3) it notes the index does not cover `SELECT *`, acknowledging a limitation without overclaiming. This constitutes full analytical reasoning \u2014 decomposing the query\u2019s execution requirements and mapping them to index properties. The evidence supports all three links directly.\nFeedback: Explain why putting `created_at` before `customer_id` would fail to support both the equality filter and the sort efficiently.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "dcb61b96-7e86-9818-a128-f75d795a1e10",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 661,
+            "completion_tokens": 332,
+            "total_tokens": 993
+          },
+          "reservation": 4284,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Analyse",
+      "model_alignment": "demonstrates"
+    },
+    "evidence_locatable": true,
+    "development_check": {
+      "bloom_matches": false,
+      "alignment_matches": true,
+      "explanation_specificity": "pending human review; not automatically inferred",
+      "review_dimensions": [
+        "Answer Bloom",
+        "Alignment",
+        "verbatim evidence",
+        "demonstrated/missing reasoning and feedback"
+      ]
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Analyse\",\n  \"evidence\": \"I would use a composite B-tree index on `(customer_id, created_at DESC)`. The equality condition\\non the leading customer_id column locates that customer's contiguous index range. Within that\\nrange, entries are ordered by created_at descending, matching the ORDER BY clause. The database\\ncan therefore start with the newest entries and stop after 20 rather than scan the customer's\\nentire order history and sort it.\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is justification of a specific index design (column order and sort direction) for a given query pattern \u2014 requiring analysis of how B-tree index structure interacts with WHERE, ORDER BY, and LIMIT clauses. The reference answer explicitly links each part of the query to the index design: (1) `customer_id = ?` (equality predicate) justifies placing `customer_id` first to enable efficient range seek; (2) `ORDER BY created_at DESC` justifies `created_at DESC` as the second column to match sort order and allow index-scan termination after 20 rows; (3) it notes the index does not cover `SELECT *`, acknowledging a limitation without overclaiming. This constitutes full analytical reasoning \u2014 decomposing the query\u2019s execution requirements and mapping them to index properties. The evidence supports all three links directly.\",\n  \"feedback\": \"Explain why putting `created_at` before `customer_id` would fail to support both the equality filter and the sort efficiently.\"\n}"
+  }
+}

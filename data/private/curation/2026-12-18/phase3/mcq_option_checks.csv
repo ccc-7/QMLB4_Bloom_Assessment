@@ -1,0 +1,317 @@
+﻿Question ID,Option count,Source key where available,Answer scope,Check
+Q408-2021-DSA-001,4,,translated solution / source-derived reference,four options; key mapped where available
+Q408-2021-DSA-002,4,D,key + existing translated option,four options; key mapped where available
+Q408-2021-DSA-003,4,B,key + existing translated option,four options; key mapped where available
+Q408-2021-DSA-004,4,C,key + existing translated option,four options; key mapped where available
+Q408-2021-DSA-006,4,D,key + existing translated option,four options; key mapped where available
+Q408-2021-DSA-007,4,A,key + existing translated option,four options; key mapped where available
+Q408-2021-DSA-008,4,C,key + existing translated option,four options; key mapped where available
+Q408-2021-DSA-009,4,A,key + existing translated option,four options; key mapped where available
+Q408-2021-COA-013,4,D,key + existing translated option,four options; key mapped where available
+Q408-2021-COA-016,4,A,key + existing translated option,four options; key mapped where available
+Q408-2021-COA-018,4,C,key + existing translated option,four options; key mapped where available
+Q408-2021-COA-019,4,C,key + existing translated option,four options; key mapped where available
+Q408-2021-COA-020,4,A,key + existing translated option,four options; key mapped where available
+Q408-2021-COA-021,4,B,key + existing translated option,four options; key mapped where available
+Q408-2021-COA-022,4,A,key + existing translated option,four options; key mapped where available
+Q408-2021-OS-024,4,B,key + existing translated option,four options; key mapped where available
+Q408-2021-OS-026,4,C,key + existing translated option,four options; key mapped where available
+Q408-2021-OS-027,4,D,key + existing translated option,four options; key mapped where available
+Q408-2021-OS-028,4,C,key + existing translated option,four options; key mapped where available
+Q408-2021-OS-029,4,B,key + existing translated option,four options; key mapped where available
+Q408-2021-OS-030,4,A,key + existing translated option,four options; key mapped where available
+Q408-2021-OS-031,4,C,key + existing translated option,four options; key mapped where available
+Q408-2021-OS-032,4,C,key + existing translated option,four options; key mapped where available
+Q408-2021-CN-035,4,B,key + existing translated option,four options; key mapped where available
+Q408-2021-CN-036,4,B,key + existing translated option,four options; key mapped where available
+Q408-2021-CN-037,4,D,key + existing translated option,four options; key mapped where available
+Q408-2021-CN-038,4,B,key + existing translated option,four options; key mapped where available
+Q408-2021-CN-039,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-001,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-002,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-003,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-005,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-006,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-007,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-008,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-009,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-010,4,A,key + existing translated option,four options; key mapped where available
+Q408-2022-DSA-011,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-COA-014,4,A,key + existing translated option,four options; key mapped where available
+Q408-2022-COA-015,4,C,key + existing translated option,four options; key mapped where available
+Q408-2022-COA-016,4,A,key + existing translated option,four options; key mapped where available
+Q408-2022-COA-017,4,C,key + existing translated option,four options; key mapped where available
+Q408-2022-COA-018,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-COA-019,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-024,4,A,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-025,4,C,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-026,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-027,4,C,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-028,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-029,4,A,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-030,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-031,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-OS-032,4,A,key + existing translated option,four options; key mapped where available
+Q408-2022-CN-033,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-CN-035,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-CN-036,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-CN-037,4,B,key + existing translated option,four options; key mapped where available
+Q408-2022-CN-039,4,D,key + existing translated option,four options; key mapped where available
+Q408-2022-CN-040,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-001,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-002,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-003,4,A,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-005,4,A,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-006,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-007,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-008,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-009,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-010,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-DSA-011,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-COA-014,4,A,key + existing translated option,four options; key mapped where available
+Q408-2023-COA-015,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-COA-016,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-COA-017,4,A,key + existing translated option,four options; key mapped where available
+Q408-2023-COA-018,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-COA-019,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-COA-020,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-023,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-024,4,A,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-026,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-027,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-028,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-029,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-030,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-031,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-OS-032,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-CN-033,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-CN-034,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-CN-035,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-CN-036,4,C,key + existing translated option,four options; key mapped where available
+Q408-2023-CN-037,4,D,key + existing translated option,four options; key mapped where available
+Q408-2023-CN-038,4,A,key + existing translated option,four options; key mapped where available
+Q408-2023-CN-039,4,B,key + existing translated option,four options; key mapped where available
+Q408-2023-CN-040,4,D,key + existing translated option,four options; key mapped where available
+Q408-2018-DSA-001,4,B,key + existing translated option,four options; key mapped where available
+Q408-2018-DSA-003,4,A,key + existing translated option,four options; key mapped where available
+Q408-2018-DSA-009,4,C,key + existing translated option,four options; key mapped where available
+Q408-2018-DSA-010,4,D,key + existing translated option,four options; key mapped where available
+Q408-2018-COA-014,4,A,key + existing translated option,four options; key mapped where available
+Q408-2018-COA-015,4,A,key + existing translated option,four options; key mapped where available
+Q408-2018-OS-026,4,A,key + existing translated option,four options; key mapped where available
+Q408-2019-DSA-002,4,B,key + existing translated option,four options; key mapped where available
+Q408-2019-DSA-005,4,C,key + existing translated option,four options; key mapped where available
+Q408-2019-DSA-009,4,B,key + existing translated option,four options; key mapped where available
+Q408-2019-DSA-011,4,B,key + existing translated option,four options; key mapped where available
+Q408-2019-OS-027,4,C,key + existing translated option,four options; key mapped where available
+Q408-2019-CN-035,4,B,key + existing translated option,four options; key mapped where available
+Q408-2020-DSA-004,4,C,key + existing translated option,four options; key mapped where available
+Q408-2020-DSA-007,4,A,key + existing translated option,four options; key mapped where available
+Q408-2020-DSA-008,4,B,key + existing translated option,four options; key mapped where available
+Q408-2020-COA-015,4,D,key + existing translated option,four options; key mapped where available
+Q408-2020-COA-022,4,C,key + existing translated option,four options; key mapped where available
+Q408-2020-OS-027,4,B,key + existing translated option,four options; key mapped where available
+Q408-2020-CN-033,4,C,key + existing translated option,four options; key mapped where available
+Q408-2024-DSA-006,4,A,key + existing translated option,four options; key mapped where available
+Q408-2024-COA-020,4,B,key + existing translated option,four options; key mapped where available
+Q408-2024-CN-033,4,B,key + existing translated option,four options; key mapped where available
+Q408-2024-CN-038,4,D,key + existing translated option,four options; key mapped where available
+Q408-2025-DSA-001,4,B,key + existing translated option,four options; key mapped where available
+Q408-2025-COA-014,4,D,key + existing translated option,four options; key mapped where available
+Q408-2009-DSA-003,4,D,source explanation and key or constructed-response solution,four options; key mapped where available
+Q408-2017-DSA-001,4,B,source explanation and key or constructed-response solution,four options; key mapped where available
+Q408-2017-COA-014,4,A,translated solution / source-derived reference,four options; key mapped where available
+Q408-2009-OS-024,4,D,source explanation and key or constructed-response solution,four options; key mapped where available
+Q408-2017-OS-023,4,D,source explanation and key or constructed-response solution,four options; key mapped where available
+Q408-2017-OS-025,4,B,source explanation and key or constructed-response solution,four options; key mapped where available
+Q408-2009-CN-033,4,B,source explanation and key or constructed-response solution,four options; key mapped where available
+Q408-2009-CN-034,4,B,source explanation and key or constructed-response solution,four options; key mapped where available
+Q408-2017-CN-035,4,B,source explanation and key or constructed-response solution,four options; key mapped where available
+Q408-2009-DSA-008,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-DSA-009,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-DSA-010,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-DSA-004,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-DSA-007,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-DSA-009,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-COA-011,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-COA-012,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-COA-014,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-COA-015,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-COA-016,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-COA-012,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-COA-015,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-OS-025,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-OS-026,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-OS-027,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-OS-028,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-OS-026,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-OS-027,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-OS-030,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-OS-031,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-CN-035,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-CN-036,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-CN-037,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-CN-038,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2009-CN-040,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-CN-033,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-CN-036,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-CN-037,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-CN-038,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-DSA-001,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-DSA-006,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-DSA-007,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-DSA-011,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-COA-012,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-COA-013,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-COA-017,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-COA-018,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-COA-019,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-COA-022,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-OS-023,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-OS-024,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-OS-025,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-OS-026,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-OS-028,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-OS-030,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-OS-032,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-CN-033,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-CN-035,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-CN-037,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-CN-039,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-DSA-004,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-DSA-005,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-DSA-007,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-DSA-009,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-COA-012,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-COA-013,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-COA-016,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-COA-018,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-COA-022,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-OS-023,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-OS-024,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-OS-025,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-OS-026,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-OS-028,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-OS-029,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-OS-031,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-CN-033,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-CN-034,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-CN-035,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-CN-036,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-CN-038,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-CN-039,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-CN-040,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-DSA-003,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-DSA-005,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-DSA-011,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-COA-012,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-COA-013,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-COA-016,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-COA-017,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-COA-019,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-OS-024,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-OS-026,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-OS-028,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-OS-029,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-OS-031,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-CN-033,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-CN-034,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-CN-035,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-CN-036,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-CN-037,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-CN-038,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-CN-039,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2012-CN-040,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-DSA-001,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-DSA-003,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-DSA-004,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-DSA-006,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-DSA-011,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-COA-012,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-COA-015,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-COA-017,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-COA-018,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-COA-020,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-COA-021,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-OS-023,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-OS-024,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-OS-025,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-OS-026,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-OS-028,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-OS-032,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-CN-033,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-CN-036,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-CN-037,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-CN-038,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2013-CN-039,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-DSA-001,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-DSA-002,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-DSA-003,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-DSA-005,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-DSA-006,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-COA-012,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-COA-013,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-COA-015,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-COA-016,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-COA-019,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-COA-020,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-OS-023,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-OS-024,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-OS-025,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-OS-026,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-OS-027,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-OS-028,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-OS-031,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-CN-033,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-CN-034,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-CN-035,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-CN-036,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-CN-037,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-CN-038,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2014-CN-039,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-DSA-002,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-DSA-003,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-DSA-005,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-DSA-010,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-COA-012,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-COA-013,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-COA-014,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-COA-017,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-COA-018,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-OS-025,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-OS-026,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-OS-027,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-OS-028,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-CN-033,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-CN-034,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-CN-035,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-CN-036,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-CN-037,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2015-CN-039,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-DSA-001,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-DSA-002,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-DSA-005,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-DSA-007,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-COA-012,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-COA-014,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-COA-015,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-COA-016,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-COA-019,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-COA-022,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-OS-023,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-OS-024,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-OS-025,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-OS-026,4,A,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-OS-028,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-OS-031,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-CN-033,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-CN-034,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-CN-035,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-CN-036,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-CN-037,4,B,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-CN-038,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2016-CN-039,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-CN-034,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2017-CN-040,4,C,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2011-CN-037,4,D,source MCQ key and translated selected option only,four options; key mapped where available
+Q408-2010-CN-034,4,C,source MCQ key and translated selected option only,four options; key mapped where available

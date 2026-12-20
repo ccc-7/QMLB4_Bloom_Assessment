@@ -1,0 +1,69 @@
+﻿question_id,group_id,year,original_question_number,course,question_pdf,question_pdf_pages,answer_pdf,answer_pdf_pages,original_chinese_question,original_chinese_context,source_answer_chinese,answer_key,question_type,transcription_method,status,uncertainty,annotation_status,development_exposed,test_eligible,permission_status,question_pdf_sha256,answer_pdf_sha256,question_page_render_sha256,answer_page_render_sha256
+Q408-2009-DSA-003,G408-2009-003,2009,003,DSA,2009.pdf,1,2009-sol.pdf,1,"给定二叉树如右图所示。设 N 代表二叉树的根，L 代表根结点的左子树，R 代表根结点的右子树。若遍历后的结点序列是 3,1,7,5,6,2,4，则其遍历方式是____。
+A. LRN
+B. NRL
+C. RLN
+D. RNL",图示转录：根1；1左2右3；2左4右5；5左6右7；3、4、6、7为叶结点。,答案D。分析遍历后的结点序列，可以看出根结点是在中间访问，而右子树结点在左子树之前，即遍历的方式是RNL。本题考查的遍历方法并不是二叉树的3种基本遍历方法，对于考生而言，重要的是要掌握遍历的思想。,D,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Diagram converted to ordered adjacency; Apply is an alternative if treated as testing known orders.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,5f949038c29fe74d6f7d8a6d4e4c6455939935835333ead646cd902339d90592,272682ace37062a3824a857c9b363ada30c491cbab18bc330995ea9702b71e0d,f6541e6b2c28aae0f5fe14649a71eb2f84723c8225d820a0af0131617af923d9,10aea0ea5123f24f77cd3d2ad44d53e6deba3d02d27f9da54d04d2f4b942f2f8
+Q408-2017-DSA-001,G408-2017-001,2017,001,DSA,2017.pdf,1,2017-sol.pdf,1,"下列函数的时间复杂度是____。
+int func(int n){
+    int i=0, sum=0;
+    while(sum < n) sum += ++i;
+    return i;
+}
+A. O(log n)
+B. O(n^(1/2))
+C. O(n)
+D. O(n log n)",,答案B。sum += ++i; 相当于++i; sum = sum + i;。进行到第k趟循环，sum=(1+k)*k/2。显然需要进行O(n^(1/2))趟循环，因此这也是该函数的时间复杂度。,B,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Source superscript rendered as ^(1/2); Analyse is an alternative for deriving the loop relationship.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,16f9c9afac663bc64e4057fe666d4563091349f71ba4113c26f58a66ea449883,1e779b8f4aae742317f0318e6ed0584f69d96e0d154289c78a5107a1910e7630,f65d5a59e34bb011afe4bef518b868fbe66342dfbf742300cc590e85612d59a9,f29e796d2c0be6f99f6cee53d7a07c2b4016ea52cd178c5ae79e5b7aa66a864d
+Q408-2009-DSA-041,G408-2009-041,2009,041,DSA,2009.pdf,4;5,2009-sol.pdf,7,"带权图（权值非负，表示边连接的两顶点间的距离）的最短路径问题是找出从初始顶点到目标顶点之间的一条最短路径。假设从初始顶点到目标顶点之间存在路径，现有一种解决该问题的方法：
+①设最短路径初始时仅包含初始顶点，令当前顶点u为初始顶点；
+②选择离u最近且尚未在最短路径中的一个顶点v，加入最短路径中，修改当前顶点u=v；
+③重复步骤②，直到u是目标顶点时为止。
+请问上述方法能否求得最短路径？若该方法可行，请证明之；否则，请举例说明。",,该方法不一定能（或不能）求得最短路径。图（1）中，由1到4的最短路径长度为2，给定方法求得路径长度为3。图示边：1–2权1，2–3权1，3–4权1，1–4权2。图（2）中，由1到3，给定方法无法求出路径。图示边：1–2权1，1–3权2。评分说明允许类似反例或体现局部最优不等于全局最优。,,composite,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Source answer diagrams transcribed as weighted edges; scoring points omitted from reference answer.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,5f949038c29fe74d6f7d8a6d4e4c6455939935835333ead646cd902339d90592,272682ace37062a3824a857c9b363ada30c491cbab18bc330995ea9702b71e0d,e3bbf38dea673a52dfd0b221d56601642ac1b68f17572042b562b6da07a846e8;f3f02a00f4e560a4318f31aaaa8b047cbfe34a05025ec244c291c597271a4272,16e5bd5ce4e04b0c5257284f58ef9c2983cc7377b835919370ff71126f60d171
+Q408-2009-COA-043a,G408-2009-043,2009,043a,COA,2009.pdf,5,2009-sol.pdf,8,1）在中断方式下，CPU用于该外设I/O的时间占整个CPU时间的百分比是多少？,某计算机的CPU主频为500MHz，CPI为5（即执行每条指令平均需5个时钟周期）。假定某外设的数据传输率为0.5MB/s，采用中断方式与主机进行数据传送，以32位为传输单位，对应的中断服务程序包含18条指令，中断服务的其他开销相当于2条指令的执行时间。请回答下列问题，要求给出计算过程。,按题意，外设每秒传送0.5MB，中断时每次传送4B。每次时钟周期为5×18+5×2=100。每秒中断次数0.5MB/4B=125000。1s内开销为100×125000=12500000=12.5M个时钟周期。百分比为12.5M/500M=2.5%。,,composite_subquestion,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Source solution uses decimal MB; shared context contains no sibling answer.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,5f949038c29fe74d6f7d8a6d4e4c6455939935835333ead646cd902339d90592,272682ace37062a3824a857c9b363ada30c491cbab18bc330995ea9702b71e0d,f3f02a00f4e560a4318f31aaaa8b047cbfe34a05025ec244c291c597271a4272,d3674b579f700efa557ce3db7137e9fce9e3c1b99b8ded74ce4bfde1a3d3e442
+Q408-2009-COA-043b,G408-2009-043,2009,043b,COA,2009.pdf,5,2009-sol.pdf,8,2）当该外设的数据传输率达到5MB/s时，改用DMA方式传送数据。假定每次DMA传送块大小为5000B，且DMA预处理和后处理的总开销为500个时钟周期，则CPU用于该外设I/O的时间占整个CPU时间的百分比是多少（假设DMA与CPU之间没有访存冲突）？,某计算机的CPU主频为500MHz，CPI为5（即执行每条指令平均需5个时钟周期）。假定某外设的数据传输率为0.5MB/s，采用中断方式与主机进行数据传送，以32位为传输单位，对应的中断服务程序包含18条指令，中断服务的其他开销相当于2条指令的执行时间。请回答下列问题，要求给出计算过程。,当外设数据传输率提高到5MB/s时，改用DMA方式传送，每次DMA传送5000B，1s内需产生的DMA次数为5MB/5000B=1000。CPU用于DMA处理的总开销为1000×500=500000=0.5M个时钟周期。百分比为0.5M/500M=0.1%。,,composite_subquestion,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Source solution uses decimal MB; conditional DMA parameters override base interrupt parameters.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,5f949038c29fe74d6f7d8a6d4e4c6455939935835333ead646cd902339d90592,272682ace37062a3824a857c9b363ada30c491cbab18bc330995ea9702b71e0d,f3f02a00f4e560a4318f31aaaa8b047cbfe34a05025ec244c291c597271a4272,d3674b579f700efa557ce3db7137e9fce9e3c1b99b8ded74ce4bfde1a3d3e442
+Q408-2017-COA-014,G408-2017-014,2017,014,COA,2017.pdf,2,2017-sol.pdf,1;3,"某C语言程序段如下：
+for(i=0;i<=9;i++){
+    temp = 1;
+    for(j=0;j<=i;j++) temp *= a[j];
+    sum += temp;
+}
+下列关于数组a的访问局部性的描述中，正确的是____。
+A. 时间局部性和空间局部性皆有
+B. 无时间局部性，有空间局部性
+C. 有时间局部性，无空间局部性
+D. 时间局部性和空间局部性皆无",,答案A。时间局部性是指一旦一条指令被执行，则在不久的将来它可能再次被执行。空间局部性是指一旦一个存储单元被访问，那么它附近的存储单元也很快被访问。显然，这里的循环指令本身具有时间局部性，它对数组a的访问具有空间局部性，故选A。,A,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Source explanation shifts temporal locality to instructions rather than array elements; key A is consistent with repeated a[0] etc. Flag rationale for human review; do not silently replace source.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,16f9c9afac663bc64e4057fe666d4563091349f71ba4113c26f58a66ea449883,1e779b8f4aae742317f0318e6ed0584f69d96e0d154289c78a5107a1910e7630,e45248ec0d2623faf9c8689fe44175fcaf010941c592cffcaa9be07a2c364d9a,f29e796d2c0be6f99f6cee53d7a07c2b4016ea52cd178c5ae79e5b7aa66a864d;e21cb22b20d37573480eff5bca7d96f9eeffb806efa6e4914dc4a160afbb36c6
+Q408-2009-OS-024,G408-2009-024,2009,024,OS,2009.pdf,3,2009-sol.pdf,1;5,"下列进程调度算法中，综合考虑进程等待时间和执行时间的是____。
+A. 时间片轮转调度算法
+B. 短进程优先调度算法
+C. 先来先服务调度算法
+D. 高响应比优先调度算法",,答案D。高响应比优先调度选出响应比最高的进程；R=(等待时间+执行时间)/执行时间。综合考虑等待时间和执行时间，同时到达时短进程优先以提高吞吐量；长进程响应比随等待时间增加而提高，不会无法调度。,D,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,No specific legibility issue observed; independent bilingual review pending.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,5f949038c29fe74d6f7d8a6d4e4c6455939935835333ead646cd902339d90592,272682ace37062a3824a857c9b363ada30c491cbab18bc330995ea9702b71e0d,a0a4fc68375107b33c49b0e0c5878a9fa9664fb04654a2d9319be430a2f519b5,10aea0ea5123f24f77cd3d2ad44d53e6deba3d02d27f9da54d04d2f4b942f2f8;eb91f07e4eae48714bf80bb63c37b8bff3f41b17b8e82cfc4258362d56863513
+Q408-2017-OS-023,G408-2017-023,2017,023,OS,2017.pdf,3,2017-sol.pdf,1;4,"假设4个作业到达系统的时刻和运行时间如下表所示。系统在t=2时开始作业调度。若分别采用先来先服务和短作业优先调度算法，则选中的作业分别是____。
+A. J2、J3
+B. J1、J4
+C. J2、J4
+D. J1、J3","作业 | 到达时刻t | 运行时间
+J1 | 0 | 3
+J2 | 1 | 3
+J3 | 1 | 2
+J4 | 3 | 1",答案D。先来先服务调度算法是作业来得越早，优先级越高，因此会选择J1。短作业优先调度算法是作业运行时间越短，优先级越高，因此会选择J3。所以D正确。,D,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Table transcribed without reordering; J4 is not eligible at t=2.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,16f9c9afac663bc64e4057fe666d4563091349f71ba4113c26f58a66ea449883,1e779b8f4aae742317f0318e6ed0584f69d96e0d154289c78a5107a1910e7630,51850c3751cbf599f9215e8bb9c13cd3c906d76b225147843b3506a90af4c2f3,f29e796d2c0be6f99f6cee53d7a07c2b4016ea52cd178c5ae79e5b7aa66a864d;63f5cb76152e0328f02097c1288b8d03b022202428745991e187479ea412f0f3
+Q408-2017-OS-025,G408-2017-025,2017,025,OS,2017.pdf,3;4,2017-sol.pdf,1;4,"某计算机按字节编址，其动态分区内存管理采用最佳适应算法，每次分配和回收内存后都对空闲分区链重新排序。当前空闲分区信息如下表所示。回收起始地址为60K、大小为140KB的分区后，系统中空闲分区的数量、空闲分区链第一个分区的起始地址和大小分别是____。
+A. 3、20K、380KB
+B. 3、500K、80KB
+C. 4、20K、180KB
+D. 4、500K、80KB","分区起始地址 | 20K | 500K | 1000K | 200K
+分区大小 | 40KB | 80KB | 100KB | 200KB",答案B。回收起始地址为60K、大小为140KB的分区时，它与表中第一个分区和第四个分区合并，成为起始地址为20K、大小为380KB的分区，剩余3个空闲分区。在回收内存后，算法会对空闲分区链按分区大小由小到大进行排序，表中的第二个分区排在第一。所以选择B。,B,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Options on following PDF page; all four retained. Original table ordering retained.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,16f9c9afac663bc64e4057fe666d4563091349f71ba4113c26f58a66ea449883,1e779b8f4aae742317f0318e6ed0584f69d96e0d154289c78a5107a1910e7630,51850c3751cbf599f9215e8bb9c13cd3c906d76b225147843b3506a90af4c2f3;be64c9d832b2ca9504f77f6bbc4fd5141e43f40f7bfce661ec16d11cfd359f3b,f29e796d2c0be6f99f6cee53d7a07c2b4016ea52cd178c5ae79e5b7aa66a864d;63f5cb76152e0328f02097c1288b8d03b022202428745991e187479ea412f0f3
+Q408-2009-CN-033,G408-2009-033,2009,033,CN,2009.pdf,4,2009-sol.pdf,1;6,"在OSI参考模型中，自下而上第一个提供端到端服务的层次是____。
+A. 数据链路层
+B. 传输层
+C. 会话层
+D. 应用层",,答案B。传输层提供应用进程间的逻辑通信（通过端口号），即端到端的通信。数据链路层负责相邻结点之间通信，结点包括交换机和路由器等，这些设备不能称为端系统。网络层负责主机到主机的逻辑通信。,B,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,No specific legibility issue observed; independent bilingual review pending.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,5f949038c29fe74d6f7d8a6d4e4c6455939935835333ead646cd902339d90592,272682ace37062a3824a857c9b363ada30c491cbab18bc330995ea9702b71e0d,e3bbf38dea673a52dfd0b221d56601642ac1b68f17572042b562b6da07a846e8,10aea0ea5123f24f77cd3d2ad44d53e6deba3d02d27f9da54d04d2f4b942f2f8;bb4a3fdf4b24ea3961036b88a771ea8538a4179d5c643f41a449be613136e932
+Q408-2009-CN-034,G408-2009-034,2009,034,CN,2009.pdf,4,2009-sol.pdf,1;6,"在无噪声情况下，若某通信链路的带宽为3kHz，采用4个相位，每个相位具有4种振幅的QAM调制技术，则该通信链路的最大数据传输速率是____。
+A. 12kbps
+B. 24kbps
+C. 48kbps
+D. 96kbps",,答案B。采用4个相位，每个相位有4种幅度的QAM调制方法，每个信号可以有16种变化，传输4bit数据。根据奈奎斯特定理，信息最大传输速率为2×3k×4=24kbps。,B,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,No specific legibility issue observed; independent bilingual review pending.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,5f949038c29fe74d6f7d8a6d4e4c6455939935835333ead646cd902339d90592,272682ace37062a3824a857c9b363ada30c491cbab18bc330995ea9702b71e0d,e3bbf38dea673a52dfd0b221d56601642ac1b68f17572042b562b6da07a846e8,10aea0ea5123f24f77cd3d2ad44d53e6deba3d02d27f9da54d04d2f4b942f2f8;bb4a3fdf4b24ea3961036b88a771ea8538a4179d5c643f41a449be613136e932
+Q408-2017-CN-035,G408-2017-035,2017,035,CN,2017.pdf,5,2017-sol.pdf,1;5,"在下图所示的网络中，若主机H发送一个封装访问Internet的IP分组的IEEE 802.11数据帧F，则帧F的地址1、地址2和地址3分别是____。
+A. 00-12-34-56-78-9a, 00-12-34-56-78-9b, 00-12-34-56-78-9c
+B. 00-12-34-56-78-9b, 00-12-34-56-78-9a, 00-12-34-56-78-9c
+C. 00-12-34-56-78-9b, 00-12-34-56-78-9c, 00-12-34-56-78-9a
+D. 00-12-34-56-78-9a, 00-12-34-56-78-9c, 00-12-34-56-78-9b",图示转录：主机H（00-12-34-56-78-9a）通过无线链路向AP（00-12-34-56-78-9b）发送帧F；AP连接路由器R，其该链路接口MAC为00-12-34-56-78-9c；R连接Internet。,答案B。IEEE 802.11数据帧有四种子类型，IBSS、From AP、To AP、WDS。F从笔记本电脑发往访问接入点(AP)，属于To AP子类型。地址1是RA(BSSID)，地址2是SA，地址3是DA。RA是Receiver Address，BSSID是basic service set identifier，SA是source address，DA是destination address。地址1是AP的MAC，地址2是H的MAC，地址3是R的MAC。,B,MCQ,AI visual reading of rendered PDF page; no Chinese OCR,review_required,Diagram rendered as a topology with direction and interface MACs; source explanation uses simplified frame type terminology.,AI-assisted candidate only; not human-labelled,yes,no,private use only pending rights verification,16f9c9afac663bc64e4057fe666d4563091349f71ba4113c26f58a66ea449883,1e779b8f4aae742317f0318e6ed0584f69d96e0d154289c78a5107a1910e7630,f97b18b0040c25c18af89b01c6c581de693f6e053c4af763c2882dc9189b8788,f29e796d2c0be6f99f6cee53d7a07c2b4016ea52cd178c5ae79e5b7aa66a864d;32e7fa9f76acb680833f559714546fdcb8de7f5c99b462099edee7c297ad9826

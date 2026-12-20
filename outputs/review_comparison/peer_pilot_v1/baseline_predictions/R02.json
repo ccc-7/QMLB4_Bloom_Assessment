@@ -1,0 +1,28 @@
+{
+  "case_id": "R02",
+  "input": {
+    "Question": "In a binary linear error-correcting code with parity-check matrix H, state the definition of the syndrome of a received column vector r. What syndrome is obtained for an error-free codeword?",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "The syndrome is s = H r, calculated over GF(2), so addition is XOR."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "execution": "local_baseline"
+  },
+  "qwen": {
+    "execution": "not_requested"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "R06",
+  "input": {
+    "Question": "Define cache coherence for multiple cached copies of one memory location. Distinguish its scope from ordering accesses to different locations.",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "Cache coherence requires compatible views of writes to a single location: writes to that location are serialized consistently, and copies obey the coherence protocol so a processor does not retain a permanently conflicting value."
+  },
+  "qwen": {
+    "demonstrated_bloom": "Understand",
+    "evidence": "Cache coherence requires compatible views of writes to a single location: writes to that location are serialized consistently, and copies obey the coherence protocol so a processor does not retain a permanently conflicting value.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is to define cache coherence *and* distinguish its scope from ordering across *different* locations \u2014 i.e., to articulate both what coherence guarantees (for one location) and what it *does not* guarantee (ordering between distinct locations). The reference answer explicitly defines coherence for a *single* memory location ('writes to a single location are serialized consistently') and implicitly distinguishes scope by restricting the claim to 'that location' and emphasizing protocol compliance to avoid 'permanently conflicting value' \u2014 thereby excluding cross-location ordering, which falls under memory consistency models (e.g., sequential consistency), not coherence per se. The answer demonstrates understanding by correctly isolating the scope (single-location serializability + copy validity) without conflating it with global ordering. No reasoning link is missing: the definition captures the core requirement (consistent serialization of writes to one address) and the boundary (no claim about relative order of accesses to *other* addresses).\nFeedback: Explicitly state that cache coherence says nothing about the relative order of operations to *different* memory locations \u2014 that is governed by the broader memory consistency model.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "15c9ebb4-08ba-9422-abed-e823601c7410",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 522,
+            "completion_tokens": 307,
+            "total_tokens": 829
+          },
+          "reservation": 3695,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Understand",
+      "model_alignment": "demonstrates"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Understand\",\n  \"evidence\": \"Cache coherence requires compatible views of writes to a single location: writes to that location are serialized consistently, and copies obey the coherence protocol so a processor does not retain a permanently conflicting value.\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is to define cache coherence *and* distinguish its scope from ordering across *different* locations \u2014 i.e., to articulate both what coherence guarantees (for one location) and what it *does not* guarantee (ordering between distinct locations). The reference answer explicitly defines coherence for a *single* memory location ('writes to a single location are serialized consistently') and implicitly distinguishes scope by restricting the claim to 'that location' and emphasizing protocol compliance to avoid 'permanently conflicting value' \u2014 thereby excluding cross-location ordering, which falls under memory consistency models (e.g., sequential consistency), not coherence per se. The answer demonstrates understanding by correctly isolating the scope (single-location serializability + copy validity) without conflating it with global ordering. No reasoning link is missing: the definition captures the core requirement (consistent serialization of writes to one address) and the boundary (no claim about relative order of accesses to *other* addresses).\",\n  \"feedback\": \"Explicitly state that cache coherence says nothing about the relative order of operations to *different* memory locations \u2014 that is governed by the broader memory consistency model.\"\n}"
+  }
+}

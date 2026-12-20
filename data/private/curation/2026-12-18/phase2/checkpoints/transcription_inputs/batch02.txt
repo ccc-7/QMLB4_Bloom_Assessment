@@ -1,0 +1,145 @@
+2010|DSA|001|1|D|Apply|Trace the stack constraint for the proposed output sequences.
+若元素a,b,c,d,e,f依次进栈，允许进栈、退栈操作交替进行，但不允许连续三次进行退栈操作，则不可能得到的出栈序列是____。
+Elements a,b,c,d,e,f are pushed onto a stack in order. Push and pop operations may alternate, but three consecutive pops are forbidden. Which output sequence is impossible?
+dcebfa|cbdaef|bcaefd|afedcb
+=
+2010|DSA|005|1|B|Apply|Apply the degree-count relation for a tree.
+在一棵度为4的树T中，若有20个度为4的结点，10个度为3的结点，1个度为2的结点，10个度为1的结点，则树T的叶结点个数是____。
+A tree T of degree 4 has 20 nodes of degree 4, 10 of degree 3, one of degree 2 and 10 of degree 1. How many leaves does T have?
+41|82|113|122
+=
+2010|DSA|006|1|A|Understand|Distinguish properties of Huffman trees from complete binary trees.
+对n(n≥2)个权值均不相同的字符构造成哈夫曼树。下列关于该哈夫曼树的叙述中，错误的是____。
+A Huffman tree is constructed for n (n≥2) characters with distinct weights. Which statement about this Huffman tree is incorrect?
+该树一定是一棵完全二叉树|树中一定没有度为1的结点|树中两个权值最小的结点一定是兄弟结点|树中任一非叶结点的权值一定不小于下一层任一结点的权值
+The tree must be a complete binary tree|There are no nodes of degree 1|The two nodes with the smallest weights must be siblings|The weight of any non-leaf node is not less than that of any node at the next level
+2010|DSA|007|2|C|Apply|Use the maximum edge count of a disconnected graph to find the required bound.
+若无向图G=(V,E)中含有7个顶点，要保证图G在任何情况下都是连通的，则需要的边数最少是____。
+An undirected graph G=(V,E) contains seven vertices. What is the minimum number of edges required to guarantee that G is connected in every case?
+6|15|16|21
+=
+2010|DSA|009|2|B|Apply|Determine the worst-case comparison count for unsuccessful binary search.
+已知一个长度为16的顺序表L，其元素按关键字有序排列。若采用折半查找法查找一个L中不存在的元素，则关键字的比较次数最多的是____。
+An array-based list L has length 16 and its elements are ordered by key. If binary search is used to locate an element absent from L, what is the maximum number of key comparisons?
+4|5|6|7
+=
+2010|DSA|010|2|D|Understand|Distinguish recursion count from the order in which partitions are processed.
+采用递归方式对顺序表进行快速排序。下列关于递归次数的叙述中，正确的是____。
+Quicksort is implemented recursively on an array-based list. Which statement about the number of recursive calls is correct?
+递归次数与初始数据的排列次序无关|每次划分后，先处理较长的分区可以减少递归次数|每次划分后，先处理较短的分区可以减少递归次数|递归次数与每次划分后得到的分区的处理顺序无关
+The number of recursive calls is independent of initial data order|Processing the longer partition first after each partitioning reduces recursive calls|Processing the shorter partition first after each partitioning reduces recursive calls|The number of recursive calls is independent of the processing order of the partitions obtained
+2010|DSA|011|2|A|Analyse|Infer the sorting procedure from its first three passes.
+对一组数据(2,12,16,88,5,10)进行排序，若前三趟排序结果如下：第一趟：2,12,16,5,10,88；第二趟：2,12,5,10,16,88；第三趟：2,5,10,12,16,88。则采用的排序方法可能是____。
+When sorting (2,12,16,88,5,10), the first three passes produce: pass 1: 2,12,16,5,10,88; pass 2: 2,12,5,10,16,88; pass 3: 2,5,10,12,16,88. Which sorting method may have been used?
+冒泡排序|希尔排序|归并排序|基数排序
+Bubble sort|Shell sort|Merge sort|Radix sort
+2010|COA|012|2|D|Understand|Identify hardware and compilation changes that reduce execution time.
+下列选项中，能缩短程序执行时间的措施是____。 I. 提高CPU时钟频率 II. 优化数据通路结构 III. 对程序进行编译优化
+Which measures can shorten program execution time? I. Increase CPU clock frequency. II. Optimise datapath structure. III. Optimise the program during compilation.
+仅I和II|仅I和III|仅II和III|I、II和III
+I and II only|I and III only|II and III only|I, II and III
+2010|COA|013|2|B|Apply|Interpret signed eight-bit values and compare products to the representable range.
+假定有4个整数用8位补码分别表示为r1=FEH，r2=F2H，r3=90H，r4=F8H，若将运算结果存放在一个8位寄存器中，则下列运算中会发生溢出的是____。
+Four integers are represented by eight-bit two's complement values r1=FEH, r2=F2H, r3=90H, r4=F8H. If the result is stored in an eight-bit register, which operation overflows?
+r1×r2|r2×r3|r1×r4|r2×r4
+=
+2010|COA|015|2|D|Apply|Find the start address of the chip's address block.
+假定用若干2K×4位的芯片组成一个8K×8位的存储器，则地址0B1FH所在芯片的最小地址是____。
+Several 2K×4-bit chips form an 8K×8-bit memory. What is the lowest address of the chip containing address 0B1FH?
+0000H|0600H|0700H|0800H
+=
+2010|COA|017|3|D|Understand|Identify an incompatible combination of TLB, cache and page hits.
+下列命中组合情况中，一次访存过程中不可能发生的是____。
+Which combination of hits and misses cannot occur during one memory access?
+TLB未命中，Cache未命中，Page未命中|TLB未命中，Cache命中，Page命中|TLB命中，Cache未命中，Page命中|TLB命中，Cache命中，Page未命中
+TLB miss, cache miss, page miss|TLB miss, cache hit, page hit|TLB hit, cache miss, page hit|TLB hit, cache hit, page miss
+2010|COA|018|3|B|Remember|Recall which CPU register is visible to assembly programmers.
+下列寄存器中，汇编语言程序员可见的是____。
+Which register is visible to an assembly-language programmer?
+存储器地址寄存器（MAR）|程序计数器（PC）|存储器数据寄存器（MDR）|指令寄存器（IR）
+Memory address register (MAR)|Program counter (PC)|Memory data register (MDR)|Instruction register (IR)
+2010|COA|019|3|A|Understand|Distinguish a pipeline hazard mitigation technique from hazard causes.
+下列选项中，不会引起指令流水线阻塞的是____。
+Which of the following does not cause an instruction pipeline stall?
+数据旁路（转发）|数据相关|条件转移|资源冲突
+Data bypassing (forwarding)|Data dependency|Conditional branch|Resource conflict
+2010|COA|020|3|D|Remember|Recognise the set of bus-standard abbreviations.
+下列选项中的英文缩写均为总线标准的是____。
+Which option consists entirely of abbreviations for bus standards?
+PCI, CRT, USB, EISA|ISA, CPI, VESA, EISA|ISA, SCSI, RAM, MIPS|ISA, EISA, PCI, PCI-Express
+=
+2010|COA|022|3|D|Apply|Compute display refresh bandwidth and adjust for the given utilisation fraction.
+假定一台计算机的显示存储器用DRAM芯片实现，若要求显示分辨率为1600×1200，颜色深度为24位，帧频为85Hz，显存总带宽的50%用来刷新屏幕，则需要的显存总带宽至少约为____。
+A computer's display memory uses DRAM chips. The required resolution is 1600×1200, colour depth 24 bits and frame frequency 85 Hz. If 50% of total video-memory bandwidth is used for screen refresh, what is the approximate minimum total bandwidth?
+245 Mbps|979 Mbps|1958 Mbps|7834 Mbps
+=
+2010|OS|023|3|A|Remember|Recall the interface through which an application requests operating system services.
+下列选项中，操作系统提供给应用程序的接口是____。
+Which interface does the operating system provide to applications?
+系统调用|中断|库函数|原语
+System calls|Interrupts|Library functions|Primitives
+2010|OS|024|3|C|Understand|Distinguish operations that create processes from ordinary resource allocation.
+下列选项中，导致创建新进程的操作是____。 I. 用户登录成功 II. 设备分配 III. 启动程序执行
+Which operations cause a new process to be created? I. Successful user login. II. Device allocation. III. Starting program execution.
+仅I和II|仅II和III|仅I和III|I、II和III
+I and II only|II and III only|I and III only|I, II and III
+2010|OS|025|3|B|Apply|Interpret the current semaphore value as resource availability and waiting count.
+设与某资源关联的信号量初值为3，当前值为1。若M表示该资源的可用个数，N表示等待该资源的进程数，则M、N分别是____。
+A semaphore associated with a resource has initial value 3 and current value 1. Let M be the number of available resource units and N the number of processes waiting for the resource. What are M and N respectively?
+0,1|1,0|1,2|2,0
+=
+2010|OS|026|3|A|Understand|Identify the scheduling event that warrants reducing process priority.
+下列选项中，降低进程优先级的合理时机是____。
+Which is an appropriate time to reduce a process's priority?
+进程的时间片用完|进程刚完成I/O，进入就绪队列|进程长期处于就绪队列中|进程从就绪状态转为运行状态
+The process has exhausted its time slice|The process has just completed I/O and entered the ready queue|The process has been in the ready queue for a long time|The process changes from ready to running
+2010|OS|028|4|B|Apply|Simulate the best-fit allocation and release sequence.
+某基于动态分区存储管理的计算机，其主存容量为55MB（初始为空闲），采用最佳适配（Best Fit）算法，分配和释放的顺序为：分配15MB，分配30MB，释放15MB，分配8MB，分配6MB，此时主存中最大空闲分区的大小是____。
+A computer uses dynamic partitions with 55 MB main memory initially free and best-fit allocation. Operations occur in order: allocate 15 MB, allocate 30 MB, release 15 MB, allocate 8 MB, allocate 6 MB. What is the size of the largest free partition?
+7MB|9MB|10MB|15MB
+=
+2010|OS|030|4|C|Apply|Compute the file capacity supported by direct, single-indirect and double-indirect pointers.
+设文件索引结点中有7个地址项，其中4个地址项是直接地址索引，2个地址项是一级间接地址索引，1个地址项是二级间接地址索引，每个地址项大小为4B。若磁盘索引块和磁盘数据块大小均为256B，则可表示的单个文件最大长度是____。
+A file inode contains seven address entries: four direct, two single-indirect and one double-indirect. Each entry is 4 B. Disk index blocks and data blocks are both 256 B. What is the maximum representable length of a single file?
+33KB|519KB|1057KB|16513KB
+=
+2010|OS|031|4|C|Understand|Identify the purpose of a current working directory.
+设置当前工作目录的主要目的是____。
+What is the main purpose of setting the current working directory?
+节省外存空间|节省内存空间|加快文件的检索速度|加快文件的读/写速度
+Save external storage space|Save main memory space|Speed up file retrieval|Speed up file reading/writing
+2010|OS|032|4|B|Remember|Recall which program first receives keyboard input during local login.
+本地用户通过键盘登录系统时，首先获得键盘输入信息的程序是____。
+When a local user logs in via the keyboard, which program first obtains the keyboard input?
+命令解释程序|中断处理程序|系统调用服务程序|用户登录程序
+Command interpreter|Interrupt handler|System call service routine|User login program
+2010|CN|033|4;5|C|Understand|Distinguish the architecture specification from protocol implementation details.
+下列选项中，不属于网络体系结构所描述的内容是____。
+Which item is not described by a network architecture?
+网络的层次|每层使用的协议|协议的内部实现细节|每层必须完成的功能
+Network layers|Protocols used at each layer|Internal implementation details of protocols|Functions each layer must perform
+2010|CN|035|5|D|Apply|Interpret the RIP unreachable metric in a received distance vector.
+某自治系统内采用RIP协议，若该自治系统内的路由器R1收到其邻居路由器R2的距离矢量，距离矢量中包含信息<net1,16>，则能得出的结论是____。
+An autonomous system uses RIP. Router R1 receives a distance vector from neighbour R2 containing <net1,16>. Which conclusion follows?
+R2可以经过R1到达net1，跳数为17|R2可以到达net1，跳数为16|R1可以经过R2到达net1，跳数为17|R1不能经过R2到达net1
+R2 can reach net1 via R1 with 17 hops|R2 can reach net1 with 16 hops|R1 can reach net1 via R2 with 17 hops|R1 cannot reach net1 via R2
+2010|CN|037|5|B|Apply|Compute fixed-length subnet count and usable addresses per subnet.
+某网络的IP地址空间为192.168.5.0/24，采用定长子网划分，子网掩码为255.255.255.248，则该网络中的最大子网个数、每个子网内的最大可分配地址个数分别是____。
+A network has IP address space 192.168.5.0/24 and fixed-length subnetting with mask 255.255.255.248. What are the maximum number of subnets and the maximum assignable addresses per subnet, respectively?
+32,8|32,6|8,32|8,30
+=
+2010|CN|038|5|D|Understand|Distinguish devices that separate broadcast domains.
+下列网络设备中，能够抑制广播风暴的是____。 I. 中继器 II. 集线器 III. 网桥 IV. 路由器
+Which network devices can suppress broadcast storms? I. Repeater. II. Hub. III. Bridge. IV. Router.
+仅I和II|仅III|仅III和IV|仅IV
+I and II only|III only|III and IV only|IV only
+2010|CN|039|5|A|Apply|Determine remaining TCP send capacity from receiver window and outstanding data.
+主机甲和主机乙之间已建立了一个TCP连接，TCP最大段长度为1000B。若主机甲的当前拥塞窗口为4000B，在主机甲向主机乙连续发送两个最大段后，成功收到主机乙发送的第一个段的确认段，确认段中通告的接收窗口大小为2000B，则此时主机甲还可以向主机乙发送的最大字节数是____。
+A TCP connection exists between A and B with maximum segment size 1000 B. A's current congestion window is 4000 B. After A sends two full-size segments consecutively, it successfully receives B's acknowledgement of the first segment, advertising a receive window of 2000 B. What maximum number of further bytes can A send to B at this point?
+1000|2000|3000|4000
+=
+2010|CN|040|5|A|Understand|Distinguish the messages transmitted by the host and local DNS server under recursive resolution.
+如果本地域名服务器无缓存，当采用递归方法解析另一网络某主机域名时，用户主机、本地域名服务器发送的域名请求消息数分别为____。
+If the local DNS server has no cached entry, and recursive resolution is used to resolve the domain name of a host on another network, how many domain-name request messages are sent by the user host and local DNS server respectively?
+一条、一条|一条、多条|多条、一条|多条、多条
+One, one|One, multiple|Multiple, one|Multiple, multiple

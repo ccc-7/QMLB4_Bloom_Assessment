@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "SIM-A",
+    "input": {
+      "Question": "Synthetic comparison fixture question.",
+      "Context": null,
+      "Reference Answer": "Synthetic fixture answer."
+    }
+  },
+  {
+    "case_id": "SIM-B",
+    "input": {
+      "Question": "Synthetic comparison fixture question.",
+      "Context": null,
+      "Reference Answer": "Synthetic fixture answer."
+    }
+  },
+  {
+    "case_id": "SIM-C",
+    "input": {
+      "Question": "Synthetic comparison fixture question.",
+      "Context": null,
+      "Reference Answer": "Synthetic fixture answer."
+    }
+  }
+]

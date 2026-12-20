@@ -1,0 +1,130 @@
+2012|DSA|001|1|B|Apply|Find the recursion count of the given factorial implementation.
+求整数n(n≥0)阶乘的算法如下，其时间复杂度是____。 int fact(int n){ if (n<=1) return 1; return n*fact(n-1); }
+The following algorithm computes the factorial of integer n (n≥0). What is its time complexity? int fact(int n){ if (n<=1) return 1; return n*fact(n-1); }
+O(log₂n)|O(n)|O(nlog₂n)|O(n²)
+=
+2012|DSA|003|1|A|Analyse|Infer the root's children from the two traversal sequences.
+若一棵二叉树的前序遍历序列为a,e,b,d,c，后序遍历序列为b,c,d,e,a，则根结点的孩子结点____。
+A binary tree has preorder traversal a,e,b,d,c and postorder traversal b,c,d,e,a. Which children does its root have?
+只有e|有e、b|有e、c|无法确定
+Only e|e and b|e and c|Cannot determine
+2012|DSA|005|1|C|Remember|Recall breadth-first traversal complexity with adjacency lists.
+对有n个结点、e条边且使用邻接表存储的有向图进行广度优先遍历，其算法时间复杂度是____。
+What is the time complexity of breadth-first traversal of a directed graph with n vertices and e edges stored in adjacency lists?
+O(n)|O(e)|O(n+e)|O(ne)
+=
+2012|DSA|006|1|C|Understand|Infer topological ordering existence from an upper-triangular adjacency matrix.
+若用邻接矩阵存储有向图，矩阵中主对角线以下的元素均为零，则关于该图拓扑序列的结论是____。
+A directed graph uses an adjacency matrix whose entries below the main diagonal are all zero. Which conclusion about its topological order is correct?
+存在，且唯一|存在，且不唯一|存在，可能不唯一|无法确定是否存在
+Exists and is unique|Exists and is not unique|Exists and may not be unique|Existence cannot be determined
+2012|DSA|011|2|D|Understand|Distinguish binary insertion sort from direct insertion sort.
+对一待排序序列分别进行折半插入排序和直接插入排序，两者之间可能的不同之处是____。
+A sequence is sorted using binary insertion sort and direct insertion sort respectively. In which respect may they differ?
+排序的总趟数|元素的移动次数|使用辅助空间的数量|元素之间的比较次数
+Total number of passes|Number of element moves|Amount of auxiliary space|Number of comparisons between elements
+2012|COA|012|2|D|Apply|Recalculate execution time when only CPU speed improves.
+假定基准程序A在某计算机上的运行时间为100秒，其中90秒为CPU时间，其余为I/O时间。若CPU速度提高50%，I/O速度不变，则运行基准程序A所耗费的时间是____。
+Benchmark A takes 100 seconds on a computer, of which 90 seconds are CPU time and the rest I/O time. If CPU speed increases by 50% while I/O speed is unchanged, how long does A take?
+55s|60s|65s|70s
+=
+2012|COA|013|2|B|Apply|Apply zero extension when converting unsigned short to unsigned int.
+假定编译器规定int和short型长度分别为32位和16位，执行下列C语言语句： unsigned short x=65530; unsigned int y=x; 得到y的机器数为____。
+Assume a compiler specifies int and short lengths of 32 and 16 bits respectively. Execute the C statements: unsigned short x=65530; unsigned int y=x; What is the machine representation of y?
+0000 7FFAH|0000 FFFAH|FFFF 7FFAH|FFFF FFFAH
+=
+2012|COA|016|3|A|Understand|Distinguish flash-memory characteristics, including read/write speed.
+下列关于闪存（Flash Memory）的叙述中，错误的是____。
+Which statement about flash memory is incorrect?
+信息可读可写，并且读、写速度一样快|存储元由MOS管组成，是一种半导体存储器|掉电后信息不丢失，是一种非易失性存储器|采用随机访问方式，可替代计算机的外部存储器
+Information can be read and written, with equal read and write speeds|Storage cells consist of MOS transistors and it is semiconductor memory|Information is retained without power, so it is nonvolatile memory|It uses random access and can replace external computer storage
+2012|COA|017|3|C|Apply|Simulate two-way cache mapping and LRU replacement for the access sequence.
+假设某计算机按字编址，Cache有4个行，Cache和主存之间交换的块大小为1个字。若Cache的内容初始为空，采用2路组相联映射方式和LRU替换策略。访问的主存地址依次为0,4,8,2,0,6,8,6,4,8时，命中Cache的次数是____。
+A word-addressable computer has a four-line cache; each exchanged block is one word. Initially empty, the cache uses two-way set-associative mapping and LRU. Main-memory addresses accessed in order are 0,4,8,2,0,6,8,6,4,8. How many cache hits occur?
+1|2|3|4
+=
+2012|COA|019|3|C|Apply|Calculate burst bus cycles for an address and the required data words.
+某同步总线的时钟频率为100MHz，宽度为32位，地址/数据线复用，每传输一个地址或数据占一个时钟周期。若该总线支持突发（猝发）传输方式，则一次“主存写”总线事务传输128位数据所需要的时间至少是____。
+A synchronous bus has a 100 MHz clock, width 32 bits and multiplexed address/data lines. Each address or data transfer takes one clock cycle. If the bus supports burst transfer, what minimum time is needed for a main-memory write transaction transferring 128 bits?
+20ns|40ns|50ns|80ns
+=
+2012|COA|020|3|D|Remember|Recognise USB bus characteristics.
+下列关于USB总线特性的描述中，错误的是____。
+Which description of USB bus characteristics is incorrect?
+可实现外设的即插即用和热拔插|可通过级联方式连接多台外设|是一种通信总线，连接不同外设|同时可传输2位数据，数据传输率高
+Supports plug and play and hot swapping of peripherals|Connects multiple peripherals by cascading|A communication bus connecting different peripherals|Transmits two data bits simultaneously with high transfer rate
+2012|OS|023|3|C|Understand|Distinguish user-mode events from privileged process switching.
+下列选项中，不可能在用户态发生的事件是____。
+Which event cannot occur in user mode?
+系统调用|外部中断|进程切换|缺页
+System call|External interrupt|Process switching|Page fault
+2012|OS|024|3|B|Understand|Contrast context saved by interrupts with that saved by subroutine calls.
+中断处理和子程序调用都需要压栈以保护现场，中断处理一定会保存而子程序调用不需要保存其内容的是____。
+Interrupt handling and subroutine calls both save context on the stack. Which register's content must be saved in interrupt handling but need not be saved in a subroutine call?
+程序计数器|程序状态字寄存器|通用数据寄存器|通用地址寄存器
+Program counter|Program status word register|General-purpose data register|General-purpose address register
+2012|OS|025|3|B|Understand|Distinguish virtual memory allocation requirements from capacity limitations.
+下列关于虚拟存储器的叙述中，正确的是____。
+Which statement about virtual memory is correct?
+虚拟存储只能基于连续分配技术|虚拟存储只能基于非连续分配技术|虚拟存储容量只受外存容量的限制|虚拟存储容量只受内存容量的限制
+Virtual memory can only use contiguous allocation|Virtual memory can only use non-contiguous allocation|Its capacity is limited only by external storage|Its capacity is limited only by main memory
+2012|OS|026|3;4|A|Remember|Recall the layers of the I/O subsystem.
+操作系统的I/O子系统通常由四个层次组成，每一层明确定义了与邻近层次的接口。其合理的层次组织排列顺序是____。
+The OS I/O subsystem normally has four layers with defined interfaces to neighbouring layers. Which ordering is appropriate?
+用户级I/O软件、设备无关软件、设备驱动程序、中断处理程序|用户级I/O软件、设备无关软件、中断处理程序、设备驱动程序|用户级I/O软件、设备驱动程序、设备无关软件、中断处理程序|用户级I/O软件、中断处理程序、设备无关软件、设备驱动程序
+User-level I/O software, device-independent software, device driver, interrupt handler|User-level I/O software, device-independent software, interrupt handler, device driver|User-level I/O software, device driver, device-independent software, interrupt handler|User-level I/O software, interrupt handler, device-independent software, device driver
+2012|OS|028|4|A|Understand|Identify state and interface implications of the read system call.
+若一个用户进程通过read系统调用读取一个磁盘文件中的数据，下列关于此过程的叙述中，正确的是____。 I. 若该文件的数据不在内存中，则该进程进入睡眠等待状态 II. 请求read系统调用会导致CPU从用户态切换到核心态 III. read系统调用的参数应包含文件的名称
+A user process reads disk-file data using the read system call. Which statements are correct? I. If the data is not in memory, the process enters a sleeping wait state. II. Requesting read switches the CPU from user to kernel mode. III. The read parameters should include the filename.
+仅I、II|仅I、III|仅II、III|I、II和III
+I and II only|I and III only|II and III only|I, II and III
+2012|OS|029|4|B|Apply|Schedule the two jobs with overlapping computation and I/O.
+一个多道批处理系统中仅有P1和P2两个作业，P2比P1晚5ms到达，它们的计算和I/O操作顺序如下：P1：计算60ms，I/O 80ms，计算20ms；P2：计算120ms，I/O 40ms，计算40ms。若不考虑调度和切换时间，则完成两个作业需要的时间最少是____。
+A multiprogrammed batch system has only jobs P1 and P2. P2 arrives 5 ms after P1. P1: compute 60 ms, I/O 80 ms, compute 20 ms. P2: compute 120 ms, I/O 40 ms, compute 40 ms. Ignoring scheduling and switching time, what is the minimum completion time for both jobs?
+240ms|260ms|340ms|360ms
+=
+2012|OS|031|4|A|Understand|Distinguish process resource allocation from thread addressing and scheduling.
+下列关于进程和线程的叙述中，正确的是____。
+Which statement about processes and threads is correct?
+不管系统是否支持线程，进程都是资源分配的基本单位|线程是资源分配的基本单位，进程是调度的基本单位|系统级线程和用户级线程的切换都需要内核的支持|同一进程中的各个线程拥有各自不同的地址空间
+Processes are the basic unit of resource allocation whether or not the system supports threads|Threads are the basic unit of resource allocation and processes the basic unit of scheduling|Switching both kernel-level and user-level threads requires kernel support|Threads of the same process each have different address spaces
+2012|CN|033|5|B|Remember|Recall the protocol that directly serves ICMP.
+在TCP/IP体系结构中，直接为ICMP提供服务的协议是____。
+In the TCP/IP architecture, which protocol directly provides service to ICMP?
+PPP|IP|UDP|TCP
+=
+2012|CN|034|5|C|Remember|Recall which physical interface characteristic defines event ordering.
+在物理层接口特性中，用于描述完成每种功能的事件发生顺序的是____。
+Which physical-layer interface characteristic describes the sequence of events used to complete each function?
+机械特性|功能特性|过程特性|电气特性
+Mechanical|Functional|Procedural|Electrical
+2012|CN|035|5|A|Remember|Recall the Ethernet MAC service type.
+以太网的MAC协议提供的是____。
+What service is provided by Ethernet's MAC protocol?
+无连接不可靠服务|无连接可靠服务|有连接不可靠服务|有连接可靠服务
+Connectionless unreliable|Connectionless reliable|Connection-oriented unreliable|Connection-oriented reliable
+2012|CN|036|5|B|Apply|Determine the minimum GBN sequence-number bits for maximal link utilisation.
+两台主机之间的数据链路层采用后退N帧协议（GBN）传输数据，数据传输速率为16kbps，单向传播时延为270ms，数据帧长度范围是128~512字节，接收方总是以与数据帧等长的帧进行确认。为使信道利用率达到最高，帧序号的比特数至少为____。
+Two hosts use Go-Back-N (GBN) at the data link layer, with data rate 16 kbps, one-way propagation delay 270 ms and data frame sizes 128–512 bytes. The receiver always acknowledges with a frame of the same length as the data frame. What minimum sequence-number bit width achieves maximum channel utilisation?
+5|4|3|2
+=
+2012|CN|037|5|C|Understand|Distinguish router routing and forwarding functions from guaranteed delivery.
+下列关于IP路由器功能的描述中，正确的是____。 I. 运行路由协议，设置路由表 II. 监测到拥塞时，合理丢弃IP分组 III. 对收到的IP分组头进行差错校验，确保传输的IP分组不丢失 IV. 根据收到的IP分组的目的IP地址，将其转发到合适的输出线路上
+Which descriptions of IP router functions are correct? I. Run routing protocols and set routing tables. II. Appropriately discard IP packets when congestion is detected. III. Check received IP headers for errors, ensuring no IP packets are lost. IV. Forward received IP packets onto appropriate output links based on destination IP addresses.
+仅III、IV|仅I、II、III|仅I、II、IV|I、II、III、IV
+III and IV only|I, II and III only|I, II and IV only|I, II, III and IV
+2012|CN|038|5|A|Remember|Recall the mapping performed by ARP.
+ARP协议的功能是____。
+What is the function of ARP?
+根据IP地址查询MAC地址|根据MAC地址查询IP地址|根据域名查询IP地址|根据IP地址查询域名
+Look up MAC address from IP address|Look up IP address from MAC address|Look up IP address from domain name|Look up domain name from IP address
+2012|CN|039|5|D|Apply|Determine the subnet-directed broadcast address using the mask.
+某主机的IP地址为180.80.77.55，子网掩码为255.255.252.0。若该主机向其所在子网发送广播分组，则目的地址可以是____。
+A host has IP address 180.80.77.55 and subnet mask 255.255.252.0. If it sends a broadcast packet to its subnet, which destination address can be used?
+180.80.76.0|180.80.76.255|180.80.77.255|180.80.79.255
+=
+2012|CN|040|5|D|Apply|Map email transmission stages to application-layer protocols.
+若用户1与用户2之间发送和接收电子邮件的过程如下图所示，则图中①、②、③阶段分别使用的应用层协议可以是____。图示：用户1→①→用户1的邮件服务器→②→用户2的邮件服务器→③→用户2。
+The diagram shows email transmission and reception between user 1 and user 2: user 1→(1)→user 1's mail server→(2)→user 2's mail server→(3)→user 2. Which application-layer protocols can be used in stages 1, 2 and 3 respectively?
+SMTP, SMTP, SMTP|POP3, SMTP, POP3|POP3, SMTP, SMTP|SMTP, SMTP, POP3
+=

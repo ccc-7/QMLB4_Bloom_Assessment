@@ -1,0 +1,8 @@
+question_id,scope,status,reason,next_action
+Q408-2013-CN-035,excluded_from_230,Hold,原题在8Mb后印有(1M=10^6 kb)且与通常单位及答案计算矛盾,对照另一可靠扫描或原卷；不得静默修正
+Q408-2015-CN-038,excluded_from_230,Hold,路由表第三第四接口为E3/E4但选项为S3/S4,对照另一可靠扫描或原卷；不得按答案猜改
+Q408-2010-CN-036,in_230,review_priority,Source quench为历史协议机制；不宜作为当代协议知识考核,优先剔除或另设历史语境；不进入正式评估直至复核
+Q408-2013-CN-040,in_230,review_priority,原考试针对基础SMTP的7-bit限制未涵盖扩展,复核历史语境及是否适合最终数据
+Q408-2015-CN-040,in_230,review_priority,Cookie并不逻辑保证该浏览器曾访问过对应站点,复核题目歧义；必要时剔除
+Q408-2013-CN-034,in_230,review_priority,将波形视觉转为半位电平，需核对原图及曼彻斯特约定,复核原图和答案解析
+Q408-2016-CN-033–041,in_230_group,review_priority,共享拓扑文本等价转录，正式Q41子题必须继承Group,检查所有图示连接与地址；严禁跨Split

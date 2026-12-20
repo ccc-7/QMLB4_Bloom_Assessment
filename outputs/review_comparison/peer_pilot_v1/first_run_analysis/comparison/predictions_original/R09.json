@@ -1,0 +1,70 @@
+{
+  "case_id": "R09",
+  "input": {
+    "Question": "For a data-structures workload, consider A trie versus a hash set for prefix queries. Required outcome: The service must enumerate every key with a given prefix and also support exact lookup. Compare A: a hash set provides expected constant-time exact lookup but needs an additional index or a full scan for prefix enumeration; with B: a trie follows prefix characters directly and can enumerate the matching subtree, but uses more pointer/node memory. Recommend an option and justify it against the requirement.",
+    "Context": "Treat the stated requirement as mandatory; discuss trade-offs only where they affect that requirement.",
+    "Reference Answer": "Choose the trie"
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: ok. The explicit directive requests examining relationships between alternatives, mapped by the Verb Rule baseline to Analyse. This lexical rule does not establish the full cognitive demand; confidence is uncalibrated. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "ok",
+      "answer_status": "abstained",
+      "question_bloom": "Analyse",
+      "answer_bloom": null,
+      "question_rationale": "The explicit directive requests examining relationships between alternatives, mapped by the Verb Rule baseline to Analyse. This lexical rule does not establish the full cognitive demand; confidence is uncalibrated.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "execution": "local_baseline"
+  },
+  "qwen": {
+    "demonstrated_bloom": "Evaluate",
+    "evidence": "Choose the trie",
+    "evidence_status": "ok",
+    "alignment_status": "does_not_demonstrate",
+    "rationale": "The primary cognitive demand is justification — specifically, evaluating the two data structures *against the mandatory requirement*: the service must both enumerate every key with a given prefix *and* support exact lookup. The Reference Answer provides only a bare choice ('Choose the trie') with no justification linking that choice to the stated requirement. It omits the essential reasoning link: that a hash set *fails* the prefix enumeration requirement without an additional index or full scan (which violates the 'must enumerate' mandate), whereas a trie *natively satisfies both requirements* in one structure — exact lookup via traversal to terminal node, and prefix enumeration via subtree traversal. The quotation supports only selection, not evaluation; it does not address why the trie’s ability to satisfy both requirements *simultaneously and natively* outweighs its memory cost, nor does it acknowledge that the hash set’s constant-time exact lookup is irrelevant if prefix enumeration cannot be met as required. No trade-off analysis is shown, violating the Context’s instruction to discuss trade-offs only where they affect the requirement — yet no such discussion appears.\nFeedback: Explain why the trie satisfies *both* mandatory requirements (prefix enumeration and exact lookup) natively, while the hash set fails the prefix enumeration requirement without violating the constraint of using a single, self-contained structure.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "61a5a9dd-70bf-93dd-925e-9c07edddf07e",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 573,
+            "completion_tokens": 309,
+            "total_tokens": 882
+          },
+          "reservation": 3925,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Evaluate",
+      "model_alignment": "does_not_demonstrate"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Evaluate\",\n  \"evidence\": \"Choose the trie\",\n  \"alignment\": \"does_not_demonstrate\",\n  \"rationale\": \"The primary cognitive demand is justification — specifically, evaluating the two data structures *against the mandatory requirement*: the service must both enumerate every key with a given prefix *and* support exact lookup. The Reference Answer provides only a bare choice ('Choose the trie') with no justification linking that choice to the stated requirement. It omits the essential reasoning link: that a hash set *fails* the prefix enumeration requirement without an additional index or full scan (which violates the 'must enumerate' mandate), whereas a trie *natively satisfies both requirements* in one structure — exact lookup via traversal to terminal node, and prefix enumeration via subtree traversal. The quotation supports only selection, not evaluation; it does not address why the trie’s ability to satisfy both requirements *simultaneously and natively* outweighs its memory cost, nor does it acknowledge that the hash set’s constant-time exact lookup is irrelevant if prefix enumeration cannot be met as required. No trade-off analysis is shown, violating the Context’s instruction to discuss trade-offs only where they affect the requirement — yet no such discussion appears.\",\n  \"feedback\": \"Explain why the trie satisfies *both* mandatory requirements (prefix enumeration and exact lookup) natively, while the hash set fails the prefix enumeration requirement without violating the constraint of using a single, self-contained structure.\"\n}"
+  }
+}

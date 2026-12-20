@@ -1,0 +1,69 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID
+Q408-2009-DSA-003,DSA,"2009 408 question paper, Question 003; original_language=zh; English translation/normalization","Given the binary tree shown in the diagram, let N denote its root, L the root's left subtree and R the root's right subtree. If the traversal yields the node sequence 3, 1, 7, 5, 6, 2, 4, which traversal order is used?
+A. LRN
+B. NRL
+C. RLN
+D. RNL","Diagram transcription: root 1; node 1 has left child 2 and right child 3; node 2 has left child 4 and right child 5; node 5 has left child 6 and right child 7; nodes 3, 4, 6 and 7 are leaves.",Analyse,"If the traversal yields the node sequence 3, 1, 7, 5, 6, 2, 4, which traversal order is used?",Infer the relation between root and subtree visits from the given order rather than merely name a familiar traversal.,"D. RNL. The root is visited between the subtrees, and the right subtree is visited before the left subtree. The traversal is not one of the three basic traversal orders; the important point is understanding the traversal principle.",,,,,G408-2009-003
+Q408-2017-DSA-001,DSA,"2017 408 question paper, Question 001; original_language=zh; English translation/normalization","What is the time complexity of the following function?
+int func(int n){
+    int i=0, sum=0;
+    while(sum < n) sum += ++i;
+    return i;
+}
+A. O(log n)
+B. O(n^(1/2))
+C. O(n)
+D. O(n log n)",,Apply,What is the time complexity of the following function?,Apply iteration-count analysis to this concrete loop with an incrementing sum.,"B. O(n^(1/2)). The statement sum += ++i is equivalent to ++i; sum = sum + i. After k iterations, sum = (1+k)*k/2. Thus O(n^(1/2)) iterations are needed, which is the time complexity.",,,,,G408-2017-001
+Q408-2009-DSA-041,DSA,"2009 408 question paper, Question 041; original_language=zh; English translation/normalization","The shortest-path problem in a weighted graph (non-negative weights representing distances between the two vertices connected by each edge) is to find a shortest path from a starting vertex to a target vertex. Assume such a path exists. Consider the following method:
+1. Initially the shortest path contains only the starting vertex, and the current vertex u is the starting vertex.
+2. Choose a vertex v nearest to u that is not yet on the shortest path, add it to the path, and set u = v.
+3. Repeat step 2 until u is the target vertex.
+Can this method find a shortest path? If it works, prove it; otherwise, give a counterexample.",,Evaluate,"Can this method find a shortest path? If it works, prove it; otherwise, give a counterexample.",Judge the validity of a proposed algorithm against the shortest-path criterion and justify the verdict.,"The method does not necessarily find a shortest path. Example 1: in an undirected graph with edges (1,2,1), (2,3,1), (3,4,1), and (1,4,2), where each triple gives the endpoints and weight, the method from 1 to 4 takes a path of length 3 rather than the shortest length 2. Example 2: with edges (1,2,1) and (1,3,2), it cannot find the path from 1 to 3. Local optimality does not imply global optimality.",,,,,G408-2009-041
+Q408-2009-COA-043a,COA,"2009 408 question paper, Question 043a; original_language=zh; English translation/normalization","For interrupt-driven transfers, what percentage of total CPU time is used for this peripheral's I/O? Show the calculation.","A computer has a CPU clock frequency of 500 MHz and CPI of 5 (each instruction takes five clock cycles on average). A peripheral transfers data at 0.5 MB/s using interrupts, in 32-bit units. The interrupt service routine contains 18 instructions, and other interrupt-service overhead is equivalent to the execution time of two instructions. Answer the following question, showing your calculation.",Apply,what percentage of total CPU time is used for this peripheral's I/O? Show the calculation.,Apply the interrupt overhead and CPU-time calculation to stated numerical parameters.,"Each interrupt transfers 4 B; its overhead is 5*18 + 5*2 = 100 clock cycles. At 0.5 MB/s, there are 125,000 interrupts per second, consuming 12.5 million cycles per second. The proportion is 12.5M/500M = 2.5%.",,,,,G408-2009-043
+Q408-2009-COA-043b,COA,"2009 408 question paper, Question 043b; original_language=zh; English translation/normalization","When the peripheral's data rate reaches 5 MB/s, DMA replaces interrupts. Each DMA block contains 5000 B, and the combined preprocessing and postprocessing overhead is 500 clock cycles. What percentage of total CPU time is used for this peripheral's I/O, assuming no memory-access conflict between DMA and the CPU? Show the calculation.","A computer has a CPU clock frequency of 500 MHz and CPI of 5 (each instruction takes five clock cycles on average). A peripheral transfers data at 0.5 MB/s using interrupts, in 32-bit units. The interrupt service routine contains 18 instructions, and other interrupt-service overhead is equivalent to the execution time of two instructions. Answer the following question, showing your calculation.",Apply,"What percentage of total CPU time is used for this peripheral's I/O, assuming no memory-access conflict between DMA and the CPU?",Calculate the CPU overhead fraction for a concrete DMA scenario.,"At 5 MB/s, 5 MB/5000 B = 1000 DMA transfers occur per second. CPU overhead is 1000*500 = 500,000 = 0.5M clock cycles. The proportion is 0.5M/500M = 0.1%.",,,,,G408-2009-043
+Q408-2017-COA-014,COA,"2017 408 question paper, Question 014; original_language=zh; English translation/normalization","Consider the following C code:
+for(i=0;i<=9;i++){
+    temp = 1;
+    for(j=0;j<=i;j++) temp *= a[j];
+    sum += temp;
+}
+Which statement about locality of accesses to array a is correct?
+A. Both temporal and spatial locality
+B. No temporal locality, but spatial locality
+C. Temporal locality, but no spatial locality
+D. Neither temporal nor spatial locality",,Analyse,Which statement about locality of accesses to array a is correct?,Distinguish repeated accesses to earlier array elements and consecutive accesses to neighbouring elements in the nested loop.,A. Both temporal and spatial locality. The supplied explanation defines temporal locality as an instruction being likely to execute again soon and spatial locality as nearby memory locations being likely to be accessed soon. It states that the loop instructions have temporal locality and the accesses to array a have spatial locality.,,,,,G408-2017-014
+Q408-2009-OS-024,OS,"2009 408 question paper, Question 024; original_language=zh; English translation/normalization","Which of the following process scheduling algorithms considers both process waiting time and execution time?
+A. Round-robin scheduling
+B. Shortest-process-first scheduling
+C. First-come, first-served scheduling
+D. Highest-response-ratio-next scheduling",,Remember,Which of the following process scheduling algorithms considers both process waiting time and execution time?,Recognise a named scheduling algorithm from its defining property; no computation or explanation is requested.,"D. Highest-response-ratio-next. It selects the process with the highest R = (waiting time + execution time)/execution time. Short processes arriving together have priority, improving throughput; the response ratio of long processes increases with waiting time, preventing indefinite postponement.",,,,,G408-2009-024
+Q408-2017-OS-023,OS,"2017 408 question paper, Question 023; original_language=zh; English translation/normalization","Assume the arrival times and running times of four jobs are as shown in the table. The system starts job scheduling at t = 2. Which jobs are selected by first-come, first-served and shortest-job-first scheduling, respectively?
+A. J2, J3
+B. J1, J4
+C. J2, J4
+D. J1, J3","Job | Arrival time t | Running time
+J1 | 0 | 3
+J2 | 1 | 3
+J3 | 1 | 2
+J4 | 3 | 1",Apply,"Which jobs are selected by first-come, first-served and shortest-job-first scheduling, respectively?",Apply two given scheduling rules to the eligible jobs at t=2.,"D. J1, J3. FCFS prioritises the earliest arrival, so J1 is selected. SJF prioritises the shortest running time, so J3 is selected.",,,,,G408-2017-023
+Q408-2017-OS-025,OS,"2017 408 question paper, Question 025; original_language=zh; English translation/normalization","A byte-addressable computer uses best-fit dynamic partition memory management and reorders its free-partition list after each allocation and deallocation. The current free partitions are listed in the table. After freeing the partition starting at address 60K with size 140 KB, what are the number of free partitions, and the start address and size of the first partition in the free list, respectively?
+A. 3, 20K, 380KB
+B. 3, 500K, 80KB
+C. 4, 20K, 180KB
+D. 4, 500K, 80KB","Partition start address | 20K | 500K | 1000K | 200K
+Partition size | 40KB | 80KB | 100KB | 200KB",Apply,"After freeing the partition starting at address 60K with size 140 KB, what are the number of free partitions, and the start address and size of the first partition in the free list, respectively?",Apply adjacent-partition coalescing and best-fit list ordering to a given memory state.,"B. The freed partition merges with the first and fourth partitions in the table, forming a partition starting at 20K with size 380 KB. Three free partitions remain. The list is reordered by ascending size, so the second partition in the table is first: start 500K, size 80 KB.",,,,,G408-2017-025
+Q408-2009-CN-033,CN,"2009 408 question paper, Question 033; original_language=zh; English translation/normalization","In the OSI reference model, which is the first layer, from bottom to top, that provides end-to-end service?
+A. Data link layer
+B. Transport layer
+C. Session layer
+D. Application layer",,Remember,"which is the first layer, from bottom to top, that provides end-to-end service?",Recall the layer's defining service in the OSI model.,"B. Transport layer. It provides logical communication between application processes via port numbers (end-to-end). The data link layer communicates between adjacent nodes, including intermediate devices such as switches and routers; the network layer provides logical host-to-host communication.",,,,,G408-2009-033
+Q408-2009-CN-034,CN,"2009 408 question paper, Question 034; original_language=zh; English translation/normalization","For a noiseless communication link with bandwidth 3 kHz using QAM with four phases and four amplitudes per phase, what is the maximum data transmission rate?
+A. 12 kbps
+B. 24 kbps
+C. 48 kbps
+D. 96 kbps",,Apply,what is the maximum data transmission rate?,Apply the Nyquist rate formula using the modulation states and bandwidth.,"B. 24 kbps. Four phases and four amplitudes per phase give 16 possible signal states, carrying 4 bits per symbol. By the Nyquist theorem, the maximum rate is 2*3k*4 = 24 kbps.",,,,,G408-2009-034
+Q408-2017-CN-035,CN,"2017 408 question paper, Question 035; original_language=zh; English translation/normalization","In the network shown, host H sends an IEEE 802.11 data frame F encapsulating an IP packet destined for the Internet. What are addresses 1, 2 and 3 of frame F, respectively?
+A. 00-12-34-56-78-9a, 00-12-34-56-78-9b, 00-12-34-56-78-9c
+B. 00-12-34-56-78-9b, 00-12-34-56-78-9a, 00-12-34-56-78-9c
+C. 00-12-34-56-78-9b, 00-12-34-56-78-9c, 00-12-34-56-78-9a
+D. 00-12-34-56-78-9a, 00-12-34-56-78-9c, 00-12-34-56-78-9b","Diagram transcription: host H (00-12-34-56-78-9a) sends frame F over a wireless link to AP (00-12-34-56-78-9b); AP connects to router R, with MAC 00-12-34-56-78-9c on that link; R connects to the Internet.",Apply,"What are addresses 1, 2 and 3 of frame F, respectively?",Apply the To-AP address field mapping to the supplied topology and MAC addresses.,"B. 00-12-34-56-78-9b, 00-12-34-56-78-9a, 00-12-34-56-78-9c. The source identifies four 802.11 data frame types: IBSS, From AP, To AP and WDS. As F goes to the AP, it is To AP: address 1 is RA (BSSID), address 2 is SA, and address 3 is DA, corresponding to AP, H and R respectively.",,,,,G408-2017-035

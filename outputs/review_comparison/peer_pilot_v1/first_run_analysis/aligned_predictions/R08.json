@@ -1,0 +1,70 @@
+{
+  "case_id": "R08",
+  "input": {
+    "Question": "State the time and auxiliary-space complexities of your IsExistEL algorithm.",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "Summary of the supplied solution: Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1)."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "execution": "local_baseline"
+  },
+  "qwen": {
+    "demonstrated_bloom": "Remember",
+    "evidence": "Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1).",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is to recall and state the time and space complexity of a given algorithm (IsExistEL), which is a Remember-level task. The Reference Answer directly states both complexities with correct justifications tied to concrete implementation features — full matrix scan → O(n²) time; fixed scalar variables → O(1) auxiliary space. This matches the task’s explicit requirement to 'state' the complexities, and the answer provides precisely that, with minimal but sufficient reasoning anchored in the algorithm’s structure. No higher-order analysis, comparison, or justification beyond standard complexity derivation is required or expected.\nFeedback: State the time and auxiliary-space complexities using standard asymptotic notation (e.g., O(n²), O(1)) and briefly justify each based on the algorithm's operations and variable usage.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "48c031b0-160a-94b1-9111-6d04ec6bd3ff",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 522,
+            "completion_tokens": 243,
+            "total_tokens": 765
+          },
+          "reservation": 3601,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Remember",
+      "model_alignment": "demonstrates"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Remember\",\n  \"evidence\": \"Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1).\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is to recall and state the time and space complexity of a given algorithm (IsExistEL), which is a Remember-level task. The Reference Answer directly states both complexities with correct justifications tied to concrete implementation features — full matrix scan → O(n²) time; fixed scalar variables → O(1) auxiliary space. This matches the task’s explicit requirement to 'state' the complexities, and the answer provides precisely that, with minimal but sufficient reasoning anchored in the algorithm’s structure. No higher-order analysis, comparison, or justification beyond standard complexity derivation is required or expected.\",\n  \"feedback\": \"State the time and auxiliary-space complexities using standard asymptotic notation (e.g., O(n²), O(1)) and briefly justify each based on the algorithm's operations and variable usage.\"\n}"
+  }
+}

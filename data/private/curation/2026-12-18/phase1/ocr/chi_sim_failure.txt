@@ -1,0 +1,5 @@
+Error opening data file /usr/share/tesseract-ocr/5/tessdata/chi_sim.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'chi_sim'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.

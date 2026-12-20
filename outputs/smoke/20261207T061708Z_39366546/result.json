@@ -1,0 +1,85 @@
+{
+  "kind": "smoke_test",
+  "method": "qwen-few",
+  "input": {
+    "Question": "Define a Stack.",
+    "Context": "A data structures course."
+  },
+  "status": "ok",
+  "bloom": "Remember",
+  "evidence": "Define a Stack.",
+  "rationale": "The verb 'Define' explicitly asks for the recall of a standard, factual definition — a core characteristic of the Remember level in Bloom's taxonomy. No explanation, application, comparison, or synthesis is required; the task is to reproduce the formal meaning of the term 'Stack' from memory.",
+  "confidence": null,
+  "diagnostic": "ok",
+  "prompt_version": "qmlb4-question-v1",
+  "requested_model": "qwen-plus",
+  "returned_model": "qwen-plus",
+  "request_id": "841f82c9-85eb-9061-9bdd-1cf48a97139c",
+  "usage": {
+    "prompt_tokens": 956,
+    "completion_tokens": 87,
+    "total_tokens": 1043
+  },
+  "config": {
+    "model": "qwen-plus",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "timeout": 30.0,
+    "retries": 0,
+    "max_output_tokens": 512,
+    "max_requests": 1,
+    "max_reserved_tokens": 200000,
+    "retry_delay": 1.0
+  },
+  "trace": {
+    "prompt_version": "qmlb4-question-v1",
+    "example_ids": [
+      "Q408-2020-COA-015",
+      "Q408-2019-DSA-002",
+      "Q408-2018-COA-015",
+      "Q408-2018-DSA-010",
+      "q-04b1097b7dc2",
+      "Q408-2021-DSA-041a"
+    ],
+    "selection_strategy": "one-per-Bloom-in-fixed-order; lexicographically-first-Question-ID; train-only-v1",
+    "attempts": [
+      {
+        "attempt": 1,
+        "requested_model": "qwen-plus",
+        "actual_model": "qwen-plus",
+        "request_id": "841f82c9-85eb-9061-9bdd-1cf48a97139c",
+        "http_status": 200,
+        "request_settings": {
+          "temperature": 0,
+          "max_tokens": 512,
+          "response_format": {
+            "type": "json_object"
+          },
+          "non_thinking_fields": {},
+          "redirect_policy": "reject"
+        },
+        "server_non_thinking_confirmed": null,
+        "usage": {
+          "prompt_tokens": 956,
+          "completion_tokens": 87,
+          "total_tokens": 1043
+        },
+        "reservation": 4623,
+        "status": "received"
+      }
+    ],
+    "status": "ok"
+  },
+  "local_budget": {
+    "requests": 1,
+    "reserved_units": 4623
+  },
+  "non_thinking": {
+    "explicit_request_fields": {},
+    "server_confirmed": "unknown",
+    "compatibility": "pending model/endpoint selection and real API validation"
+  },
+  "transport_mode": "http",
+  "source_sha256": "53a31bff8c2ff29458294d87974a39a2ee23fe52309e72a112cb7ef3fe7350f2",
+  "smoke_id": "20261207T061708Z_39366546",
+  "output_path": "C:\\Users\\cty\\Desktop\\QMLB4_Bloom_Assessment\\outputs\\smoke\\20261207T061708Z_39366546\\result.json"
+}

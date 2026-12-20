@@ -1,0 +1,235 @@
+[
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R01",
+    "answer_bloom": "Understand",
+    "alignment": "demonstrates",
+    "evidence": "“The syndrome is s = H r, calculated over GF(2)” and “Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error.”",
+    "evidence_segments": [
+      "The syndrome is s = H r, calculated over GF(2)",
+      "Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error."
+    ],
+    "rationale": "Both requested facts are explicit, with a relevant explanation of why the second holds. No numerical computation is required.",
+    "primary_cognitive_demand": "Remember: state the syndrome definition and the syndrome of an error-free codeword.",
+    "demonstrated_reasoning": "Connects the parity-check property H c = 0 to the zero syndrome; distinguishes membership from guaranteed absence of errors.",
+    "missing_information": "None essential to the stated question.",
+    "uncertainty": "The definition alone is recall, but the stated implication and limitation support Understand.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Remember: state the syndrome definition and the syndrome of an error-free codeword.",
+      "Answer Bloom or unknown": "Understand",
+      "Alignment or abstain": "demonstrates",
+      "Exact answer evidence": "“The syndrome is s = H r, calculated over GF(2)” and “Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error.”",
+      "Demonstrated reasoning": "Connects the parity-check property H c = 0 to the zero syndrome; distinguishes membership from guaranteed absence of errors.",
+      "Missing reasoning or missing context": "None essential to the stated question.",
+      "Rationale": "Both requested facts are explicit, with a relevant explanation of why the second holds. No numerical computation is required.",
+      "Uncertainty / ambiguity": "The definition alone is recall, but the stated implication and limitation support Understand."
+    }
+  },
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R02",
+    "answer_bloom": "Remember",
+    "alignment": "partly_demonstrates",
+    "evidence": "“The syndrome is s = H r, calculated over GF(2), so addition is XOR.”",
+    "evidence_segments": [
+      "The syndrome is s = H r, calculated over GF(2), so addition is XOR."
+    ],
+    "rationale": "The definition is correct and relevant, but the second explicit part of the question is unanswered. It cannot be supplied by inference.",
+    "primary_cognitive_demand": "Remember: state the syndrome definition and the syndrome of an error-free codeword.",
+    "demonstrated_reasoning": "Recalls the syndrome formula and its binary arithmetic convention.",
+    "missing_information": "Does not state that an error-free codeword has zero syndrome or supply H c = 0.",
+    "uncertainty": "The XOR gloss could support a limited Understand reading; the main demonstrated operation is recall.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Remember: state the syndrome definition and the syndrome of an error-free codeword.",
+      "Answer Bloom or unknown": "Remember",
+      "Alignment or abstain": "partly_demonstrates",
+      "Exact answer evidence": "“The syndrome is s = H r, calculated over GF(2), so addition is XOR.”",
+      "Demonstrated reasoning": "Recalls the syndrome formula and its binary arithmetic convention.",
+      "Missing reasoning or missing context": "Does not state that an error-free codeword has zero syndrome or supply H c = 0.",
+      "Rationale": "The definition is correct and relevant, but the second explicit part of the question is unanswered. It cannot be supplied by inference.",
+      "Uncertainty / ambiguity": "The XOR gloss could support a limited Understand reading; the main demonstrated operation is recall."
+    }
+  },
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R03",
+    "answer_bloom": "Understand",
+    "alignment": "demonstrates",
+    "evidence": "“grants authority over an object to its holder”; “identify the object and specify the rights allowed”; “Possession through an authorized transfer enables use of those rights”",
+    "evidence_segments": [
+      "grants authority over an object to its holder",
+      "identify the object and specify the rights allowed",
+      "Possession through an authorized transfer enables use of those rights"
+    ],
+    "rationale": "The definition, possession relationship, and both logical components are explicit. The contrast clarifies the meaning rather than executing a procedure.",
+    "primary_cognitive_demand": "Understand: define how possession conveys authority and identify the two logical components.",
+    "demonstrated_reasoning": "Explains the holder–authority relationship, identifies object and rights, and contrasts a capability with a guessable name.",
+    "missing_information": "None essential to the stated question.",
+    "uncertainty": "The task can also be coded Remember as a request for a learned definition; the explanation supports Understand.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Understand: define how possession conveys authority and identify the two logical components.",
+      "Answer Bloom or unknown": "Understand",
+      "Alignment or abstain": "demonstrates",
+      "Exact answer evidence": "“grants authority over an object to its holder”; “identify the object and specify the rights allowed”; “Possession through an authorized transfer enables use of those rights”",
+      "Demonstrated reasoning": "Explains the holder–authority relationship, identifies object and rights, and contrasts a capability with a guessable name.",
+      "Missing reasoning or missing context": "None essential to the stated question.",
+      "Rationale": "The definition, possession relationship, and both logical components are explicit. The contrast clarifies the meaning rather than executing a procedure.",
+      "Uncertainty / ambiguity": "The task can also be coded Remember as a request for a learned definition; the explanation supports Understand."
+    }
+  },
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R04",
+    "answer_bloom": "Understand",
+    "alignment": "partly_demonstrates",
+    "evidence": "“A capability is an unforgeable token or protected reference that grants authority over an object to its holder.”",
+    "evidence_segments": [
+      "A capability is an unforgeable token or protected reference that grants authority over an object to its holder."
+    ],
+    "rationale": "The first demand is met, but the required two-part component statement is absent. Mentioning an object and authority does not explicitly identify the requested components.",
+    "primary_cognitive_demand": "Understand: define how possession conveys authority and identify the two logical components.",
+    "demonstrated_reasoning": "Relates a protected reference and its holder to authority over an object.",
+    "missing_information": "Does not explicitly name the two logical components: object identification and permitted rights.",
+    "uncertainty": "A strict recall coding could assign Remember to this standard definition; the relational wording supports Understand.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Understand: define how possession conveys authority and identify the two logical components.",
+      "Answer Bloom or unknown": "Understand",
+      "Alignment or abstain": "partly_demonstrates",
+      "Exact answer evidence": "“A capability is an unforgeable token or protected reference that grants authority over an object to its holder.”",
+      "Demonstrated reasoning": "Relates a protected reference and its holder to authority over an object.",
+      "Missing reasoning or missing context": "Does not explicitly name the two logical components: object identification and permitted rights.",
+      "Rationale": "The first demand is met, but the required two-part component statement is absent. Mentioning an object and authority does not explicitly identify the requested components.",
+      "Uncertainty / ambiguity": "A strict recall coding could assign Remember to this standard definition; the relational wording supports Understand."
+    }
+  },
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R05",
+    "answer_bloom": "Understand",
+    "alignment": "demonstrates",
+    "evidence": "“writes to that location are serialized consistently”; “It does not by itself specify the ordering of all accesses to different locations”; “Such cross-location ordering belongs to the memory-consistency model.”",
+    "evidence_segments": [
+      "writes to that location are serialized consistently",
+      "It does not by itself specify the ordering of all accesses to different locations",
+      "Such cross-location ordering belongs to the memory-consistency model."
+    ],
+    "rationale": "Addresses both the definition and the requested scope distinction. The conceptual comparison supports Understand without requiring structural algorithm analysis.",
+    "primary_cognitive_demand": "Understand: explain single-location coherence and distinguish it from cross-location memory ordering.",
+    "demonstrated_reasoning": "Explains consistent serialization for one location and explicitly separates that scope from memory consistency across locations.",
+    "missing_information": "None essential to the stated question; a formal protocol specification is not requested.",
+    "uncertainty": "“Compatible views” is informal, but the serialization statement makes the intended coherence meaning sufficiently clear.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Understand: explain single-location coherence and distinguish it from cross-location memory ordering.",
+      "Answer Bloom or unknown": "Understand",
+      "Alignment or abstain": "demonstrates",
+      "Exact answer evidence": "“writes to that location are serialized consistently”; “It does not by itself specify the ordering of all accesses to different locations”; “Such cross-location ordering belongs to the memory-consistency model.”",
+      "Demonstrated reasoning": "Explains consistent serialization for one location and explicitly separates that scope from memory consistency across locations.",
+      "Missing reasoning or missing context": "None essential to the stated question; a formal protocol specification is not requested.",
+      "Rationale": "Addresses both the definition and the requested scope distinction. The conceptual comparison supports Understand without requiring structural algorithm analysis.",
+      "Uncertainty / ambiguity": "“Compatible views” is informal, but the serialization statement makes the intended coherence meaning sufficiently clear."
+    }
+  },
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R06",
+    "answer_bloom": "Understand",
+    "alignment": "partly_demonstrates",
+    "evidence": "“compatible views of writes to a single location” and “writes to that location are serialized consistently”",
+    "evidence_segments": [
+      "compatible views of writes to a single location",
+      "writes to that location are serialized consistently"
+    ],
+    "rationale": "The definition is relevant and substantially supplied, but the separate requested contrast is missing. Single-location wording alone does not articulate that contrast.",
+    "primary_cognitive_demand": "Understand: explain single-location coherence and distinguish it from cross-location memory ordering.",
+    "demonstrated_reasoning": "Explains coherence in terms of single-location writes and compatible cached copies.",
+    "missing_information": "Does not explicitly distinguish coherence from ordering accesses to different locations or name the role of memory consistency.",
+    "uncertainty": "The scope is implicit in “single location”; this merits partial credit, but does not fully answer the explicit distinction request.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Understand: explain single-location coherence and distinguish it from cross-location memory ordering.",
+      "Answer Bloom or unknown": "Understand",
+      "Alignment or abstain": "partly_demonstrates",
+      "Exact answer evidence": "“compatible views of writes to a single location” and “writes to that location are serialized consistently”",
+      "Demonstrated reasoning": "Explains coherence in terms of single-location writes and compatible cached copies.",
+      "Missing reasoning or missing context": "Does not explicitly distinguish coherence from ordering accesses to different locations or name the role of memory consistency.",
+      "Rationale": "The definition is relevant and substantially supplied, but the separate requested contrast is missing. Single-location wording alone does not articulate that contrast.",
+      "Uncertainty / ambiguity": "The scope is implicit in “single location”; this merits partial credit, but does not fully answer the explicit distinction request."
+    }
+  },
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R08",
+    "answer_bloom": "Understand",
+    "alignment": "abstain",
+    "evidence": "“Scanning the entire adjacency matrix takes O(n^2) time” and “Only a fixed number of scalar variables is used, so auxiliary space is O(1).”",
+    "evidence_segments": [
+      "Scanning the entire adjacency matrix takes O(n^2) time",
+      "Only a fixed number of scalar variables is used, so auxiliary space is O(1)."
+    ],
+    "rationale": "The answer contains a conceptual cost explanation, supporting Understand. Essential algorithm context is missing, so whether those bounds fulfill the particular task cannot be verified.",
+    "primary_cognitive_demand": "Analyse: determine time and auxiliary-space costs from the particular IsExistEL algorithm.",
+    "demonstrated_reasoning": "Explains a claimed matrix scan and fixed scalar storage as reasons for the stated bounds.",
+    "missing_information": "The actual IsExistEL implementation, representation, loops, and storage conventions are not supplied. The answer’s claims cannot independently establish them.",
+    "uncertainty": "If the algorithm really performs a complete n-by-n scan using only scalar workspace, the bounds are plausible. That condition is unverified here.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Analyse: determine time and auxiliary-space costs from the particular IsExistEL algorithm.",
+      "Answer Bloom or unknown": "Understand",
+      "Alignment or abstain": "abstain",
+      "Exact answer evidence": "“Scanning the entire adjacency matrix takes O(n^2) time” and “Only a fixed number of scalar variables is used, so auxiliary space is O(1).”",
+      "Demonstrated reasoning": "Explains a claimed matrix scan and fixed scalar storage as reasons for the stated bounds.",
+      "Missing reasoning or missing context": "The actual IsExistEL implementation, representation, loops, and storage conventions are not supplied. The answer’s claims cannot independently establish them.",
+      "Rationale": "The answer contains a conceptual cost explanation, supporting Understand. Essential algorithm context is missing, so whether those bounds fulfill the particular task cannot be verified.",
+      "Uncertainty / ambiguity": "If the algorithm really performs a complete n-by-n scan using only scalar workspace, the bounds are plausible. That condition is unverified here."
+    }
+  },
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R07",
+    "answer_bloom": "Analyse",
+    "alignment": "demonstrates",
+    "evidence": "“Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices.” and “Only a fixed number of scalar variables is used, so auxiliary space is O(1).”",
+    "evidence_segments": [
+      "Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices.",
+      "Only a fixed number of scalar variables is used, so auxiliary space is O(1)."
+    ],
+    "rationale": "The two loops each range over n vertices, and the local variables are fixed in number. The answer gives both requested bounds with sufficient reasons for this short complexity question.",
+    "primary_cognitive_demand": "Analyse: relate the supplied nested loops and variable storage to time and auxiliary-space complexity.",
+    "demonstrated_reasoning": "Matches the complete matrix traversal to quadratic time and the fixed scalar workspace to constant auxiliary space; both links are supported by the supplied implementation.",
+    "missing_information": "No essential link is missing under the usual convention that excludes input storage and parameter-copy implementation costs.",
+    "uncertainty": "MGraph is passed by value and has fixed MAXV arrays. O(1) space assumes input copying is excluded (or MAXV is fixed); a variable-capacity copied matrix could instead cost O(MAXV^2) space. The answer leaves that convention implicit.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Analyse: relate the supplied nested loops and variable storage to time and auxiliary-space complexity.",
+      "Answer Bloom or unknown": "Analyse",
+      "Alignment or abstain": "demonstrates",
+      "Exact answer evidence": "“Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices.” and “Only a fixed number of scalar variables is used, so auxiliary space is O(1).”",
+      "Demonstrated reasoning": "Matches the complete matrix traversal to quadratic time and the fixed scalar workspace to constant auxiliary space; both links are supported by the supplied implementation.",
+      "Missing reasoning or missing context": "No essential link is missing under the usual convention that excludes input storage and parameter-copy implementation costs.",
+      "Rationale": "The two loops each range over n vertices, and the local variables are fixed in number. The answer gives both requested bounds with sufficient reasons for this short complexity question.",
+      "Uncertainty / ambiguity": "MGraph is passed by value and has fixed MAXV arrays. O(1) space assumes input copying is excluded (or MAXV is fixed); a variable-capacity copied matrix could instead cost O(MAXV^2) space. The answer leaves that convention implicit."
+    }
+  },
+  {
+    "reviewer_id": "PEER-001",
+    "case_id": "R09",
+    "answer_bloom": "Remember",
+    "alignment": "does_not_demonstrate",
+    "evidence": "“Choose the trie”",
+    "evidence_segments": [
+      "Choose the trie"
+    ],
+    "rationale": "A plausible choice alone does not demonstrate the required evaluation. The core demand is a justified recommendation; the answer supplies only the recommendation.",
+    "primary_cognitive_demand": "Evaluate: recommend a structure and justify it against mandatory prefix enumeration and exact lookup.",
+    "demonstrated_reasoning": "Names one of the supplied alternatives. No criterion-based comparison or justification is expressed.",
+    "missing_information": "No link to prefix traversal, subtree enumeration, exact lookup, or the relevant memory trade-off is given.",
+    "uncertainty": "Remember is a low-confidence classification for naming a supplied option; unknown is also defensible because the selection process is not observable. Evaluate is unsupported.",
+    "raw_judgment_fields": {
+      "Primary cognitive demand": "Evaluate: recommend a structure and justify it against mandatory prefix enumeration and exact lookup.",
+      "Answer Bloom or unknown": "Remember",
+      "Alignment or abstain": "does_not_demonstrate",
+      "Exact answer evidence": "“Choose the trie”",
+      "Demonstrated reasoning": "Names one of the supplied alternatives. No criterion-based comparison or justification is expressed.",
+      "Missing reasoning or missing context": "No link to prefix traversal, subtree enumeration, exact lookup, or the relevant memory trade-off is given.",
+      "Rationale": "A plausible choice alone does not demonstrate the required evaluation. The core demand is a justified recommendation; the answer supplies only the recommendation.",
+      "Uncertainty / ambiguity": "Remember is a low-confidence classification for naming a supplied option; unknown is also defensible because the selection process is not observable. Evaluate is unsupported."
+    }
+  }
+]

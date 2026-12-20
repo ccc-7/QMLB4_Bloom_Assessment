@@ -1,0 +1,70 @@
+{
+  "case_id": "R03",
+  "input": {
+    "Question": "Define an operating-system capability in terms of authority and possession. State its usual two logical components.",
+    "Context": "[No shared context supplied]",
+    "Reference Answer": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder. Its logical components identify the object and specify the rights allowed, such as read or invoke. Possession through an authorized transfer enables use of those rights; a bare guessable object name alone is not a capability."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: ok. The explicit directive requests recalling a definition, mapped by the Verb Rule baseline to Remember. This lexical rule does not establish the full cognitive demand; confidence is uncalibrated. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "ok",
+      "answer_status": "abstained",
+      "question_bloom": "Remember",
+      "answer_bloom": null,
+      "question_rationale": "The explicit directive requests recalling a definition, mapped by the Verb Rule baseline to Remember. This lexical rule does not establish the full cognitive demand; confidence is uncalibrated.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "execution": "local_baseline"
+  },
+  "qwen": {
+    "demonstrated_bloom": "Remember",
+    "evidence": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder. Its logical components identify the object and specify the rights allowed, such as read or invoke.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is definition — requiring precise recall of a technical concept’s core meaning and structural elements, consistent with Bloom’s Remember level. The Reference Answer explicitly states the definition in terms of authority (‘grants authority over an object’) and possession (‘to its holder’, ‘Possession through an authorized transfer enables use’), and names the two logical components (‘identify the object’ and ‘specify the rights allowed’). This fully satisfies the task: no reasoning beyond accurate recall and articulation is required, and the answer provides both required parts verbatim and contextually correctly. There is no missing link; the quotation directly supplies the definition and the two components as requested.\nFeedback: State the definition and two components from memory without paraphrasing or omitting either component.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "bfc8b8af-c32c-9129-a244-c815be206bdb",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 544,
+            "completion_tokens": 239,
+            "total_tokens": 783
+          },
+          "reservation": 3776,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Remember",
+      "model_alignment": "demonstrates"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Remember\",\n  \"evidence\": \"A capability is an unforgeable token or protected reference that grants authority over an object to its holder. Its logical components identify the object and specify the rights allowed, such as read or invoke.\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is definition — requiring precise recall of a technical concept’s core meaning and structural elements, consistent with Bloom’s Remember level. The Reference Answer explicitly states the definition in terms of authority (‘grants authority over an object’) and possession (‘to its holder’, ‘Possession through an authorized transfer enables use’), and names the two logical components (‘identify the object’ and ‘specify the rights allowed’). This fully satisfies the task: no reasoning beyond accurate recall and articulation is required, and the answer provides both required parts verbatim and contextually correctly. There is no missing link; the quotation directly supplies the definition and the two components as requested.\",\n  \"feedback\": \"State the definition and two components from memory without paraphrasing or omitting either component.\"\n}"
+  }
+}

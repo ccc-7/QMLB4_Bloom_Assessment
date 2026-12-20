@@ -1,0 +1,21 @@
+Question ID,Course,Source,Question,Question Context,Reference Answer,Bloom Label,Evidence,Rationale,Source verification,Question decision,Exposure rule,Owner Decision,Owner Notes
+Q408-2021-COA-015,COA,"2021 408 question paper, Question 15; original_language=zh; English translation/normalization","A computer memory bus has 24 address lines and 32 data lines. Memory is word-addressable with 32-bit words. If addresses 00 0000H through 3F FFFFH form the RAM region, how many 512K x 8-bit RAM chips are needed?
+A. 8
+B. 16
+C. 32
+D. 64",,C. 32,Apply,"A computer memory bus has 24 address lines and 32 data lines. Memory is word-addressable with 32-bit words. If addresses 00 0000H through 3F FFFFH form the RAM region, how many 512K x 8-bit RAM chips are needed?",Compute number of byte-wide chips from 4M word addresses ×32 bits; 32 chips.,2021.pdf p.3; 2021-sol.pdf p.1,replacement proposed; independently checked,train_only,,
+Q408-2020-COA-013,COA,"2020 408 question paper, Question 13; English translation/normalization; original_language=zh; English translation/normalization","Signed integers use two's-complement representation and float values use IEEE 754. Variable x can have type int or float only. If the machine representation of x is C800 0000H, which value can x have?
+A. -7 x 2^27
+B. -2^16
+C. 2^17
+D. 25 x 2^27",,A. -7 x 2^27,Apply,"Signed integers use two's-complement representation and float values use IEEE 754. Variable x can have type int or float only. If the machine representation of x is C800 0000H, which value can x have?",Decode C8000000 as signed two’s complement or IEEE binary32 and test listed possibilities; A = −7×2^27.,2020.pdf p.2; 2020-sol.pdf p.1,replacement proposed; independently checked,train_only,,
+Q408-2018-CN-033,CN,"2018 408 question paper, Question 33; English translation/normalization; original_language=zh; English translation/normalization","Which TCP/IP application-layer protocol can use a connectionless transport-layer service?
+A. FTP
+B. DNS
+C. SMTP
+D. HTTP",,B. DNS,Remember,Which TCP/IP application-layer protocol can use a connectionless transport-layer service?,Recall that DNS may use UDP connectionless transport; B.,2018.pdf pp.4–5; 2018-sol.pdf p.1,replacement proposed; independently checked,train_only,,
+Q408-2021-CN-040,CN,"2021 408 question paper, Question 40; original_language=zh; English translation/normalization","A sends data to B using TCP. At t0, A sends seq=501 carrying 200 B. At t1, A receives from B seq=601, ack_seq=501, rcwnd=500 B. Before receiving a new acknowledgement, which sequence-number range may A continue sending?
+A. 501-1000
+B. 601-1100
+C. 701-1000
+D. 801-1100",Time increases downward in the diagram. A's 200 B segment leaves at t0; B's labelled segment arrives at A at t1. No other labelled exchange is shown.,C. 701-1000,Apply,"A sends data to B using TCP. At t0, A sends seq=501 carrying 200 B. At t1, A receives from B seq=601, ack_seq=501, rcwnd=500 B. Before receiving a new acknowledgement, which sequence-number range may A continue sending?","Use ACK 501 and advertised 500-byte window; outstanding bytes 501–700, next permitted 701–1000 under advertised-window model; C.",2021.pdf p.6; 2021-sol.pdf p.1,replacement proposed; independently checked,train_only,,

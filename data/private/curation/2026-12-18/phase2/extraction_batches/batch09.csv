@@ -1,0 +1,41 @@
+﻿Question ID,Course,Source,Question,Question Context,Bloom Label,Evidence,Rationale,Reference Answer,Answer Bloom,Answer Evidence,Alignment,Split,Group ID
+Q408-2009-CN-039,CN,"2009 408 question paper, Question 039; original_language=zh; English translation/normalization","A TCP connection always sends segments with a maximum segment size of 1 KB, and the sender has enough data to send. A timeout occurs when the congestion window is 16 KB. If all segment transmissions in the following four RTTs succeed, what is the congestion window when all segments sent in the fourth RTT have been positively acknowledged?
+A. 7KB
+B. 8KB
+C. 9KB
+D. 16KB",,Apply,"A TCP connection always sends segments with a maximum segment size of 1 KB, and the sender has enough data to send. A timeout occurs when the congestion window is 16 KB. If all segment transmissions in the following four RTTs succeed, what is the congestion window when all segments sent in the fourth RTT have been positively acknowledged?",Trace congestion window recovery after a timeout.,C. 9KB,,,,,G408-2009-039
+Q408-2017-CN-034,CN,"2017 408 question paper, Question 034; original_language=zh; English translation/normalization","If the maximum data rate of a noiseless channel is no less than the maximum data rate under a signal-to-noise ratio of 30 dB, what is the minimum number of signal states?
+A. 4
+B. 8
+C. 16
+D. 32",,Apply,"If the maximum data rate of a noiseless channel is no less than the maximum data rate under a signal-to-noise ratio of 30 dB, what is the minimum number of signal states?",Compare Nyquist and Shannon capacity to calculate minimum signal states.,D. 32,,,,,G408-2017-034
+Q408-2017-CN-039,CN,"2017 408 question paper, Question 039; original_language=zh; English translation/normalization","A initiates a TCP connection to B. MSS=1 KB, RTT=5 ms, and B allocates a 64 KB receive buffer. What is the minimum time from successful connection establishment until A's sending window reaches 32 KB?
+A. 25ms
+B. 30ms
+C. 160ms
+D. 165ms",,Apply,"A initiates a TCP connection to B. MSS=1 KB, RTT=5 ms, and B allocates a 64 KB receive buffer. What is the minimum time from successful connection establishment until A's sending window reaches 32 KB?",Trace TCP slow start until the window reaches 32 KB.,A. 25ms,,,,,G408-2017-039
+Q408-2017-CN-040,CN,"2017 408 question paper, Question 040; original_language=zh; English translation/normalization","Which statement about FTP is incorrect?
+A. The data connection closes after each data transfer
+B. The control connection stays open throughout the session
+C. The server establishes the data connection with TCP port 20 of the client
+D. The client establishes the control connection with TCP port 21 of the server",,Understand,Which statement about FTP is incorrect?,Distinguish the control and data connections of FTP.,C. The server establishes the data connection with TCP port 20 of the client,,,,,G408-2017-040
+Q408-2011-CN-037,CN,"2011 408 question paper, Question 037; original_language=zh; English translation/normalization","A network topology is shown (R1 at 192.168.1.1 and R2 at 192.168.1.2 connect to subnet 192.168.1.0/24; R2 at 192.168.2.1 connects to 192.168.2.0/25, and R2 at 192.168.2.130 connects to 192.168.2.128/25). R1 has only a route to 192.168.1.0/24. Which single route (destination network, subnet mask, next hop) should be added to R1 to correctly route IP packets to all subnets shown?
+A. 192.168.2.0,255.255.255.128,192.168.1.1
+B. 192.168.2.0,255.255.255.0,192.168.1.1
+C. 192.168.2.0,255.255.255.128,192.168.1.2
+D. 192.168.2.0,255.255.255.0,192.168.1.2",,Apply,"A network topology is shown (R1 at 192.168.1.1 and R2 at 192.168.1.2 connect to subnet 192.168.1.0/24; R2 at 192.168.2.1 connects to 192.168.2.0/25, and R2 at 192.168.2.130 connects to 192.168.2.128/25). R1 has only a route to 192.168.1.0/24. Which single route (destination network, subnet mask, next hop) should be added to R1 to correctly route IP packets to all subnets shown?",Aggregate two subnet prefixes and select the correct next hop.,"D. 192.168.2.0,255.255.255.0,192.168.1.2",,,,,G408-2011-037
+Q408-2010-CN-034,CN,"2010 408 question paper, Question 034; original_language=zh; English translation/normalization","In the store-and-forward packet-switched network shown (H1 connects to the upper-left switching node, H2 to the upper-right node, and all three switching nodes are mutually connected), all links have a data rate of 100 Mbps. Packets are 1000 B including a 20 B header. H1 sends a 980000 B file to H2. Ignoring packet assembly/disassembly time and propagation delay, what is the minimum time from the start of transmission at H1 to complete reception at H2?
+A. 80ms
+B. 80.08ms
+C. 80.16ms
+D. 80.24ms",,Apply,"In the store-and-forward packet-switched network shown (H1 connects to the upper-left switching node, H2 to the upper-right node, and all three switching nodes are mutually connected), all links have a data rate of 100 Mbps. Packets are 1000 B including a 20 B header. H1 sends a 980000 B file to H2. Ignoring packet assembly/disassembly time and propagation delay, what is the minimum time from the start of transmission at H1 to complete reception at H2?",Compute packet transmission time through the shortest store-and-forward path.,C. 80.16ms,,,,,G408-2010-034
+Q408-2013-CN-034,CN,"2013 408 question paper, Question 034; original_language=zh; English translation/normalization","If the waveform shown is received by a 10BaseT network adapter, what bit string does it receive? (Diagram: the respective first- and second-half bit levels in eight bit intervals are LH, LH, HL, HL, LH, HL, HL, LH, where L is low and H is high.)
+A. 0011 0110
+B. 1010 1101
+C. 0101 0010
+D. 1100 0101",,Apply,"If the waveform shown is received by a 10BaseT network adapter, what bit string does it receive? (Diagram: the respective first- and second-half bit levels in eight bit intervals are LH, LH, HL, HL, LH, HL, HL, LH, where L is low and H is high.)",Decode the given Manchester waveform using the Ethernet bit convention.,A. 0011 0110,,,,,G408-2013-034
+Q408-2010-CN-036,CN,"2010 408 question paper, Question 036; original_language=zh; English translation/normalization","If router R discards an IP packet due to congestion, which ICMP message type can R send to the source host that sent the IP packet?
+A. Redirect
+B. Destination unreachable
+C. Source quench
+D. Time exceeded",,Remember,"If router R discards an IP packet due to congestion, which ICMP message type can R send to the source host that sent the IP packet?",Recall the ICMP message defined in the historical exam's protocol context.,C. Source quench,,,,,G408-2010-036

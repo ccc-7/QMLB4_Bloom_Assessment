@@ -1,0 +1,294 @@
+{
+  "version": "Phase3-independent-DRAFT",
+  "frozen": false,
+  "input_archive_sha256": "c7f1984074be6a35a78d28cf788f572c052a8229301c3acd4dbe076a747bb63b",
+  "input_main_sha256": "7142479524ad8f7603be2738df9074d33cd24b96d7f0e6a9612835a3ab7be225",
+  "input_primary_fields": [
+    "Question ID",
+    "Course",
+    "Source",
+    "Question",
+    "Question Context",
+    "Bloom Label",
+    "Evidence",
+    "Rationale",
+    "Reference Answer",
+    "Answer Bloom",
+    "Answer Evidence",
+    "Alignment",
+    "Split",
+    "Group ID"
+  ],
+  "stats": {
+    "rows": 400,
+    "columns": 14,
+    "unique_ids": 400,
+    "courses": {
+      "DSA": 100,
+      "COA": 100,
+      "OS": 100,
+      "CN": 100
+    },
+    "bloom_before": {
+      "Analyse": 42,
+      "Remember": 50,
+      "Apply": 189,
+      "Evaluate": 4,
+      "Understand": 100,
+      "Create": 15
+    },
+    "independent_labels_original": {
+      "Apply": 201,
+      "Remember": 60,
+      "Analyse": 32,
+      "Evaluate": 2,
+      "Understand": 90,
+      "Create": 15
+    },
+    "bloom_after": {
+      "Apply": 201,
+      "Remember": 61,
+      "Analyse": 32,
+      "Evaluate": 2,
+      "Understand": 89,
+      "Create": 15
+    },
+    "original_decisions": {
+      "Revise": 54,
+      "Accept": 342,
+      "Hold": 4
+    },
+    "label_disagreements": 47,
+    "field_repairs": 106,
+    "rows_changed": 54,
+    "holds_replaced": 4,
+    "mcq": 318,
+    "constructed": 82,
+    "groups": 339,
+    "train_only": 190,
+    "split_200_80_120_count_feasible": true,
+    "splits_empty": true,
+    "answer_cognition_empty": true,
+    "evidence_exact": 400,
+    "normalized_duplicate_texts": 0,
+    "fresh_question_visual_original": 31,
+    "fresh_answer_visual_original": 8,
+    "historical_pair_rows": 61,
+    "new_screen_pairs": 55,
+    "replacement_pair_rows": 1
+  },
+  "limits": "AI semantic review all 400; no human review; not all Chinese and answer pages freshly reread; source provenance inherited where indicated; lexical screen not exhaustive semantic dedup; no split freeze",
+  "validation": {
+    "input_manifest_matches": 18,
+    "source_pdf_hash_matches": 34,
+    "replacement_question_and_key_visual": 4,
+    "C11_unique_topological_order_smoke_tests": 4,
+    "owner_reviewed": 0,
+    "no_actual_split_assignment": true,
+    "original_source_page_review_not_complete": true
+  },
+  "files": {
+    "bloom_disagreement.csv": {
+      "sha256": "ce489f82938cc45984fc61b4f6d8b5751488016aa2d5d0b1ce54880f695e5e7f",
+      "bytes": 12118,
+      "rows": 47,
+      "columns": 8,
+      "fields": [
+        "Question ID",
+        "Course",
+        "Old Bloom Label",
+        "Independent Bloom Label",
+        "Evidence",
+        "Rationale",
+        "Owner Decision",
+        "Owner Notes"
+      ]
+    },
+    "duplicate_and_group_review.csv": {
+      "sha256": "3fe0360503170d85bc0ce4085d9ce01ba3592bb46e7f5f1f614f3adf59bc0374",
+      "bytes": 33431,
+      "rows": 117,
+      "columns": 7,
+      "fields": [
+        "id_a",
+        "id_b",
+        "similarity",
+        "origin",
+        "prior_decision",
+        "decision",
+        "reason"
+      ]
+    },
+    "final_owner_review_400.csv": {
+      "sha256": "e24afdcfb339e61f2de93760f88b0e69e341600f0e481084f9128cbb66859e67",
+      "bytes": 373239,
+      "rows": 400,
+      "columns": 20,
+      "fields": [
+        "Question ID",
+        "Course",
+        "Source",
+        "Question",
+        "Question Context",
+        "Bloom Label",
+        "Evidence",
+        "Rationale",
+        "Reference Answer",
+        "Answer Bloom",
+        "Answer Evidence",
+        "Alignment",
+        "Split",
+        "Group ID",
+        "AI Decision",
+        "Source verification",
+        "Source pages",
+        "Exposure rule",
+        "Owner Decision",
+        "Owner Notes"
+      ]
+    },
+    "hold_and_replacement_log.csv": {
+      "sha256": "be9d615386819a47e34c780663125e9ed1e2f96d38da9dcb38af26c48661edbb",
+      "bytes": 2132,
+      "rows": 4,
+      "columns": 10,
+      "fields": [
+        "Held Question ID",
+        "Course",
+        "Hold Reason",
+        "Source Basis",
+        "Replacement Question ID",
+        "Replacement Basis",
+        "Replacement Reason",
+        "Prior Reserve Exclusion",
+        "Owner Decision",
+        "Owner Notes"
+      ]
+    },
+    "independent_review_400.csv": {
+      "sha256": "8f945e36ad4cdcf285b6208bb0b0988ac0239e1feefbd9e4014cc4df3a3621a3",
+      "bytes": 489890,
+      "rows": 400,
+      "columns": 24,
+      "fields": [
+        "Question ID",
+        "Course",
+        "Source",
+        "Question PDF",
+        "Question PDF page",
+        "Answer PDF",
+        "Answer PDF page",
+        "Cohort",
+        "Question provenance review",
+        "Answer provenance review",
+        "Question",
+        "Question Context",
+        "Reference Answer",
+        "Original Bloom Label",
+        "Independent Bloom Label",
+        "Independent Evidence",
+        "Independent Review Reason",
+        "Prior evidence exact excerpt",
+        "Answer quality",
+        "AI Decision",
+        "Source uncertainty",
+        "Exposure rule",
+        "Owner Decision",
+        "Owner Notes"
+      ]
+    },
+    "independent_review_report.md": {
+      "sha256": "9db88a92e7456e8f655f7d745f73d043a5e7d44ab1915fb4c02a8e52a67e759e",
+      "bytes": 10700
+    },
+    "owner_blind_400.csv": {
+      "sha256": "50ced48dd9a18b2150f166adc835823a9c7e255eb977f24354c4b8bb5135fd61",
+      "bytes": 152921,
+      "rows": 400,
+      "columns": 7,
+      "fields": [
+        "Question ID",
+        "Course",
+        "Question",
+        "Question Context",
+        "Owner Bloom Label",
+        "Owner Evidence",
+        "Owner Rationale"
+      ]
+    },
+    "real_questions_400_REVISED.csv": {
+      "sha256": "e9aedb582ef8f9231b3c4195bd120cfcde61bd1a2312826eb157493d8d6c6711",
+      "bytes": 338373,
+      "rows": 400,
+      "columns": 14,
+      "fields": [
+        "Question ID",
+        "Course",
+        "Source",
+        "Question",
+        "Question Context",
+        "Bloom Label",
+        "Evidence",
+        "Rationale",
+        "Reference Answer",
+        "Answer Bloom",
+        "Answer Evidence",
+        "Alignment",
+        "Split",
+        "Group ID"
+      ]
+    },
+    "replacement_owner_review.csv": {
+      "sha256": "7c35624e07d63f45278aacd23dcded6845385e037a7dc57fd5a8b49ccf162b85",
+      "bytes": 3275,
+      "rows": 4,
+      "columns": 14,
+      "fields": [
+        "Question ID",
+        "Course",
+        "Source",
+        "Question",
+        "Question Context",
+        "Reference Answer",
+        "Bloom Label",
+        "Evidence",
+        "Rationale",
+        "Source verification",
+        "Question decision",
+        "Exposure rule",
+        "Owner Decision",
+        "Owner Notes"
+      ]
+    },
+    "revised_provenance_and_exposure.csv": {
+      "sha256": "db3387e55d1edadc0e32d63e5f21c5e5b679535ed360871f9d80212405b8241e",
+      "bytes": 66407,
+      "rows": 400,
+      "columns": 8,
+      "fields": [
+        "Question ID",
+        "Course",
+        "Cohort",
+        "Question PDF / pages and answer source",
+        "Source review",
+        "Exposure rule",
+        "Permission status",
+        "Group ID"
+      ]
+    },
+    "revision_log.csv": {
+      "sha256": "8cc5418b92833b83f6ef0ec5b1a538a176e597406686c1914394f68c7c8af38a",
+      "bytes": 32645,
+      "rows": 106,
+      "columns": 6,
+      "fields": [
+        "Question ID",
+        "Field",
+        "Old Value",
+        "New Value",
+        "Reason",
+        "Basis"
+      ]
+    }
+  }
+}

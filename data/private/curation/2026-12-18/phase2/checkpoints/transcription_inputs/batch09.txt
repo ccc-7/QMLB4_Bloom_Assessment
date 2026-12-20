@@ -1,0 +1,40 @@
+2009|CN|039|4|C|Apply|Trace congestion window recovery after a timeout.
+一个 TCP 连接总是以 1KB 的最大段长发送 TCP 段，发送方有足够多的数据要发送。当拥塞窗口为 16KB 时发生了超时，如果接下来的 4 个 RTT（往返时间）时间内的 TCP 段的传输都是成功的，那么当第 4 个 RTT 时间内发送的所有 TCP 段都得到肯定应答时，拥塞窗口大小是？
+A TCP connection always sends segments with a maximum segment size of 1 KB, and the sender has enough data to send. A timeout occurs when the congestion window is 16 KB. If all segment transmissions in the following four RTTs succeed, what is the congestion window when all segments sent in the fourth RTT have been positively acknowledged?
+7KB|8KB|9KB|16KB
+=
+2017|CN|034|4;5|D|Apply|Compare Nyquist and Shannon capacity to calculate minimum signal states.
+若信道在无噪声情况下的极限数据传输速率不小于信噪比为 30dB 条件下的极限数据传输速率，则信号状态数至少是？
+If the maximum data rate of a noiseless channel is no less than the maximum data rate under a signal-to-noise ratio of 30 dB, what is the minimum number of signal states?
+4|8|16|32
+=
+2017|CN|039|5|A|Apply|Trace TCP slow start until the window reaches 32 KB.
+若甲向乙发起一个 TCP 连接，最大段长 MSS=1KB，RTT=5ms，乙开辟的接收缓存为 64KB，则甲从连接建立成功至发送窗口达到 32KB，需要经过的时间至少是？
+A initiates a TCP connection to B. MSS=1 KB, RTT=5 ms, and B allocates a 64 KB receive buffer. What is the minimum time from successful connection establishment until A's sending window reaches 32 KB?
+25ms|30ms|160ms|165ms
+=
+2017|CN|040|5|C|Understand|Distinguish the control and data connections of FTP.
+下列关于 FTP 协议的叙述中，错误的是？
+Which statement about FTP is incorrect?
+数据连接在每次数据传输完毕后就关闭|控制连接在整个会话期间保持打开状态|服务器与客户端的 TCP 20 端口建立数据连接|客户端与服务器的 TCP 21 端口建立控制连接
+The data connection closes after each data transfer|The control connection stays open throughout the session|The server establishes the data connection with TCP port 20 of the client|The client establishes the control connection with TCP port 21 of the server
+2011|CN|037|4|D|Apply|Aggregate two subnet prefixes and select the correct next hop.
+某网络拓扑如下图所示（R1 的 192.168.1.1 与 R2 的 192.168.1.2 连接子网 192.168.1.0/24；R2 的 192.168.2.1 连接子网 192.168.2.0/25，R2 的 192.168.2.130 连接子网 192.168.2.128/25），路由器 R1 只有到达子网 192.168.1.0/24 的路由。为使 R1 可以将 IP 分组正确地路由到图中所有的子网，则在 R1 中需要增加的一条路由（目的网络，子网掩码，下一跳）是？
+A network topology is shown (R1 at 192.168.1.1 and R2 at 192.168.1.2 connect to subnet 192.168.1.0/24; R2 at 192.168.2.1 connects to 192.168.2.0/25, and R2 at 192.168.2.130 connects to 192.168.2.128/25). R1 has only a route to 192.168.1.0/24. Which single route (destination network, subnet mask, next hop) should be added to R1 to correctly route IP packets to all subnets shown?
+192.168.2.0,255.255.255.128,192.168.1.1|192.168.2.0,255.255.255.0,192.168.1.1|192.168.2.0,255.255.255.128,192.168.1.2|192.168.2.0,255.255.255.0,192.168.1.2
+=
+2010|CN|034|5|C|Apply|Compute packet transmission time through the shortest store-and-forward path.
+在右图所示的采用“存储-转发”方式的分组交换网络中（图：H1连接左上交换结点，H2连接右上交换结点，三个交换结点两两相连），所有链路的数据传输速率为 100Mbps，分组大小为 1000B，其中分组头大小为 20B。若主机 H1 向主机 H2 发送一个大小为 980000B 的文件，则在不考虑分组拆装时间和传播延迟的情况下，从 H1 发送开始到 H2 接收完为止，需要的时间至少是？
+In the store-and-forward packet-switched network shown (H1 connects to the upper-left switching node, H2 to the upper-right node, and all three switching nodes are mutually connected), all links have a data rate of 100 Mbps. Packets are 1000 B including a 20 B header. H1 sends a 980000 B file to H2. Ignoring packet assembly/disassembly time and propagation delay, what is the minimum time from the start of transmission at H1 to complete reception at H2?
+80ms|80.08ms|80.16ms|80.24ms
+=
+2013|CN|034|4;5|A|Apply|Decode the given Manchester waveform using the Ethernet bit convention.
+若下图为 10BaseT 网卡接收到的信号波形，则该网卡收到的比特串是？（图：八个比特间隔内的前半位、后半位电平依次为低高、低高、高低、高低、低高、高低、高低、低高。）
+If the waveform shown is received by a 10BaseT network adapter, what bit string does it receive? (Diagram: the respective first- and second-half bit levels in eight bit intervals are LH, LH, HL, HL, LH, HL, HL, LH, where L is low and H is high.)
+0011 0110|1010 1101|0101 0010|1100 0101
+=
+2010|CN|036|5|C|Remember|Recall the ICMP message defined in the historical exam's protocol context.
+若路由器 R 因为拥塞丢弃 IP 分组，则此时 R 可向发出该 IP 分组的源主机发送的 ICMP 报文类型是？
+If router R discards an IP packet due to congestion, which ICMP message type can R send to the source host that sent the IP packet?
+路由重定向|目的不可达|源点抑制|超时
+Redirect|Destination unreachable|Source quench|Time exceeded

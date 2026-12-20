@@ -1,0 +1,45 @@
+{
+  "candidates": 230,
+  "groups": 222,
+  "old_real": 212,
+  "old_real_by_course": {
+    "DSA": 66,
+    "COA": 56,
+    "OS": 50,
+    "CN": 40
+  },
+  "old_csv_sha256": "53a31bff8c2ff29458294d87974a39a2ee23fe52309e72a112cb7ef3fe7350f2",
+  "near_duplicate_threshold": 0.55,
+  "near_duplicate_pairs": 29,
+  "near_duplicates_by_pool": {
+    "new_candidate": 15,
+    "existing_real": 14
+  },
+  "bloom_counts": {
+    "Analyse": 12,
+    "Apply": 112,
+    "Evaluate": 1,
+    "Remember": 41,
+    "Understand": 64
+  },
+  "year_counts": {
+    "2009": 25,
+    "2017": 21,
+    "2010": 31,
+    "2011": 29,
+    "2012": 26,
+    "2013": 25,
+    "2014": 26,
+    "2015": 23,
+    "2016": 24
+  },
+  "question_type_counts": {
+    "MCQ": 227,
+    "composite": 1,
+    "composite_subquestion": 2
+  },
+  "same_group_2016_CN": "Q33–41 (8 rows; Q41 not extracted)",
+  "old_candidate_id_overlap": 0,
+  "old_candidate_group_overlap": 0,
+  "split_frozen": false
+}

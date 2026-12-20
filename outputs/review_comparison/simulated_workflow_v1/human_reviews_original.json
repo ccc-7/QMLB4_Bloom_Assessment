@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer_id": "SIMULATED-REVIEWER",
+    "case_id": "SIM-A",
+    "answer_bloom": "Understand",
+    "alignment": "demonstrates",
+    "evidence": "Synthetic fixture answer.",
+    "rationale": "SIMULATED input; not a human judgment."
+  },
+  {
+    "reviewer_id": "SIMULATED-REVIEWER",
+    "case_id": "SIM-B",
+    "answer_bloom": "unknown",
+    "alignment": "abstain",
+    "evidence": "Synthetic fixture answer.",
+    "rationale": "SIMULATED input; not a human judgment."
+  },
+  {
+    "reviewer_id": "SIMULATED-REVIEWER",
+    "case_id": "SIM-C",
+    "answer_bloom": "unknown",
+    "alignment": "abstain",
+    "evidence": "Synthetic fixture answer.",
+    "rationale": "SIMULATED input; not a human judgment."
+  }
+]

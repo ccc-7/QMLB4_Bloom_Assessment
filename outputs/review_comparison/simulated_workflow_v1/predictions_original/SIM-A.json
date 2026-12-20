@@ -1,0 +1,22 @@
+{
+  "case_id": "SIM-A",
+  "input": {
+    "Question": "Synthetic comparison fixture question.",
+    "Context": null,
+    "Reference Answer": "Synthetic fixture answer."
+  },
+  "baseline": {
+    "demonstrated_bloom": "Understand",
+    "evidence": "Synthetic fixture answer.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "SIMULATED prediction; not model output."
+  },
+  "qwen": {
+    "demonstrated_bloom": null,
+    "evidence": "Synthetic fixture answer.",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "SIMULATED prediction; not model output."
+  }
+}

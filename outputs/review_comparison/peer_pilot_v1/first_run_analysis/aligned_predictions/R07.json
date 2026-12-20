@@ -1,0 +1,70 @@
+{
+  "case_id": "R07",
+  "input": {
+    "Question": "State the time and auxiliary-space complexities of your IsExistEL algorithm.",
+    "Context": "G is an undirected connected graph with vertex set V and edge set E, |E|>0. If the number of odd-degree vertices is even and no greater than 2, G has a path containing all edges with length |E| (an EL path). G uses this adjacency-matrix type:\ntypedef struct {\n int numVertices, numEdges; // actual vertex and edge counts\n char VerticesList[MAXV]; // vertex table; MAXV is predefined\n int Edge[MAXV][MAXV]; // adjacency matrix\n} MGraph;\nDesign int IsExistEL(MGraph G), returning 1 if an EL path exists and 0 otherwise.\n\nImplementation supplied for this algorithm:\nTranscription of the supplied implementation (comments translated):\nint IsExistEL(MGraph G) {\n int degree,i,j,count=0;\n for(i=0;i<G.numVertices;i++) {\n  degree=0;\n  for(j=0;j<G.numVertices;j++) degree+=G.Edge[i][j]; // vertex degree\n  if(degree%2!=0) count++; // count odd-degree vertices\n }\n if(count==0 || count==2) return 1; // EL path exists\n else return 0;\n}",
+    "Reference Answer": "Summary of the supplied solution: Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1)."
+  },
+  "baseline": {
+    "demonstrated_bloom": null,
+    "evidence": "",
+    "evidence_status": "abstained",
+    "alignment_status": "abstained",
+    "rationale": "Question endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Answer-only endpoint: abstained. Abstained: no supported clause-leading action was found in the question. Label matching requires both labels; no alignment inferred. The reused Verb Rule targets imperative questions, not declarative answers. Feedback: use contextual analysis to inspect actual reasoning.",
+    "trace": {
+      "question_status": "abstained",
+      "answer_status": "abstained",
+      "question_bloom": null,
+      "answer_bloom": null,
+      "question_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "answer_rationale": "Abstained: no supported clause-leading action was found in the question.",
+      "status": "label_matching"
+    },
+    "execution": "local_baseline"
+  },
+  "qwen": {
+    "demonstrated_bloom": "Apply",
+    "evidence": "Summary of the supplied solution: Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1).",
+    "evidence_status": "ok",
+    "alignment_status": "demonstrates",
+    "rationale": "The primary cognitive demand is to *apply* knowledge of asymptotic complexity analysis to a concrete, given algorithm — specifically, to derive time and space bounds from its structure (nested loops over numVertices, use of only local scalar variables). The reference answer correctly applies this by identifying the double loop as O(n²) time (n = numVertices) and noting constant auxiliary space due to bounded variable count. It explicitly links the algorithm’s syntactic features (scanning entire adjacency matrix, fixed scalars) to the standard complexity criteria (input size dependence, extra memory beyond input). No reasoning is missing: the justification is task-specific, connects observed code structure to the requested complexities, and uses the correct input parameter (n = |V|, not |E|, which is appropriate for adjacency-matrix traversal).\nFeedback: Explicitly state that n refers to G.numVertices (i.e., |V|) when writing the O-notation, to reinforce the relationship between the input size and the complexity expression.",
+    "trace": {
+      "prompt_version": "qmlb4-answer-v2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "requested_model": "qwen-plus",
+          "actual_model": "qwen-plus",
+          "request_id": "4b56c7b9-03ee-9955-9430-f3d12c2a6652",
+          "http_status": 200,
+          "request_settings": {
+            "temperature": 0,
+            "max_tokens": 512,
+            "response_format": {
+              "type": "json_object"
+            },
+            "non_thinking_fields": {
+              "enable_thinking": false
+            },
+            "redirect_policy": "reject"
+          },
+          "server_non_thinking_confirmed": null,
+          "usage": {
+            "prompt_tokens": 780,
+            "completion_tokens": 294,
+            "total_tokens": 1074
+          },
+          "reservation": 4537,
+          "status": "received"
+        }
+      ],
+      "status": "ok",
+      "parser_version": "answer-independent-fields-v2",
+      "model_declared_status": "ok",
+      "model_answer_bloom": "Apply",
+      "model_alignment": "demonstrates"
+    },
+    "execution": "real_http",
+    "model_response_content": "{\n  \"status\": \"ok\",\n  \"answer_bloom\": \"Apply\",\n  \"evidence\": \"Summary of the supplied solution: Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1).\",\n  \"alignment\": \"demonstrates\",\n  \"rationale\": \"The primary cognitive demand is to *apply* knowledge of asymptotic complexity analysis to a concrete, given algorithm — specifically, to derive time and space bounds from its structure (nested loops over numVertices, use of only local scalar variables). The reference answer correctly applies this by identifying the double loop as O(n²) time (n = numVertices) and noting constant auxiliary space due to bounded variable count. It explicitly links the algorithm’s syntactic features (scanning entire adjacency matrix, fixed scalars) to the standard complexity criteria (input size dependence, extra memory beyond input). No reasoning is missing: the justification is task-specific, connects observed code structure to the requested complexities, and uses the correct input parameter (n = |V|, not |E|, which is appropriate for adjacency-matrix traversal).\",\n  \"feedback\": \"Explicitly state that n refers to G.numVertices (i.e., |V|) when writing the O-notation, to reinforce the relationship between the input size and the complexity expression.\"\n}"
+  }
+}

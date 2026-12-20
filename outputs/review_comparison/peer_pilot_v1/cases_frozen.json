@@ -1,0 +1,74 @@
+[
+  {
+    "case_id": "R01",
+    "input": {
+      "Question": "In a binary linear error-correcting code with parity-check matrix H, state the definition of the syndrome of a received column vector r. What syndrome is obtained for an error-free codeword?",
+      "Context": "[No shared context supplied]",
+      "Reference Answer": "The syndrome is s = H r, calculated over GF(2), so addition is XOR. Every valid codeword c satisfies H c = 0 and therefore has zero syndrome when received without error. A zero syndrome is a code-membership check, not proof that no possible undetectable error occurred."
+    }
+  },
+  {
+    "case_id": "R02",
+    "input": {
+      "Question": "In a binary linear error-correcting code with parity-check matrix H, state the definition of the syndrome of a received column vector r. What syndrome is obtained for an error-free codeword?",
+      "Context": "[No shared context supplied]",
+      "Reference Answer": "The syndrome is s = H r, calculated over GF(2), so addition is XOR."
+    }
+  },
+  {
+    "case_id": "R03",
+    "input": {
+      "Question": "Define an operating-system capability in terms of authority and possession. State its usual two logical components.",
+      "Context": "[No shared context supplied]",
+      "Reference Answer": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder. Its logical components identify the object and specify the rights allowed, such as read or invoke. Possession through an authorized transfer enables use of those rights; a bare guessable object name alone is not a capability."
+    }
+  },
+  {
+    "case_id": "R04",
+    "input": {
+      "Question": "Define an operating-system capability in terms of authority and possession. State its usual two logical components.",
+      "Context": "[No shared context supplied]",
+      "Reference Answer": "A capability is an unforgeable token or protected reference that grants authority over an object to its holder."
+    }
+  },
+  {
+    "case_id": "R05",
+    "input": {
+      "Question": "Define cache coherence for multiple cached copies of one memory location. Distinguish its scope from ordering accesses to different locations.",
+      "Context": "[No shared context supplied]",
+      "Reference Answer": "Cache coherence requires compatible views of writes to a single location: writes to that location are serialized consistently, and copies obey the coherence protocol so a processor does not retain a permanently conflicting value. It does not by itself specify the ordering of all accesses to different locations. Such cross-location ordering belongs to the memory-consistency model."
+    }
+  },
+  {
+    "case_id": "R06",
+    "input": {
+      "Question": "Define cache coherence for multiple cached copies of one memory location. Distinguish its scope from ordering accesses to different locations.",
+      "Context": "[No shared context supplied]",
+      "Reference Answer": "Cache coherence requires compatible views of writes to a single location: writes to that location are serialized consistently, and copies obey the coherence protocol so a processor does not retain a permanently conflicting value."
+    }
+  },
+  {
+    "case_id": "R08",
+    "input": {
+      "Question": "State the time and auxiliary-space complexities of your IsExistEL algorithm.",
+      "Context": "[No shared context supplied]",
+      "Reference Answer": "Summary of the supplied solution: Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1)."
+    }
+  },
+  {
+    "case_id": "R07",
+    "input": {
+      "Question": "State the time and auxiliary-space complexities of your IsExistEL algorithm.",
+      "Context": "G is an undirected connected graph with vertex set V and edge set E, |E|>0. If the number of odd-degree vertices is even and no greater than 2, G has a path containing all edges with length |E| (an EL path). G uses this adjacency-matrix type:\ntypedef struct {\n int numVertices, numEdges; // actual vertex and edge counts\n char VerticesList[MAXV]; // vertex table; MAXV is predefined\n int Edge[MAXV][MAXV]; // adjacency matrix\n} MGraph;\nDesign int IsExistEL(MGraph G), returning 1 if an EL path exists and 0 otherwise.\n\nImplementation supplied for this algorithm:\nTranscription of the supplied implementation (comments translated):\nint IsExistEL(MGraph G) {\n int degree,i,j,count=0;\n for(i=0;i<G.numVertices;i++) {\n  degree=0;\n  for(j=0;j<G.numVertices;j++) degree+=G.Edge[i][j]; // vertex degree\n  if(degree%2!=0) count++; // count odd-degree vertices\n }\n if(count==0 || count==2) return 1; // EL path exists\n else return 0;\n}",
+      "Reference Answer": "Summary of the supplied solution: Scanning the entire adjacency matrix takes O(n^2) time, where n is the number of vertices. Only a fixed number of scalar variables is used, so auxiliary space is O(1)."
+    }
+  },
+  {
+    "case_id": "R09",
+    "input": {
+      "Question": "For a data-structures workload, consider A trie versus a hash set for prefix queries. Required outcome: The service must enumerate every key with a given prefix and also support exact lookup. Compare A: a hash set provides expected constant-time exact lookup but needs an additional index or a full scan for prefix enumeration; with B: a trie follows prefix characters directly and can enumerate the matching subtree, but uses more pointer/node memory. Recommend an option and justify it against the requirement.",
+      "Context": "Treat the stated requirement as mandatory; discuss trade-offs only where they affect that requirement.",
+      "Reference Answer": "Choose the trie"
+    }
+  }
+]
