@@ -467,3 +467,10 @@ SVM first-submit latency/cache resets on process restart; no persisted model yet
 runs are refused rather than repaired. Unknown-hash runs show predictions without text.
 Historical answer outputs remain unmodified; no new answer model-quality conclusion.
 No real API call, Dev rerun, Test prediction, commit or push occurred this turn.
+
+## Dataset Milestone - 2026-12-20
+
+The final dataset contains 1100 questions: 400 authentic translated questions and 700 AI-generated questions.
+Train / Dev / Test: 800 / 120 / 180.
+All four courses contain 275 questions each.
+The full dataset is stored locally and excluded from version control.

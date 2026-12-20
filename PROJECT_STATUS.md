@@ -824,3 +824,11 @@ PASS: originals unchanged, nine matching inputs, nine HTTP200 single attempts, 3
 (and5/9), baseline undefined, R08 unchanged. Report-only turn: no model unittest changes needed.
 Originals protected by hash comparison; no main CSV/Split edit, Test access, Dev rerun,
 commit/push. Real follow-up trials require separate authorization and new-case freezing.
+
+## 2026-12-20 - Dataset Freeze Completed
+
+- Final dataset: 1100 questions.
+- Dataset construction, AI-assisted review, revision and integration completed with owner approval.
+- Dev and Test cover all six Bloom categories.
+- Authentic and AI-generated evaluation subsets must be reported separately.
+- Next: Phase 7 - dataset loader integration and regression testing.
