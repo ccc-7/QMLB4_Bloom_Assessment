@@ -1,4 +1,4 @@
-"""Fixed train-only TF-IDF/LinearSVC baseline, with local feature attribution."""
+"""Train-only TF-IDF/LinearSVC with local feature attribution and baseline defaults."""
 import re
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.pipeline import Pipeline
@@ -56,11 +56,15 @@ class TfidfSVMClassifier:
         contributions = sorted(((float(value * weights[j]), terms[j])
             for j, value in zip(x.indices, x.data) if value * weights[j] > 0),
             key=lambda pair: (-pair[0], pair[1]))
+        sources = [(source, original, list(re.finditer(TOKEN_PATTERN, original)))
+                   for source, original in (("Question", question), ("Question Context", context or ""))]
         for contribution, term in contributions:
-            for source, original in (("Question", question), ("Question Context", context or "")):
-                for match in re.finditer(TOKEN_PATTERN, original):
-                    if match.group().lower() == term:
-                        begin, end = max(0, match.start()-40), min(len(original), match.end()+40)
+            tokens = term.split()
+            for source, original, matches in sources:
+                for i in range(len(matches) - len(tokens) + 1):
+                    span = matches[i:i + len(tokens)]
+                    if [match.group().lower() for match in span] == tokens:
+                        begin, end = max(0, span[0].start()-40), min(len(original), span[-1].end()+40)
                         evidence = original[begin:end]
                         rationale = (f"The model used the text feature '{term}' as a positive cue for {predicted} "
                             f"(TF-IDF times class coefficient = {contribution:.6g}). "

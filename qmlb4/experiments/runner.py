@@ -11,28 +11,32 @@ import sklearn
 from qmlb4.contracts import Bloom, Status, QuestionPrediction
 from qmlb4.classifiers import VerbRuleClassifier
 from qmlb4.classifiers.tfidf_svm import TfidfSVMClassifier
-from qmlb4.data.dataset import load_dataset, DEFAULT_DATASET, SOURCE_SHA256, sha256
+from qmlb4.data.dataset import (
+    load_dataset, DEFAULT_DATASET, FROZEN_ROWS, SOURCE_SHA256, SOURCE_KINDS, sha256, source_kinds,
+)
 
 LABEL_STATUS = "exploratory agreement with candidate labels"
 LABELS = [b.value for b in Bloom]
 NO_PREDICTION = "no_prediction"
 FIELDS = ["run_id", "model_name", "dataset_sha256", "cohort", "Question ID",
-          "candidate_label", "label_status", "prediction", "status", "evidence", "rationale", "qwen_trace"]
+          "candidate_label", "label_status", "prediction", "status", "evidence", "rationale",
+          "qwen_trace", "source_kind"]
 
-def evaluate_model(model, cohort, *, run_id, model_name, dataset_sha256):
+def evaluate_model(model, cohort, *, run_id, model_name, dataset_sha256, cohort_name="dev"):
     """Never drop a row; exceptions become explicit failed predictions."""
     rows = []
-    for item in cohort.to_dict("records"):
+    kinds = source_kinds(cohort["Source"]) if "Source" in cohort else [""] * len(cohort)
+    for item, kind in zip(cohort.to_dict("records"), kinds, strict=True):
         try:
             result = model.predict(item["Question"], item["Question Context"] or None)
         except Exception as exc:
             result = QuestionPrediction(None, None, "",
                 f"Prediction failed: {type(exc).__name__}: {exc}", Status.FAILED)
-        rows.append(dict(zip(FIELDS, [run_id, model_name, dataset_sha256, "dev",
+        rows.append(dict(zip(FIELDS, [run_id, model_name, dataset_sha256, cohort_name,
             item["Question ID"], item["Bloom Label"], LABEL_STATUS,
             result.predicted_bloom.value if result.status == Status.OK else "",
             result.status.value, result.evidence, result.rationale,
-            json.dumps(getattr(model, "last_trace", {}), ensure_ascii=False)])))
+            json.dumps(getattr(model, "last_trace", {}), ensure_ascii=False), kind])))
     return rows
 
 def summarize(rows):
@@ -60,7 +64,33 @@ def summarize(rows):
         "macro_f1": sum(p["f1"] for p in per_class.values())/6,
         "per_class": per_class,
         "confusion_matrix": {"true_rows": LABELS, "prediction_columns": columns, "counts": matrix},
-        "denominator_policy": "All dev rows; non-ok results are false negatives. Undefined ratios = 0; macro-F1 averages all six classes."}
+        "denominator_policy": "All cohort rows; non-ok results are false negatives. Undefined ratios = 0; macro-F1 averages all six classes."}
+
+def summarize_cohort(rows):
+    overall = summarize(rows)
+    # Legacy predictions do not carry source provenance.
+    if not rows or any(row.get("source_kind") not in SOURCE_KINDS for row in rows):
+        return overall
+    by_source = {}
+    for kind in SOURCE_KINDS:
+        metrics = summarize([row for row in rows if row["source_kind"] == kind])
+        classes = metrics["per_class"]
+        supported = [label for label in LABELS if classes[label]["support"]]
+        metrics["unsupported_labels"] = [label for label in LABELS if label not in supported]
+        metrics["macro_f1_supported"] = (
+            sum(classes[label]["f1"] for label in supported) / len(supported) if supported else None
+        )
+        if not supported:
+            metrics["accuracy"] = metrics["coverage"] = metrics["macro_f1"] = None
+        metrics["denominator_policy"] = (
+            "All rows in this source subset; non-ok results are false negatives. "
+            "Undefined per-class ratios = 0. Macro-F1 averages all six classes; "
+            "macro_f1_supported averages only classes with positive true support. "
+            "Empty subset scores are unavailable."
+        )
+        by_source[kind] = metrics
+    overall["by_source"] = by_source
+    return overall
 
 def write_results(folder, rows, report):
     folder = Path(folder)
@@ -74,9 +104,27 @@ def write_results(folder, rows, report):
 METHOD_KEYS = ("verb-rule", "svm", "qwen-zero", "qwen-few")
 DEFAULT_METHODS = ("verb-rule", "svm")
 
-def build_models(train, selected=DEFAULT_METHODS, *, adapter=None, allow_http=False, config=None):
+def build_models(train, selected=DEFAULT_METHODS, *, adapter=None, allow_http=False, config=None, profile=None):
     if not selected or len(set(selected)) != len(selected) or set(selected) - set(METHOD_KEYS):
         raise ValueError("Select distinct supported methods")
+    if profile is not None:
+        from qmlb4.classifiers.frozen import frozen_qwen, frozen_qwen_config, frozen_svm
+        from qmlb4.classifiers.qwen_http import QwenHTTPAdapter
+        if config is not None:
+            raise ValueError("Override configuration is unavailable in the frozen entry point")
+        if adapter is None and any(key.startswith("qwen-") for key in selected):
+            adapter = QwenHTTPAdapter(frozen_qwen_config(profile, **profile["dev_budget"]),
+                                      allow_http=allow_http)
+        models = {}
+        for key in selected:
+            if key == "verb-rule":
+                models["Verb Rule"] = VerbRuleClassifier()
+            elif key == "svm":
+                models["TF-IDF + Linear SVM"] = frozen_svm(train, profile)
+            else:
+                models[{"qwen-zero": "Qwen Zero-shot", "qwen-few": "Qwen Few-shot"}[key]] = frozen_qwen(
+                    key, profile, adapter=adapter, train=train)
+        return models
     if any(key.startswith("qwen-") for key in selected):
         from qmlb4.classifiers.qwen_http import QwenHTTPAdapter, QwenConfig
         from qmlb4.classifiers.qwen import QwenZeroShotClassifier, QwenFewShotClassifier
@@ -99,7 +147,7 @@ def run_models(models, dev, *, run_id, dataset_sha256):
         if [r["Question ID"] for r in predictions] != dev["Question ID"].tolist():
             raise AssertionError("Cohort order mismatch")
         rows.extend(predictions)
-        metrics[name] = summarize(predictions)
+        metrics[name] = summarize_cohort(predictions)
     if len(rows) != len(models) * len(dev):
         raise AssertionError("Result count differs from selected methods times cohort size")
     return rows, metrics
@@ -108,20 +156,17 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="Dev-only candidate-label exploration")
     parser.add_argument("--methods", nargs="+", choices=METHOD_KEYS, default=list(DEFAULT_METHODS))
     parser.add_argument("--allow-qwen-http", action="store_true", help="Explicitly enable real HTTP (not needed for offline tests)")
-    parser.add_argument("--config", help="Frozen experiment configuration JSON")
     args = parser.parse_args(argv)
-    from qmlb4.classifiers.qwen_http import load_config
+    from qmlb4.classifiers.frozen import PROFILE_PATH, load_profile
+    profile = load_profile()
     before = sha256(DEFAULT_DATASET)
     if before != SOURCE_SHA256:
         raise ValueError("Dataset SHA-256 differs from recorded source; refusing experiment")
-    data = load_dataset(expected_rows=1000)
+    data = load_dataset(expected_rows=FROZEN_ROWS)
     train = data.loc[data["Split"].eq("train")].copy()
     dev = data.loc[data["Split"].eq("dev")].copy()
-    if len(dev) != 32:
-        raise ValueError("Expected the frozen 32-row dev cohort")
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8]
-    models = build_models(train, args.methods, allow_http=args.allow_qwen_http,
-        config=load_config(args.config) if args.config else None)
+    models = build_models(train, args.methods, allow_http=args.allow_qwen_http, profile=profile)
     rows, metrics = run_models(models, dev, run_id=run_id, dataset_sha256=before)
     after = sha256(DEFAULT_DATASET)
     if after != before:
@@ -133,7 +178,8 @@ def main(argv=None):
         "dataset_sha256_before": before, "dataset_sha256_after": after,
         "python": platform.python_version(), "sklearn": sklearn.__version__,
         "parameters": params, "selected_methods": args.methods,
-        "preprocessing": "Baseline SVM: Question + newline + optional Question Context; lowercase word unigrams",
+        "preprocessing": "SVM: Question + newline + optional Question Context; lowercase word unigrams and bigrams",
+        "frozen_profile": profile["version"], "frozen_profile_sha256": sha256(PROFILE_PATH),
         "train_rows": len(train), "dev_question_ids": dev["Question ID"].tolist(),
         "qwen_config": {},
         "test_policy": "Validated structurally only; no test prediction, tuning or error analysis",

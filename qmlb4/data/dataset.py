@@ -10,8 +10,17 @@ COLUMNS = ("Question ID", "Course", "Source", "Question", "Question Context",
            "Answer Evidence", "Alignment", "Split", "Group ID")
 COURSES = ("DSA", "COA", "OS", "CN")
 SPLITS = ("train", "dev", "test")
-DEFAULT_DATASET = Path(__file__).resolve().parents[2] / "data/source/QMLB4_Integrated_Dataset_Candidate_1000.csv"
-SOURCE_SHA256 = "53a31bff8c2ff29458294d87974a39a2ee23fe52309e72a112cb7ef3fe7350f2"
+ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_DATASET = ROOT / "data/private/curation/2026-12-18/QMLB4_Integrated_Dataset_FINAL_1100.csv"
+SOURCE_SHA256 = "84f57a57dd6479971b71e329b016dbf35dfa267bcc327a20746b8abed5b65051"
+FROZEN_ROWS = 1100
+AUTHENTIC = "authentic"
+AI_GENERATED = "ai_generated"
+SOURCE_KINDS = (AUTHENTIC, AI_GENERATED)
+
+def source_kinds(sources: pd.Series) -> pd.Series:
+    ai_generated = sources.str.contains(r"\bAI-generated\b", case=False, regex=True)
+    return ai_generated.map({True: AI_GENERATED, False: AUTHENTIC})
 
 class DatasetValidationError(ValueError):
     """Invalid schema, values, identifiers or split isolation."""
@@ -47,10 +56,6 @@ def validate_dataset(df: pd.DataFrame, expected_rows: int | None = None) -> None
         bad = sorted(set(df[column]) - set(allowed))
         if bad:
             errors.append(f"{column}: invalid values {bad}")
-    # Match a provenance marker, including marker-prefixed source descriptions.
-    ai_generated = df["Source"].str.contains(r"(?i)\bAI-generated\b", regex=True)
-    if (ai_generated & df["Split"].ne("train")).any():
-        errors.append("AI-generated records must be train-only")
     leaking = df.groupby("Group ID")["Split"].nunique()
     if (leaking > 1).any():
         errors.append(f"Group leakage: {list(leaking[leaking > 1].index)}")
@@ -73,6 +78,7 @@ def load_dataset(path: str | Path = DEFAULT_DATASET, *,
 
 def dataset_statistics(df: pd.DataFrame) -> dict:
     validate_dataset(df)
+    counts_by_source = df.groupby(["Split", source_kinds(df["Source"])]).size()
     return {
         "label_status": "candidate; not human gold",
         "rows": len(df), "columns": len(df.columns),
@@ -80,5 +86,9 @@ def dataset_statistics(df: pd.DataFrame) -> dict:
         "counts": {c: df[c].value_counts().to_dict() for c in
                    ("Course", "Bloom Label", "Split", "Alignment")},
         "missing": {c: int(df[c].str.strip().eq("").sum()) for c in COLUMNS},
+        "source_counts_by_split": {
+            split: {kind: int(counts_by_source.get((split, kind), 0)) for kind in SOURCE_KINDS}
+            for split in SPLITS
+        },
         "group_leakage": False,
     }

@@ -1,0 +1,14 @@
+{
+  "qwen_config": {
+    "model": "qwen-plus",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "timeout": 30,
+    "retries": 0,
+    "max_output_tokens": 512,
+    "max_requests": 64,
+    "max_reserved_tokens": 240000,
+    "retry_delay": 1,
+    "enable_thinking": false
+  },
+  "budget_note": "Existing protective caps for offline planning. A complete Dev run requires an explicitly approved budget."
+}

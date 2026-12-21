@@ -35,14 +35,17 @@ def select_examples(pool):
     return examples
 
 class QwenZeroShotClassifier:
+    prompt_version = PROMPT_VERSION
+    selection_strategy = SELECTION_STRATEGY
+
     def __init__(self, adapter):
         self.adapter = adapter
         self.examples = []
         self.last_trace = {}
 
     def predict(self, question, context=None):
-        self.last_trace = dict(prompt_version=PROMPT_VERSION, example_ids=[e["id"] for e in self.examples],
-            selection_strategy=SELECTION_STRATEGY if self.examples else "zero-shot-no-examples",
+        self.last_trace = dict(prompt_version=self.prompt_version, example_ids=[e["id"] for e in self.examples],
+            selection_strategy=self.selection_strategy if self.examples else "zero-shot-no-examples",
             attempts=[], status="invalid_input")
         if not isinstance(question, str) or not question.strip() or (context is not None and not isinstance(context, str)):
             return QuestionPrediction(None,None,"","Supply a non-blank Question and optional text Context.",Status.INVALID_INPUT)

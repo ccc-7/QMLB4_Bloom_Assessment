@@ -5,9 +5,11 @@ import json
 from pathlib import Path
 import pandas as pd
 from qmlb4.contracts import Bloom,Status
-from qmlb4.data.dataset import DEFAULT_DATASET,load_dataset,sha256
-from qmlb4.experiments.runner import summarize
+from qmlb4.data.dataset import DEFAULT_DATASET, SOURCE_KINDS, load_dataset, sha256
+from qmlb4.experiments.runner import summarize_cohort
 ROOT=Path(__file__).resolve().parents[2]/"outputs"
+LEGACY_DATASET = ROOT.parent / "data/source/QMLB4_Integrated_Dataset_Candidate_1000.csv"
+LEGACY_SHA256 = "53a31bff8c2ff29458294d87974a39a2ee23fe52309e72a112cb7ef3fe7350f2"
 
 
 def discover_runs(root=ROOT):
@@ -52,6 +54,8 @@ def load_run(folder):
         if r['status'] not in {s.value for s in Status}: raise ValueError('Unknown prediction status.')
         if r['status']=='ok' and r['prediction'] not in {b.value for b in Bloom}: raise ValueError('Invalid successful prediction.')
         if r['status']!='ok' and r['prediction']: raise ValueError('Non-ok row contains a prediction.')
+        if 'source_kind' in r and r['source_kind'] not in ('', *SOURCE_KINDS):
+            raise ValueError('Unknown source kind.')
     cohorts={r.get('cohort') for r in rows if r.get('cohort')}
     if len(cohorts)>1: raise ValueError('Mixed cohorts in one run.')
     cohort=next(iter(cohorts),'unknown')
@@ -67,9 +71,11 @@ def load_run(folder):
     for qid in ids:
         if len({bucket[qid]['candidate_label'] for bucket in by_method.values()})!=1:
             raise ValueError('Candidate labels disagree across methods.')
+        if len({bucket[qid].get('source_kind') for bucket in by_method.values()})!=1:
+            raise ValueError('Source kinds disagree across methods.')
     if report.get('dev_question_ids') and set(report['dev_question_ids'])!=set(ids):
         raise ValueError('Report cohort IDs disagree with predictions.')
-    metrics={name:summarize(list(bucket.values())) for name,bucket in by_method.items()}
+    metrics={name:summarize_cohort(list(bucket.values())) for name,bucket in by_method.items()}
     for name,m in metrics.items():
         old=report.get('metrics',{}).get(name,{})
         for field in ('accuracy','macro_f1','coverage','total'):
@@ -82,8 +88,10 @@ def load_run(folder):
         report_bytes=report_bytes,prediction_bytes=csv_bytes)
 
 
-def linked_questions(run,path=DEFAULT_DATASET):
+def linked_questions(run,path=None):
     if not run['dataset_hash']: return {},'Question text unavailable: run has no dataset hash.'
+    if path is None:
+        path = LEGACY_DATASET if run['dataset_hash'] == LEGACY_SHA256 else DEFAULT_DATASET
     try:
         if sha256(path)!=run['dataset_hash']: return {},'Dataset hash mismatch: question text has not been linked.'
         frame=load_dataset(path)

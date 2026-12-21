@@ -1,11 +1,12 @@
 """Application services; UI must not implement model algorithms."""
 from qmlb4.data import load_dataset, dataset_statistics
-from qmlb4.data.dataset import DEFAULT_DATASET, sha256, SOURCE_SHA256
+from qmlb4.data.dataset import DEFAULT_DATASET, FROZEN_ROWS, sha256, SOURCE_SHA256
 
 def dataset_overview():
-    frame = load_dataset(expected_rows=1000)
-    return {**dataset_statistics(frame), "sha256": sha256(DEFAULT_DATASET),
-            "matches_recorded_source": sha256(DEFAULT_DATASET) == SOURCE_SHA256}
+    frame = load_dataset(expected_rows=FROZEN_ROWS)
+    digest = sha256(DEFAULT_DATASET)
+    return {**dataset_statistics(frame), "sha256": digest,
+            "matches_recorded_source": digest == SOURCE_SHA256}
 from qmlb4.contracts import QuestionClassifier, QuestionPrediction
 from qmlb4.classifiers import VerbRuleClassifier
 
@@ -14,10 +15,10 @@ from functools import lru_cache
 
 @lru_cache(maxsize=1)
 def _svm_for_hash(dataset_hash):
-    from qmlb4.classifiers import TfidfSVMClassifier
+    from qmlb4.classifiers.frozen import frozen_svm, load_profile
     if sha256(DEFAULT_DATASET)!=dataset_hash: raise ValueError("Source changed before fit")
-    frame=load_dataset()
-    return TfidfSVMClassifier().fit_train(frame.loc[frame['Split'].eq('train')])
+    frame=load_dataset(expected_rows=FROZEN_ROWS)
+    return frozen_svm(frame.loc[frame['Split'].eq('train')], load_profile())
 
 
 def classify_question(question: str, context: str | None = None, *,
@@ -31,23 +32,27 @@ def classify_question(question: str, context: str | None = None, *,
     try:
         model=classifier
         if model is None:
-            if method=='Verb Rule': model=VerbRuleClassifier()
+            if method=='Verb Rule':
+                from qmlb4.classifiers.frozen import load_profile
+                load_profile()
+                model=VerbRuleClassifier()
             elif method=='TF-IDF + Linear SVM':
                 digest=sha256(DEFAULT_DATASET)
                 if digest!=SOURCE_SHA256: raise ValueError('Source hash mismatch')
                 model=_svm_for_hash(digest)
             elif method in ('Qwen Zero-shot','Qwen Few-shot'):
-                from dataclasses import replace
-                from pathlib import Path
-                from qmlb4.classifiers.qwen_http import load_config,QwenHTTPAdapter
-                from qmlb4.classifiers.qwen import QwenZeroShotClassifier,QwenFewShotClassifier
-                cfg=replace(load_config(Path(__file__).resolve().parents[2]/'configs/qwen_dev_v1.json'),retries=0,max_requests=1)
+                from qmlb4.classifiers.frozen import frozen_qwen, frozen_qwen_config, load_profile
+                from qmlb4.classifiers.qwen_http import QwenHTTPAdapter
+                profile = load_profile()
+                cfg = frozen_qwen_config(profile, max_requests=1,
+                                         max_reserved_tokens=profile["dev_budget"]["max_reserved_tokens"])
                 adapter=QwenHTTPAdapter(cfg,allow_http=True)
-                if method=='Qwen Zero-shot': model=QwenZeroShotClassifier(adapter)
+                if method=='Qwen Zero-shot': model=frozen_qwen("qwen-zero", profile, adapter=adapter)
                 else:
                     if sha256(DEFAULT_DATASET)!=SOURCE_SHA256: raise ValueError('Source hash mismatch')
-                    frame=load_dataset()
-                    model=QwenFewShotClassifier(adapter,frame.loc[frame['Split'].eq('train')])
+                    frame=load_dataset(expected_rows=FROZEN_ROWS)
+                    model=frozen_qwen("qwen-few", profile, adapter=adapter,
+                                      train=frame.loc[frame['Split'].eq('train')])
             else: return QuestionPrediction(None,None,"","Unknown classification method.",Status.INVALID_INPUT)
         return model.predict(question,context)
     except Exception as exc:

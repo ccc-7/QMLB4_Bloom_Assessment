@@ -4,6 +4,21 @@ Automatic classification of written assessments based on the Bloom taxonomy.
 
 Supervisor: Dr Marie-Luce Bourguet.
 
+## Early Term demonstration
+
+Launch the English workbench with Python 3.11.18 and the dependencies in
+`requirements.txt`.
+
+```text
+python -m pip install -r requirements.txt
+python -m streamlit run app_phase11.py --server.address 127.0.0.1 --browser.gatherUsageStats false
+```
+
+Offline replay, the frozen classifier profile, and official result browsing
+require separately authorized project artifacts in their original relative
+locations. Keep offline mode enabled for demonstrations. The release includes
+a provider settings example for offline Dev planning.
+
 ## Run with the existing environment
 
 Python 3.11 is required. Reuse `bloom`; no new virtual environment is needed.

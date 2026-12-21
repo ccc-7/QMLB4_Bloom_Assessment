@@ -5,7 +5,7 @@ from dataclasses import asdict
 from pathlib import Path
 from qmlb4.classifiers.qwen_http import load_config, build_payload, serialize_payload, reservation_units
 from qmlb4.classifiers.qwen import QwenZeroShotClassifier, QwenFewShotClassifier, PROMPT_VERSION, SELECTION_STRATEGY
-from qmlb4.data.dataset import DEFAULT_DATASET, SOURCE_SHA256, load_dataset, sha256
+from qmlb4.data.dataset import DEFAULT_DATASET, FROZEN_ROWS, SOURCE_SHA256, load_dataset, sha256
 import hashlib
 
 def inspect(config, data):
@@ -38,12 +38,12 @@ def inspect(config, data):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--config",default="configs/qwen_dev_v1.json")
-    parser.add_argument("--output",default="outputs/preflight/qwen_dev_v1.json")
+    parser.add_argument("--config",default="configs/qwen_dev_final_1100.json")
+    parser.add_argument("--output",default="outputs/preflight/qwen_dev_final_1100.json")
     args=parser.parse_args()
     before=sha256(DEFAULT_DATASET)
     if before != SOURCE_SHA256: raise ValueError("Source hash mismatch")
-    report=inspect(load_config(args.config),load_dataset(expected_rows=1000))
+    report=inspect(load_config(args.config),load_dataset(expected_rows=FROZEN_ROWS))
     report["dataset_sha256"]=before
     if sha256(DEFAULT_DATASET)!=before: raise ValueError("Source changed")
     path=Path(args.output);path.parent.mkdir(parents=True,exist_ok=True)

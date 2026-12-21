@@ -21,6 +21,7 @@ if page == "Dataset Statistics":
 elif page == "Question Classification":
     st.subheader("Question Classification")
     method = st.selectbox("Classification method", METHODS, key="question_method")
+    st.caption("Final configuration · Phase 8C")
     st.caption("Confidence is unavailable because these methods are not calibrated.")
     with st.form("question_classification"):
         question = st.text_area("Question", key="question")

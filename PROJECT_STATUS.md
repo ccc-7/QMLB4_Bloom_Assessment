@@ -1,5 +1,16 @@
 # QMLB4 project status
 
+Current milestone: Phase 11C closed for the Early Term demonstration version.
+
+The formal Specification is mapped in the local acceptance materials.
+The separate Python 3.11.18 installation, workbench startup and full local
+regression passed. Results measure agreement with candidate labels and
+AI-assisted review references. Supervisor sampling, source permissions,
+robustness checks, and user research remain open.
+
+The local release handoff documents restricted artifacts already present in
+Git. Public distribution requires prior review and a clean source-only export.
+
 Historical initialization milestone completed on 2026-12-06 (Asia/Shanghai).
 
 ## Implemented

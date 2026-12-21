@@ -9,7 +9,7 @@ from qmlb4.contracts import Status
 from qmlb4.services import classify_question
 from qmlb4.classifiers.qwen import QwenZeroShotClassifier, QwenFewShotClassifier, PROMPT_VERSION
 from qmlb4.classifiers.qwen_http import QwenConfig, QwenHTTPAdapter
-from qmlb4.data.dataset import load_dataset, DEFAULT_DATASET, SOURCE_SHA256, sha256
+from qmlb4.data.dataset import load_dataset, DEFAULT_DATASET, FROZEN_ROWS, SOURCE_SHA256, sha256
 
 
 def smoke_question(method, question, context=None, *, allow_http=False,
@@ -55,7 +55,7 @@ def smoke_question(method, question, context=None, *, allow_http=False,
                 before = sha256(DEFAULT_DATASET)
                 if before != SOURCE_SHA256:
                     raise ValueError("Dataset hash mismatch")
-                frame = load_dataset(expected_rows=1000)
+                frame = load_dataset(expected_rows=FROZEN_ROWS)
                 train_pool = frame.loc[frame["Split"].eq("train")].copy()
                 if sha256(DEFAULT_DATASET) != before:
                     raise ValueError("Dataset changed")

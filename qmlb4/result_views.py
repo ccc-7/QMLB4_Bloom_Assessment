@@ -35,6 +35,17 @@ def render_results(comparison=False):
         cm=m['confusion_matrix']
         st.write("Confusion matrix: true labels in rows; predictions in columns")
         st.dataframe(pd.DataFrame(cm['counts'],index=cm['true_rows'],columns=cm['prediction_columns']))
+        if "by_source" in m:
+            st.subheader("Results by question source")
+            st.caption("Supported-class Macro-F1 averages classes with at least one candidate label in the subset.")
+            st.dataframe(pd.DataFrame([
+                {"Source": kind.replace("_", " ").capitalize(), "Total": stats["total"],
+                 "Accuracy": stats["accuracy"], "Coverage": stats["coverage"],
+                 "Six-class Macro-F1": stats["macro_f1"],
+                 "Supported-class Macro-F1": stats["macro_f1_supported"],
+                 "Classes with zero support": ", ".join(stats["unsupported_labels"])}
+                for kind, stats in m["by_source"].items()
+            ]), hide_index=True)
     else:
         only=st.checkbox("Only questions where methods disagree",value=False,key='disagreements_only')
         ids=comparison_ids(run,only)

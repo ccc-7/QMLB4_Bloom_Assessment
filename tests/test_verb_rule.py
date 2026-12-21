@@ -74,6 +74,23 @@ class VerbRuleTests(unittest.TestCase):
         result = self.model.predict('Evaluate the expression.', 'Use the stated criteria.')
         self.assertEqual(result.status, Status.ABSTAINED)
 
+    def test_explicit_question_forms_and_scenario_directives(self):
+        for question, expected in (
+            ('What is the definition of a semaphore?', Bloom.REMEMBER),
+            ('What are the differences between polling and interrupts?', Bloom.ANALYSE),
+            ('Could you paraphrase this definition?', Bloom.UNDERSTAND),
+            ('Using the supplied steps, simulate the first round.', Bloom.APPLY),
+            ('Based on the requirements, appraise the design.', Bloom.EVALUATE),
+            ('You are asked to invent a new routing strategy.', Bloom.CREATE),
+        ):
+            with self.subTest(question=question):
+                result = self.model.predict(question)
+                self.assertEqual(result.predicted_bloom, expected)
+                self.assertIn(result.evidence, question)
+        self.assertEqual(self.model.predict('What is the output?').status, Status.ABSTAINED)
+        self.assertEqual(self.model.predict('What is the definition of a lock? Invent a new one.').status,
+                         Status.ABSTAINED)
+
     def test_service_contract(self):
         result = classify_question('Define a stack.')
         self.assertEqual(result.predicted_bloom, Bloom.REMEMBER)
